@@ -83,6 +83,30 @@ asr-evalkit \
 
 ---
 
+## Example Scripts
+
+The `scripts/` directory contains ready-to-use examples you can copy and adapt:
+
+| Script | Description |
+|---|---|
+| [`scripts/evaluate_benchmarks.sh`](scripts/evaluate_benchmarks.sh) | **Batch benchmark runner** — evaluates one or more models across a configurable list of HuggingFace datasets in a single run. Edit the `MODELS` and `BENCHMARKS` arrays at the top to select which models and datasets to run. |
+| [`scripts/run_cli.sh`](scripts/run_cli.sh) | **CLI examples** — commented-out one-off `asr-evalkit` invocations for Whisper, MERaLiON, Qwen3-ASR (vLLM), Parakeet (NeMo), and more. |
+| [`scripts/run.py`](scripts/run.py) | **Python API example** — shows all three provider types (HuggingFace, vLLM, NeMo) and both dataset loaders side-by-side with comments. |
+
+**Running the batch benchmark script:**
+
+```bash
+# Run with defaults (10 samples per dataset, results → results/benchmarks/)
+bash scripts/evaluate_benchmarks.sh
+
+# Override sample count and output directory
+MAX_SAMPLES=100 OUTPUT_DIR=results/full bash scripts/evaluate_benchmarks.sh
+```
+
+> **Tip:** `evaluate_benchmarks.sh` is designed to be your personal run script — it is listed in `.gitignore` so you can freely customise it (add models, change datasets, tweak flags) without affecting the repo.
+
+---
+
 ## Quick Start: Python API
 
 The Python API offers the exact same capabilities as the CLI but allows integration into your own scripts.
