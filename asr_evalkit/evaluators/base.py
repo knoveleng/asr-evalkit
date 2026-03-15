@@ -276,9 +276,10 @@ class BaseEvaluator(ABC):
             raise RuntimeError("No predictions generated.")
 
         predictions_norm = normalizer.normalize_batch(predictions)
-        # Hardcode for reference normalization temporary fix
-        # TODO: Remove text "language None<asr_text>" from references
-        references = [ref.split("<asr_text>")[1] for ref in references]
+
+        # # Hardcode for reference normalization temporary fix
+        # # TODO: Remove text "language None<asr_text>" from references
+        # references = [ref.split("<asr_text>")[1] for ref in references]
         references_norm = normalizer.normalize_batch(references)
 
         end_time = time.perf_counter()
