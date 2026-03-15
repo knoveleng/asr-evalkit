@@ -48,8 +48,8 @@ setup(
         "Topic :: Scientific/Engineering :: Artificial Intelligence",
     ],
     project_urls={
-        "Homepage": "https://github.com/asr-evalkit/asr-evalkit",
-        "Documentation": "https://github.com/asr-evalkit/asr-evalkit#readme",
-        "Repository": "https://github.com/asr-evalkit/asr-evalkit",
+        "Homepage": "https://github.com/knoveleng/asr-evalkit",
+        "Documentation": "https://github.com/knoveleng/asr-evalkit/tree/main/docs",
+        "Repository": "https://github.com/knoveleng/asr-evalkit",
     },
 )
