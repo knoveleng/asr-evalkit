@@ -2,7 +2,10 @@
 
 from __future__ import annotations
 
+import io
+import soundfile as sf
 from typing import Iterator, Optional
+from datasets import load_dataset
 
 from asr_evalkit.datasets.base import BaseDataset, ASRSample
 from asr_evalkit.datasets.registry import DatasetRegistry
@@ -122,8 +125,6 @@ class HuggingFaceDataset(BaseDataset):
         trust_remote_code:
             Trust remote code for custom datasets.
         """
-        from datasets import load_dataset
-
         self._streaming = streaming
 
         print(f"\nLoading dataset: {path}")
@@ -142,6 +143,58 @@ class HuggingFaceDataset(BaseDataset):
 
         if not streaming and hasattr(self._dataset, "__len__"):
             self._size = len(self._dataset)
+
+    @staticmethod
+    def _resolve_audio(audio_raw) -> dict:
+        """Normalise any HuggingFace audio column value into an audio dict.
+
+        HuggingFace datasets can represent audio in several ways depending on
+        whether the column has been decoded and whether streaming is active:
+
+        * **Decoded dict** ``{"array": np.ndarray, "sampling_rate": int, ...}``
+          — the normal case when ``decode=True`` (default).
+        * **Undecoded / streaming dict** ``{"path": str, "bytes": bytes}``
+          — streaming mode before automatic decoding, or ``decode=False``.
+          The bytes are decoded on-the-fly with :mod:`soundfile`.
+        * **Path-only dict** ``{"path": str}`` — decoded path reference.
+        * **str** — a bare file path in the column.
+        * **bytes** — raw audio bytes.
+        * **array-like** (``np.ndarray``, ``list``, …) — already an array.
+
+        Returns a dict understood by :class:`~asr_evalkit.datasets.base.ASRSample`
+        and by :meth:`~asr_evalkit.evaluators.base.BaseEvaluator._dispatch_batch`:
+
+        * ``{"array": np.ndarray, "sampling_rate": int}`` — decoded audio.
+        * ``{"filepath": str}`` — path that the evaluator will load itself.
+        """
+        if isinstance(audio_raw, dict):
+            # 1. Already decoded: has an "array" key.
+            if audio_raw.get("array") is not None:
+                return {
+                    "array": audio_raw["array"],
+                    "sampling_rate": audio_raw.get("sampling_rate", 16000),
+                }
+            # 2. Undecoded streaming dict: has "bytes" (possibly also "path").
+            if audio_raw.get("bytes") is not None:
+                array, sr = sf.read(io.BytesIO(audio_raw["bytes"]), dtype="float32", always_2d=False)
+                return {"array": array, "sampling_rate": sr}
+            # 3. Path-only dict: has "path" but neither "array" nor "bytes".
+            if audio_raw.get("path"):
+                return {"filepath": audio_raw["path"]}
+            # 4. Unrecognised dict — return as-is and let downstream handle it.
+            return audio_raw
+
+        if isinstance(audio_raw, str):
+            # 5. Bare file path.
+            return {"filepath": audio_raw}
+
+        if isinstance(audio_raw, (bytes, bytearray)):
+            # 6. Raw audio bytes.
+            array, sr = sf.read(io.BytesIO(audio_raw), dtype="float32", always_2d=False)
+            return {"array": array, "sampling_rate": sr}
+
+        # 7. Assume array-like (np.ndarray, list, …).
+        return {"array": audio_raw, "sampling_rate": 16000}
 
     def iterate_samples(
         self,
@@ -167,13 +220,7 @@ class HuggingFaceDataset(BaseDataset):
             audio_raw = raw[self.audio_column]
             text = str(raw[self.text_column])
 
-            if isinstance(audio_raw, dict):
-                audio = {
-                    "array": audio_raw.get("array"),
-                    "sampling_rate": audio_raw.get("sampling_rate", 16000),
-                }
-            else:
-                audio = {"array": audio_raw, "sampling_rate": 16000}
+            audio = self._resolve_audio(audio_raw)
 
             yield ASRSample(audio=audio, text=text)
             count += 1
