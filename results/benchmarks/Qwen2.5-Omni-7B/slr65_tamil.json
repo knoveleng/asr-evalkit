@@ -1,0 +1,1734 @@
+{
+  "evaluator": "qwen_omni",
+  "num_samples": 429,
+  "language": null,
+  "normalized": true,
+  "timestamp": "2026-03-10T01:34:54.511981",
+  "inference_time_seconds": 433.29980643698946,
+  "wer": 239.15194346289752,
+  "cer": 153.22516025641028,
+  "model_id": "Qwen/Qwen2.5-Omni-7B",
+  "revision": "main",
+  "dataset_id": "../dataset/knoveleng__slr65-tamil/test/knoveleng_slr65_tamil_test_asr.json",
+  "dataset_config": null,
+  "dataset_split": "test",
+  "dataset_source": "nemo",
+  "predictions": [
+    {
+      "reference": "நீண்ட நாளாக செல்ல வேண்டுமென்று நினைத்திருந்த சுற்றுலா தலங்களுக்குச் சென்று வருவீர்கள்",
+      "prediction": "ninna nala kala seela venum endrane thirunatharangalakke chendru avayil hal"
+    },
+    {
+      "reference": "ஆயிரத்து அறுநூற்று முப்பத்தி ஒன்றாம் ஆண்டு ஆகஸ்ட் மாதம் இருபத்தி இரண்டாம் தேதி இந்நகரம் உருவானது",
+      "prediction": "i dont know what youre asking can you please rephrase your question"
+    },
+    {
+      "reference": "விராட் கோலியின் அபார சதத்தால் இந்திய அணி முப்பத்தி ஐந்து ரன்கள் வித்தியாசத்தில் தென் ஆப்பிரிக்காவை தோற்கடித்துள்ளது",
+      "prediction": "veerat kohli in a bar said that india needs more players like virat kohli in the run gal he said that india has 10 players who can play like virat kohli"
+    },
+    {
+      "reference": "விக்கிலீக்ஸ் நிறுவனர் அசான்ச்சிற்கு ஈக்குவடோர் அரசு புகலிடம் அளித்தது",
+      "prediction": "wikileaks neeruvana assanger ke ecuador ase pugaliru malithadu"
+    },
+    {
+      "reference": "நாநூறு கெஜத்தில்",
+      "prediction": "nanur kajettill"
+    },
+    {
+      "reference": "குவாண்டானாமோ விரிகுடாவில் உள்ள அமெரிக்கத் தடுப்பு முகாமுக்கு பத்து ஆண்டுகள் நிறைவு",
+      "prediction": "qantano vijigura abil u la america tadu bu mugamaka patu andegal nereve"
+    },
+    {
+      "reference": "இந்தியக் காஷ்மீர் குண்டுவெடிப்பில் மதத்தலைவர் உயிரிழப்பு",
+      "prediction": "india kashmir gunuvedipill mother talai veru irappu"
+    },
+    {
+      "reference": "வைகை ஆற்றின் கரையோற மக்களுக்கு இரண்டாம் கட்ட வெள்ள அபாய எச்சரிக்கை",
+      "prediction": "vikatan karayogam kalakku irundham katavela abaiye ethirikai"
+    },
+    {
+      "reference": "சோவியத் காலத்து புகழ் பெற்ற சிலை மீண்டும் மாஸ்கோ வந்தது",
+      "prediction": "soviet kalakalapurpetra silai meanum moscow vendathe"
+    },
+    {
+      "reference": "ஏப்ரல் ஒன்று முட்டாள்கள் தினம்",
+      "prediction": "april 1st"
+    },
+    {
+      "reference": "ஒருவருக்கு குறிப்பிட்ட தசாபுக்தி நடக்கும் போது அவர் எந்த நாட்டிற்கு சென்றால் முன்னேற்றம் பெறலாம் என்பதையும் கூறுகிறோம்",
+      "prediction": "im sorry i cant transcribe the audio but if you can tell me what the audio is about i might be able to help you in some other way"
+    },
+    {
+      "reference": "சென்னை நகரம் மக்கள் தொகை அடர்த்தியான நகரங்களில் மூன்றாவது இடத்தைப் பிடித்துள்ளது",
+      "prediction": "chennai nagarangamakkaal thogai aarar thiana nagarangalil moonrau theerathai pidithu laddu"
+    },
+    {
+      "reference": "நரேந்திர மோடிக்கு நன்றி தெரிவித்த தேமுதிக தலைவர் விஜய்காந்த்",
+      "prediction": "narendra modi ke nandri teri vitha temuthe ka talivar vijay kant"
+    },
+    {
+      "reference": "என்னடா இது நம்ம டைம் சரியே இல்லையேன்னு நினைச்சேன்",
+      "prediction": "你这是在问我有没有什么特别的爱好呀嗯我比较喜欢看书看各种类型的书像小说科幻历史之类的你呢你有什么爱好呀"
+    },
+    {
+      "reference": "நான் எப்படி இருக்க வேண்டும் என்று எனக்கு பிடிக்கிறதோ அப்படி இருப்பேன்",
+      "prediction": "nani"
+    },
+    {
+      "reference": "ஸ்பெயின் ஜெர்மனியை வென்று இறுதிப் போட்டிக்குத் தேர்வானது",
+      "prediction": "spain germany and italy are all part of the european union"
+    },
+    {
+      "reference": "குடும்பத்தில் சாதாரணமாக பேசப் போய் சண்டையில் முடிய வாய்ப்பிருக்கிறது",
+      "prediction": "kudumbathil sadharamaga paise poyi sandaigal moodiyavey perukkira"
+    },
+    {
+      "reference": "தயாரிப்பாளருக்கான முதிர்ச்சி தெரிகிறது அவரது பேச்சில்",
+      "prediction": "the audio is in a language i cant understand can you tell me what language it is maybe i can help you transcribe it"
+    },
+    {
+      "reference": "தஞ்சாவூரைச் சேர்ந்த விவசாயி ஒருவர் என்னிடம் ஜாதகம் பார்க்க வந்திருந்தார்",
+      "prediction": "tanjavur is a city in tamil nadu india it is known for its rich history and cultural heritage it has a number of important temples and palaces one of the most famous is the brihadeeswara temple its a unesco world heritage site there are also other temples like the koodal azhagar temple the city has a unique blend of architecture and art its a place full of stories and traditions so what else would you like to know about tanjavur"
+    },
+    {
+      "reference": "ஹோமங்களில் பல வகை உண்டு",
+      "prediction": "oh mangalil palavai unnu"
+    },
+    {
+      "reference": "இந்திய அணி தனது முதல் இன்னிங்ஸில் இருநூற்று ஒன்று ரன்களுக்குள் ஆல் அவுட் ஆனது",
+      "prediction": "india need another model innings in the second innings to win the match"
+    },
+    {
+      "reference": "பூங்காவுக்கு வருகின்ற சுற்றுலாப் பயணிகள் அவர்களது சேவையை பயன்படுத்திக் கொள்வார்கள்",
+      "prediction": "pongal is a very interesting festival it is celebrated in tamil nadu it is a harvest festival it is a time for family gathering it is a time for feasting it is a time for new beginnings it is a time for wearing new clothes it is a time for making pongal it is a time for lighting diyas it is a time for exchanging gifts it is a time for singing and dancing it is a time for making rangolis it is a time for praying it is a time for enjoying the warmth of the family it is a time for making wishes it is a time for having fun it is a time for celebrating the joy of life it is a time for making memories it is a time for being grateful it is a time for being happy it is a time for being together it is a time for being joyful it is a time for being thankful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy it is a time for being grateful it is a time for being blessed it is a time for being happy"
+    },
+    {
+      "reference": "சும்மா அப்படி பாத்து கண் சிமிட்டினாலே போதும் நாம் விழுந்துருவோம்",
+      "prediction": "summa paripathakam semitannale bodhunam varindru"
+    },
+    {
+      "reference": "டாடா மோட்டார்ஸின் நான்கு புதிய கட்டுமான வாகனங்கள் அறிமுகம்",
+      "prediction": "datta motors in nangapur is a well known vehicle dealership"
+    },
+    {
+      "reference": "படப்பிடிப்புக்கு நான் தனியாகத்தான் வருகிறேன்",
+      "prediction": "paddapidipikku nan taniyaga tan varigirey"
+    },
+    {
+      "reference": "அரை மைலில்",
+      "prediction": "array my lil"
+    },
+    {
+      "reference": "துருக்கியில் போராட்டக்காரர்கள் மீது காவல்துறையினர் கடும் தாக்குதல்",
+      "prediction": "turk ilmura tartakaral midur kabul torinir kadum takuzul"
+    },
+    {
+      "reference": "மிகப் பழமையான மாயன் காலத்துக் கல்லறை குவாத்தமாலாவில் கண்டுபிடிக்கப்பட்டது",
+      "prediction": "maya na mayan kalathu kalare kuathama laavil kanu padi kapattadu"
+    },
+    {
+      "reference": "திரைக் கதையாக இருந்து படமாக்கப்பட்ட இந்த திரைப்படத்தின் நிகழ்வுகள் தற்போது நிஜமாகி உள்ளன",
+      "prediction": "the audio is in tamil and the transcription is திருக்கடையாக இருந்து பரமாக கோட்டை நடைபெற்ற திரைப்படத்தின் நிகழ்வுகள் வரையறுக்கும் நிகழ்மாகிய உள்ளன if you want to know more about this or have any other questions feel free to ask"
+    },
+    {
+      "reference": "புவியைப் போன்ற புதிய கோள் கண்டுபிடிப்பு",
+      "prediction": "puvvada pundrapudi"
+    },
+    {
+      "reference": "ஆப்கானிஸ்தானில் தேர்தல் சர்ச்சைக்கு பின் ஏற்பட்ட சமரசத்தில் புதிய அதிபர் தேர்ந்தெடுப்பு",
+      "prediction": "afghanistan il teer bel sarzakibin air pata samar satil pudiy adi bar teer derup"
+    },
+    {
+      "reference": "முதலாவது இளையர் ஒலிம்பிக் போட்டிகள் சிங்கப்பூரில் ஆரம்பம்",
+      "prediction": "mudalavu the illayar olympic portugal singapooril aramam"
+    },
+    {
+      "reference": "நாசாவின் செயற்கைக்கோள் அமெரிக்காவின் மேற்குக்கரைக்கு அப்பால் கடலில் வீழ்ந்தது",
+      "prediction": "nasa ve spacexin amerikan merkezli kargo roketi apollo 11in 50 yıl dönümünde fırlatıldı"
+    },
+    {
+      "reference": "சிங்கப்பூரில் உலகின் முதலாவது அறிவுக்கலை அருங்காட்சியகம்",
+      "prediction": "singapore"
+    },
+    {
+      "reference": "ஆங் சான் சூச்சியின் ஜனநாயகக் கட்சி அரசியலில் இணைய முடிவு",
+      "prediction": "im sorry i cant transcribe the audio but if you can tell me what the audio is about i might be able to help you"
+    },
+    {
+      "reference": "கழிவு நீரில் இருந்து அமெரிக்க ஆய்வாளர்கள் மின்சாரம் தயாரிப்பு",
+      "prediction": "im not sure what you mean by calvin earl and america i waller girl min sarum tire repair can you explain a bit more it seems like there might be some words or phrases that are unclear"
+    },
+    {
+      "reference": "கடலுக்குள் அமைக்கப்பட்ட நூற்று நாற்பத்தி ஆறு தூண்கள் ரெயில் பாலத்தை தாங்கி நிற்கின்றன",
+      "prediction": "kerala is a state in india"
+    },
+    {
+      "reference": "சிறு முதலீட்டாளர்களை கவர கமிஷன் அதிகரிப்பு",
+      "prediction": "siri mudalai talarkalai cover a commission adigai put"
+    },
+    {
+      "reference": "தென்னாப்பிரிக்க முன்னாள் தலைவர் நெல்சன் மண்டேலாவுக்கு தொடர்ந்து சிகிச்சை",
+      "prediction": "the nobel peace prize was awarded to nelson mandela"
+    },
+    {
+      "reference": "இந்த தூண்கள் கட்ட நான்காயிரம் டன் சிமெண்ட் பயன்படுத்தப்பட்டது",
+      "prediction": "in the tunnel cutter non guy ram done cement pine per ita pata de"
+    },
+    {
+      "reference": "முந்நூறு அடியில்",
+      "prediction": "monroe adil"
+    },
+    {
+      "reference": "ரஷ்யாவின் தற்பாலின தடைச் சட்டத்தைக் கண்டித்து கூகுள் முகப்புப் படம்",
+      "prediction": "russia winter olympics athlete to take on with the google map product"
+    },
+    {
+      "reference": "வழிபாட்டுத் தலங்களை கட்டுவதற்கு புதிய சட்ட விதிகள் அமலுக்கு வரும்",
+      "prediction": "im not sure what you mean by vaiyabhati talangalai cut to earth it doesnt seem to be a common phrase or term can you give me a bit more context maybe its a specific name or something related to a story or a movie let me know so i can try to answer you better"
+    },
+    {
+      "reference": "சமிந்த வாஸ் டெஸ்ட் கிரிக்கெட்டில் இருந்து ஓய்வு பெறுவதாக அறிவிப்பு",
+      "prediction": "chaminda vaas"
+    },
+    {
+      "reference": "பங்குகளின் விலைகளில் ஏற்ற இறக்கம்",
+      "prediction": "pangolin"
+    },
+    {
+      "reference": "நாசாவின் செயற்கைக்கோள் அமெரிக்காவின் மேற்குக்கரைக்கு அப்பால் கடலில் வீழ்ந்தது",
+      "prediction": "nasa wins a big goal america wins a big goal"
+    },
+    {
+      "reference": "ஜனவரி ஒன்றாம் தேதி வியாழன் அன்று ஆங்கிலப் புத்தாண்டு",
+      "prediction": "january 1 2023 we are in andreevka putyanka"
+    },
+    {
+      "reference": "விளையாட்டுகளில் மதிநுட்பமானது எனக் கருதப்படுவது சதுரங்கம் செஸ்",
+      "prediction": "vilayattugalil madhi nutpamanaadi inakarutha padavathu sadhuranam cheyya"
+    },
+    {
+      "reference": "கொஞ்சம் கடுமையாக இருப்பேன்",
+      "prediction": "conjunto miaga y ribbon"
+    },
+    {
+      "reference": "கௌரவப் பதவிகள் தேடி வரும்",
+      "prediction": "gowro padavegal tediverum"
+    },
+    {
+      "reference": "பலரது சின்ன வயது ஆசை ஒன்றாக இருக்கும்",
+      "prediction": "polaris is a company that makes various products like cameras telescopes and other optical instruments well thats the basic info about it if you want to know more like their specific products or how they operate you can ask me"
+    },
+    {
+      "reference": "பீதியடைந்த ஓட்டுனரும் நடத்துனரும் கீழ இறங்கிப் பார்த்தபோது பேருந்தின் முன்பக்க படிக்கட்டுகள் சிதறிக் கிடந்தன",
+      "prediction": "the transcription is period in the octonary number system is kilogram per meter per second if you have any other questions or need further explanation feel free to let me know"
+    },
+    {
+      "reference": "நியூசிலாந்து ஜிம்பாப்வே அணிகளுக்கு இடையேயான இரண்டாவது ஒருநாள் போட்டி ஹராரே ஸ்போர்ட்ஸ் கிளப் மைதானத்தில் நடைபெற்றது",
+      "prediction": "new zealand is zimbabwe and you look at diana youre in all the original booty harare sports club madonna dilna a petrude"
+    },
+    {
+      "reference": "வங்காளதேச ஏ அணிக்கு எதிரான ஆட்டத்தில் இந்திய ஏ அணி தொன்னூற்று ஆறு ரன்கள் வித்தியாசத்தில் அபார வெற்றி",
+      "prediction": "bangladesh is a country in south asia it is bordered by india to the west north and east it is also bordered by myanmar to the south"
+    },
+    {
+      "reference": "அண்டை மாநிலப் புண்ணிய ஸ்தலங்கள் சென்று வருவீர்கள்",
+      "prediction": "manila punya sthalangal centrum irukal"
+    },
+    {
+      "reference": "விமான விபத்தில் கொல்லப்பட்ட இந்திய இராணுவ வீரரின் உடல் கண்டுபிடிக்கப்பட்டது",
+      "prediction": "dhimanavibhavatil kolappata india rana veera in vudal kandubhikapathe"
+    },
+    {
+      "reference": "சிம்ரன் படத்தில் வில்லியாக ரம்யா கிருஷ்ணன்",
+      "prediction": "simran pratap singh billy agarwal ramya krishnan"
+    },
+    {
+      "reference": "ஐம்பது கெஜத்தில்",
+      "prediction": "i am by the gadget till"
+    },
+    {
+      "reference": "எண்ணூறு அடியில்",
+      "prediction": "inura dil"
+    },
+    {
+      "reference": "ரஷ்யாவில் வெப்ப அளவு அதிகரித்துக் கொண்டே வருகிறது",
+      "prediction": "russia will webinar a digger at the con day very good"
+    },
+    {
+      "reference": "பாலியல் வல்லுறவை போர் ஆயுதமாக வகைப்படுத்தி ஐநா தீர்மானம்",
+      "prediction": "paula valdor away poor ida maha vake parity i know theorem on"
+    },
+    {
+      "reference": "இலங்கை அதிபர் தேர்தலில் அனைவரும் வாக்களிக்க அமெரிக்கா தூண்டுதல்",
+      "prediction": "elangai adi bhairavi anavaram vakalika america thundugal"
+    },
+    {
+      "reference": "புவி சூடாதலைக் கட்டுப்படுத்த ஜி எயிட் நாடுகளின் உடன்பாடு போதாது என ஐ நா அறிவிப்பு",
+      "prediction": "puvvii sura thela kattaputha g8 naadigal in wooden board podadu ena ina arippu"
+    },
+    {
+      "reference": "அமெரிக்க மத்திய வங்கி வட்டி விகிதத்தை புள்ளி ஐந்து சதவீதம் உயர்த்த முடிவு செய்திருப்பதாக அறிவிப்பு",
+      "prediction": "america media vangavati vilgeta te puli ain the sadavitham we are the movie will say their pedaga ari weppu"
+    },
+    {
+      "reference": "வெனிசுவேலா அரசுத்தலைவர் மதுரோவின் வெற்றியை நீதிமன்றம் உறுதிப்படுத்தியது",
+      "prediction": "venezuelas capital is caracas"
+    },
+    {
+      "reference": "சீன வானில் மூன்று சூரியன்கள்",
+      "prediction": "chinna varunil moonrissu rangal if you have any other audio transcriptions or anything else you want to talk about feel free to let me know"
+    },
+    {
+      "reference": "விராட் கோலி அவுட்",
+      "prediction": "virat kohli out"
+    },
+    {
+      "reference": "விக்கிலீக்ஸ் நிறுவனர் அசான்ச்சிற்கு எக்குவடோர் அரசு புகலிடம் அளித்தது",
+      "prediction": "im not sure what youre asking can you please rephrase your question or provide more context"
+    },
+    {
+      "reference": "வியாபாரிகளே ஆழம் தெரியாமல் காலை விடாதீர்கள்",
+      "prediction": "the audio transcription is vyaabare galay aaram teriyamal kalaividaa deergal if you have any other questions or need further assistance feel free to let me know"
+    },
+    {
+      "reference": "கடாபிக்கு அரசியல் தஞ்சம் வழங்கப்பட மாட்டாது என ரஷ்யா அறிவிப்பு",
+      "prediction": "im sorry i cant transcribe the audio but if you can tell me what the audio is about i might be able to help you"
+    },
+    {
+      "reference": "மே பன்னிரண்டு உலக செவிலியர் தினம்",
+      "prediction": "may pandirandu ulaga sevaiya dinam"
+    },
+    {
+      "reference": "பெற்றோரிடம் எதையும் மறைக்க வேண்டாம்",
+      "prediction": "petroleum"
+    },
+    {
+      "reference": "சோமாலிய கடற்கொள்ளையர் மீது ஐரோப்பிய ஒன்றியப் படைகள் தாக்குதல் தொடுத்தனர்",
+      "prediction": "somalia ku dhaqan leh mid aayrooyiyo wuxuu ahaa dhaqan leh"
+    },
+    {
+      "reference": "பத்திரிகையாளர்களை சந்தித்தார் அப்படத்தின் இயக்குனர் சிவா",
+      "prediction": "patricia alarcon sandeeta rappard till iacuna siva"
+    },
+    {
+      "reference": "கூடங்குளம் அணுமின் நிலையம் பாதுகாப்பானது என வல்லுநர் குழு அறிவிப்பு",
+      "prediction": "im sorry i cant transcribe the audio but if you can tell me what the audio is about i might be able to help you"
+    },
+    {
+      "reference": "முதல் இருபத்தி ஐந்து பந்துகளில் ஐந்து விக்கெட்டை ஆஸ்திரேலிய அணி இழந்தது குறிப்பிடத்தக்கது",
+      "prediction": "mudal irubatti aindu pandugalil aindu vikatay aathraleya neerindha theekkariyathakka theey"
+    },
+    {
+      "reference": "அண்ணன் தங்கை பாசம்தான் வேதாளம் படத்தின் அடிநாதம்",
+      "prediction": "ananthangayi pasam daan vedalam parattinu adinaadam"
+    },
+    {
+      "reference": "தமிழின் முன்னணி நடிகர்களுக்கு கீர்த்தி சுரேஷ் சின்ட்ரோம் பிடித்தாட்டுகிறது",
+      "prediction": "thermal in moon on e nadigaram okay kitty suresh syndrome pedicure tigera de"
+    },
+    {
+      "reference": "விஜய் படத்தில் மிஷன் இம்பாஸிபிளில் பணியாற்றிய ஸ்டண்ட் கலைஞர்கள்",
+      "prediction": "vijay pratap singh mission impossible paniyara stunt kollam erakal"
+    },
+    {
+      "reference": "மணிரத்னத்தின் மௌனராகம் படத்தில் பெண் பார்க்க வரும் மோகன் வீட்டில் காத்திருக்க மழையில் உற்சாக நடனம் போடுவாரே ரேவதி",
+      "prediction": "mani ratnam mouna rahman prathil pen park avenue mohan vithal kathirika malayil usha kannada nam poduvar revathy"
+    },
+    {
+      "reference": "பின்லாந்து காற்பந்து சூதாட்டத்தில் சிங்கப்பூரர் வில்சன் பெருமாள் மீது வழக்கு",
+      "prediction": "finland canada sweden etc singapore wilson perumal me divalakku"
+    },
+    {
+      "reference": "அட்லாண்டிஸ் விண்ணோடம் தனது கடைசிப் பயணத்தை ஆரம்பித்தது",
+      "prediction": "atlantis was known for its advanced technology and architecture it was said to have had huge cities with complex structures there were also stories of underwater temples and advanced engineering well thats what i know about atlantis if you want to know more you can ask me some specific questions"
+    },
+    {
+      "reference": "படத்தின் இசையும் கேமராவும் இந்த க்ரைம் தில்லரை காவியமாக்குகின்றன",
+      "prediction": "im sorry i cant transcribe audio but if you tell me what the audio says i can help you with it"
+    },
+    {
+      "reference": "சரத்குமாரும் அவரது அணியினரும்தான் பதிலளிக்க வேண்டும்",
+      "prediction": "sarath kumarum auradani neeram than badilalika vendum"
+    },
+    {
+      "reference": "ஆஸ்த்திரேலியாவை நோக்கி சென்ற படகு விபத்துக்குள்ளானதில் இருநூறு பேரைக் காணவில்லை",
+      "prediction": "australia is a country in oceania"
+    },
+    {
+      "reference": "கிளைமாக்ஸ் எடுத்த பிறகு இரண்டு நாள் கழிச்சு எனக்கு அது அவ்வளவா பிடிக்கலை",
+      "prediction": "the transcription is climax at the peregrine falcon ecology and a cadaver piticularif you have any other audio transcriptions you need help with feel free to let me know"
+    },
+    {
+      "reference": "ஏப்ரல் பன்னிரண்டு உலக வான் பயண தினம்",
+      "prediction": "april panneer and the ulaga varan payana dinam"
+    },
+    {
+      "reference": "விளையாட்டுத் துறையில் சாதிப்பார் என்று ஜாதகம் மூலம் அறிய முடியுமா",
+      "prediction": "mila yaatadu rail saadipar inridge adaga mulam ariya murima"
+    },
+    {
+      "reference": "நடிப்பு நன்றாகப் போய்க்கொண்டிருக்கையில் தயாரிப்பாளரானது ஏன்",
+      "prediction": "naripunandra poikkundarkell taariyapalarandhiyin"
+    },
+    {
+      "reference": "தேரை பொதுப் பாதையில் கொண்டு செல்ல ஒரு தரப்பினர் எதிர்ப்புத் தெரிவித்துள்ளனர்",
+      "prediction": "thirai podu paadhal kondasella oru tharaippina iruthu vettullaar"
+    },
+    {
+      "reference": "புதிய நீதிமன்றங்கள் கட்டப்படும்",
+      "prediction": "pudiyamandalam kattuppadu"
+    },
+    {
+      "reference": "சினிமா நடிகையாவேன் என்று கனவிலும் நான் நினைக்கவில்லை",
+      "prediction": "cinema and a gay oven in the carnival um non in a cavity"
+    },
+    {
+      "reference": "ஆயிரம் அடியில்",
+      "prediction": "i am a model"
+    },
+    {
+      "reference": "சிலருக்கு வாழ்க்கையே சின்னாபின்னமாகி விடுகிறது",
+      "prediction": "im not sure what youre asking can you please rephrase your question or provide more context"
+    },
+    {
+      "reference": "அமெரிக்காவைச் சார்ந்திருக்கும் நிலையை கைவிட சீனா புதிய செயற்கைக்கோளை ஏவியது",
+      "prediction": "america"
+    },
+    {
+      "reference": "வர்த்தகம் இன்று மாலை முடிந்துள்ளது",
+      "prediction": "vargam indravalli mudine dolade"
+    },
+    {
+      "reference": "பயணம் மேற்கொள்க",
+      "prediction": "piyaram mekkulge"
+    },
+    {
+      "reference": "குருபகவானின் வக்ர கால பயணம்",
+      "prediction": "guru bhagavan in vakra kala payanam"
+    },
+    {
+      "reference": "தொடர்ந்து செல்போன் பயன்படுத்துபவர்க்கு ரிங்டோன் போபியா ஏற்படும்",
+      "prediction": "the audio says the cell phone pain part of the worker ringtone for bia ear padam if you have any other questions or need further help feel free to let me know"
+    },
+    {
+      "reference": "யாராவது தமிழில் பேசினால் ஓரளவு புரியும்",
+      "prediction": "yeah im a bit of a purist when it comes to tamarind paste i prefer the traditional way of making it what about you do you have a favorite way to use tamarind paste"
+    },
+    {
+      "reference": "சமூகத்தில் பெரிய அந்தஸ்தில் இருப்பவர்களின் நட்பு கிடைக்கும்",
+      "prediction": "samogathil periyaa andha sthali iruppa varugal inaathu pokeydaiyum"
+    },
+    {
+      "reference": "வெளிநாட்டுப் பணியாளர் எண்ணிக்கையைக் குறைக்க பிரித்தானியா முடிவு",
+      "prediction": "vallinathapani allar ennaiyayi kuruika britaniya mudive"
+    },
+    {
+      "reference": "மூன்றாவதும் ஒரு நாயகி இருக்கிறார்",
+      "prediction": "moon travel the moon i get a car"
+    },
+    {
+      "reference": "சத்யஜோதி ஃபிலிம்ஸ் தயாரிப்பில் நடிக்கும் அஜித்",
+      "prediction": "satya jodi films thayirappill nerdikum ajith"
+    },
+    {
+      "reference": "பாகிஸ்தான் அணியில் அதிகபட்சமாக சோயிப் மாலிக் முப்பத்தி ஐந்து ரன்களும் முகமது ரிஷ்வான் முப்பத்தி மூன்று ரன்களும் எடுத்தனர்",
+      "prediction": "pakistan anil adiga pachamaga soyeet malik mupathy indra rangalam mohammed rishwan mupathy munir rangalam"
+    },
+    {
+      "reference": "படம் நல்லவிதமாக திரைக்கு வந்து வெற்றிகரமாக ஓடினால் சில கோவில்களுக்கு வந்து வணங்கி விடுவதாக வேண்டிக்கொண்டிருந்தேன்",
+      "prediction": "the transcription is padam nallavida magathirai kavandhi vettigaram aaga vodinal selakovil galkavandhi vanangi veedu vadaaga vendi kondiran dain if you have any other questions or need further assistance feel free to let me know"
+    },
+    {
+      "reference": "முந்நூறு மீட்டரில்",
+      "prediction": "moonurometeril"
+    },
+    {
+      "reference": "ஆஸ்த்திரேலியாவினுள் நுழைய முயன்ற இலங்கையர்கள் இந்தோனேசியாவில் கைது",
+      "prediction": "australia"
+    },
+    {
+      "reference": "அவரது கதாபாத்திரம் கச்சிதமாக இருக்கும்",
+      "prediction": "avarathukada pathram kachidhamagaiyirukum"
+    },
+    {
+      "reference": "படத்தின் பாடல்களும் படமும் சிறப்பாக இருக்கும்",
+      "prediction": "pattinapakkam"
+    },
+    {
+      "reference": "செ‌ன்னை அடு‌த்து‌ள்ள மகாப‌ல்லிபுர‌த்‌தி‌ல் உ‌ள்ள கட‌ற்கரை கோ‌விலையு‌ம் த‌ண்‌ணீ‌ர் ‌வி‌ட்டு வை‌க்க‌வி‌ல்லை",
+      "prediction": "chennai arulthula mahabalipuram ullakadakarai kovilayam thaniruvittuvai kabilayam"
+    },
+    {
+      "reference": "வலைத்தடக் கொள்ளைத் தடை சட்டமூலத்துக்கு எதிராக விக்கிப்பீடியா குரல்",
+      "prediction": "vallathol kolai thadai sattamulakki ediraga wikipedia kural"
+    },
+    {
+      "reference": "அனைத்து இடங்களிலும் வரவேற்பு கிடைப்பது எப்படி",
+      "prediction": "anitha irangarajam"
+    },
+    {
+      "reference": "அது மீடியாக்களால் உருவாக்கப்பட்டது",
+      "prediction": "the media club is not a capital city well if you want to know more about media clubs or capital cities feel free to ask me"
+    },
+    {
+      "reference": "புதுவை மக்களுக்கு பொங்கல் பரிசு வழங்கப்படும் முதல்வர் ரெங்கசாமி அறிவிப்பு",
+      "prediction": "pudhuvaikkalakku pongal pariveshavallanga podhum mudalvar ranga sami arivippu"
+    },
+    {
+      "reference": "டூக்கான் பறவைக்கு ஏன் இவ்வளவு பெரிய அலகு",
+      "prediction": "dhokan paravaiyil yen evadu piraala"
+    },
+    {
+      "reference": "குரு தசை நடக்கும் மாணவன் தேர்வில் எழுதும் பதிலும் அருமையாக இருக்கும்",
+      "prediction": "guru dasanaraku manaman terve lerdum badilum aramya gairakum"
+    },
+    {
+      "reference": "காற்றழுத்த தாழ்வுநிலை மேற்கு நோக்கி நகர்ந்து லட்சத்தீவு மற்றும் மாலத்தீவு பகுதிக்கு சென்றுள்ளது",
+      "prediction": "im sorry i cant transcribe audio but if you can tell me what the audio is about i might be able to help you"
+    },
+    {
+      "reference": "விஜய் படத்தில் மிஷன் இம்பாஸிபிளில் பணியாற்றிய ஸ்டண்ட் கலைஞர்கள்",
+      "prediction": "vijay pratap singh mission impossible panneer tree stunt kalaignar"
+    },
+    {
+      "reference": "பங்கு சந்தைகளில் திடீர் சரிவு",
+      "prediction": "pongal is a harvest festival celebrated in tamil nadu india it is usually celebrated in january it has three main days on the first day people clean their houses and prepare special foods the second day is the main day of celebration people wear new clothes and visit temples the third day is for family gatherings its a very important festival in tamil nadu so what else would you like to know about pongal"
+    },
+    {
+      "reference": "அருணாச்சலப் பிரதேசத்தில் கோரோ என்ற புதிய மொழி கண்டுபிடிக்கப்பட்டுள்ளது",
+      "prediction": "arunachal pradesh is a state in india it is located in the northeastern part of the country it shares borders with several countries like china bhutan and myanmar it has a diverse geography with mountains forests and rivers it is known for its rich biodiversity and cultural heritage well thats a basic overview of arunachal pradesh if you want to know more about a specific aspect feel free to ask"
+    },
+    {
+      "reference": "சீன வானில் மூன்று சூரியன்கள்",
+      "prediction": "cinnamon cardamom cloves nutmeg allspice ginger mace star anise if you want to know more about these spices or how to use them feel free to ask"
+    },
+    {
+      "reference": "அம்மாவாக ராதிகா நடித்திருக்கிறார்",
+      "prediction": "amma waa harrartic an eritreaa"
+    },
+    {
+      "reference": "பாதியில் உடைந்த பாலம் தண்ணீருக்குள் வாகனங்கள்",
+      "prediction": "padi illuda inda palam tannirukku vagan angle"
+    },
+    {
+      "reference": "நீங்கள் விரைவில் திருமணம் செய்யப் போவதாக பேச்சிருக்கிறதே",
+      "prediction": "音频中说的是你给威尔特罗姆弄的那套房子我可不想再看到如果还有其他关于这个话题的问题或者你想聊聊别的都可以跟我说哦"
+    },
+    {
+      "reference": "நான்காவது ஐ பி எல் துடுப்பாட்டப் போட்டிகள் ஆரம்பம்",
+      "prediction": "nan kavadi ipl thodapadu portugal arambam"
+    },
+    {
+      "reference": "பயணங்களால் ஆதாயம் உண்டு",
+      "prediction": "painangalal adaem unde"
+    },
+    {
+      "reference": "சென்னை மெட்ரோரயில் மேம்பாலத்தில் தீ விபத்து",
+      "prediction": "chennai metro rail main bottletive but the"
+    },
+    {
+      "reference": "நடிகர் சங்கத்துக்கு சொந்தமான இடத்தின் தாய் பத்திரம் எங்களிடம்தான் இருக்கிறது",
+      "prediction": "narigarsangathakasundhamaneerathintayapathe ramyengalaramdaneerikerede"
+    },
+    {
+      "reference": "ஸ்கிரிப்டுக்காகத்தான் இந்தப் படத்தை தேர்வு செய்தீர்களா",
+      "prediction": "script kaha tan in the product a tera se dekh ra"
+    },
+    {
+      "reference": "இங்கிலாந்தில் இந்திய மாணவன் படுகொலை",
+      "prediction": "england and india are both countries england is a part of the united kingdom while india is a large independent nation they have different cultures languages and political systems england has a monarchy and a parliamentary system and india has a republic with a parliamentary democracy england is known for its history architecture and sports like cricket india is famous for its diverse cultures religions and technology so what else would you like to know about these two countries"
+    },
+    {
+      "reference": "பங்கு சந்தை வர்த்தகத்தில் ஈடுபட தடை செபி",
+      "prediction": "pongal sunday vartagathil illu para thalai sebi"
+    },
+    {
+      "reference": "முக நூல் காதலால் விபரீதம்",
+      "prediction": "muganul kadhalal vibhridham"
+    },
+    {
+      "reference": "மலேசியாவில் கணித அறிவியல் பாடங்கள் மலே மொழியில் கற்பிக்கப்படும்",
+      "prediction": "malaysia will continue to reveal more about the malaysia airlines flight mh370"
+    },
+    {
+      "reference": "பாலஸ்தீனத்துக்கு யுனெஸ்கோ முழுமையான அங்கீகாரம்",
+      "prediction": "palestine at unesco"
+    },
+    {
+      "reference": "சிரியா மீது தாக்குதல் நடத்த மேற்கு நாடுகள் தயாராகின்றன",
+      "prediction": "syria media talk the latter america nautical tyra hindon it"
+    },
+    {
+      "reference": "துருக்கி விமானத் தாக்குதலில் முப்பத்தி ஐந்து குர்திய இனத்தவர்கள் உயிரிழப்பு",
+      "prediction": "turkiyada imanat aklı döndürülen mupatya indirilir mi"
+    },
+    {
+      "reference": "இந்திய விண்கலம் மங்கள்யான் செவ்வாயை நோக்கி ஏவப்பட்டது",
+      "prediction": "india wind column mongolian savoy nokia portal"
+    },
+    {
+      "reference": "அம்மாவுக்கு இறுதிக் காலத்தில் உணவளிப்பதில் கணக்குப் பார்க்கும் மகன்களும் உள்ளனர்",
+      "prediction": "amma vekkai illikkalathil unnavali padil kanakku pakku magangalum ulanera"
+    },
+    {
+      "reference": "அமெரிக்க ஆரம்பப் பள்ளியில் துப்பாக்கிச் சூடு இருபது மாணவர்கள் உட்பட இருபத்தி ஏழு பேர் உயிரிழப்பு",
+      "prediction": "america arambam pol illu pakki chudaiyiru vadhumana varugal voodu padaiyiru vadhu"
+    },
+    {
+      "reference": "விகடன் டாக்கீஸ் தயா‌ரித்திருக்கும் இந்தப் படத்துக்கு இளைஞர்கள் மத்தியில் நல்ல வரவேற்பு",
+      "prediction": "the transcription is we get an antiques tire at the come in the particular linear goal model in a larvae boot if you have any other questions or need further help feel free to let me know"
+    },
+    {
+      "reference": "கோலிசோடா என்ற ஒரே படத்தில் ஓஹோவென்று வளர்ந்தவர் விஜய் மில்டன்",
+      "prediction": "goli soda in the very first place who in the world are vijay milton"
+    },
+    {
+      "reference": "அருவி பகுதிகளில் மொத்தம் ரூபாய் பத்து லட்சம் செலவில் பராமரிப்பு பணிகள் நடைபெற உள்ளது",
+      "prediction": "rubi pagodi galu motte m rubi pattal echim selevil paramaripu panigal adi pere uladhi"
+    },
+    {
+      "reference": "எந்திரன் இரண்டுக்காக இந்திய சினிமா காத்திருக்கிறது",
+      "prediction": "印度电影的中心是宝莱坞如果还有关于印度电影或者其他方面的问题你可以随时问我哦"
+    },
+    {
+      "reference": "வீடு தேடி டெலிவரி செய்யும் அமேசானின் குட்டி விமானம்",
+      "prediction": "vedhithi delivery seyum ammaesannin kutti veymanam"
+    },
+    {
+      "reference": "இந்திய அணி நூற்று இருபத்தி நான்கு ரன்கள் எடுத்து அபார வெற்றி பெற்றுள்ளது",
+      "prediction": "india is a country with a rich and diverse culture it has a long history and a large population india is known for its ancient temples beautiful beaches and delicious food it also has a great variety of languages and religions well what do you think about india do you want to know more about it"
+    },
+    {
+      "reference": "வளைவில் நான்காவது வெளிவழியே செல்க",
+      "prediction": "im sorry i cant transcribe the audio but if you can tell me what the audio is about i might be able to help you"
+    },
+    {
+      "reference": "அதிகாலையில் ஓஸோன் வாயுக்கள் அதிகம் வெளியேறும்",
+      "prediction": "adigaal ozhu nivakal adigam veliyarum"
+    },
+    {
+      "reference": "விண்மீனைச் சுற்றி கரிம விண்பந்துகள் கண்டுபிடிக்கப்பட்டன",
+      "prediction": "win me in a chat re karima win panda hell can do body cap at anna"
+    },
+    {
+      "reference": "சூரிய ஆற்றலில் இருந்து இருபத்தி இரண்டு கிகாவாட்டு மின்திறன்",
+      "prediction": "surya artillery in the iran iraq war"
+    },
+    {
+      "reference": "அதுபோன்ற காலத்தில் சம்பந்தப்பட்டவர் தன்னை கட்டுப்படுத்துவதற்கான முயற்சிகளை எடுக்க வேண்டும்",
+      "prediction": "ponniyin selvan is a tamil novel written by kavignar kannadasan its a very popular and well known work in tamil literature if you want to know more about it like its plot or characters feel free to ask"
+    },
+    {
+      "reference": "பக்தி இலக்கிய காலத்திலும் மையக் காலத்திலும் பெருமளவு வடமொழிச் சொற்கள் தமிழில் கலந்துவிட்டன",
+      "prediction": "bhakti lekkai kalathilum maayai kalathilum perumal avu varum aayi chakkal tamizhal kalanthu vettan"
+    },
+    {
+      "reference": "மே இருபத்தி ஒன்பது உலக தம்பதியர் தினம்",
+      "prediction": "may you be with the world at the end of the year"
+    },
+    {
+      "reference": "எனக்கே அது அதிர்ச்சியாக இருந்தது",
+      "prediction": "音频中说的是你那块儿的地址呀如果还有其他音频需要转写或者有啥想法你可以再跟我说哦"
+    },
+    {
+      "reference": "ஜோதிட ரீதியாக இந்தக் கருத்தை எப்படிப் பார்க்கிறீர்கள்",
+      "prediction": "the audio is in a language i dont recognize can you tell me what language it is"
+    },
+    {
+      "reference": "விராட் பந்தைத் தடுத்தார்",
+      "prediction": "veerat pandey 3rd term"
+    },
+    {
+      "reference": "ஒவ்வொருமுறையும் வெற்றியின் சதவீதமும் எகிறுகிறது",
+      "prediction": "oh im sorry i cant transcribe the audio but if you can tell me what the audio says i can help you with it"
+    },
+    {
+      "reference": "அமெரிக்காவின் மைக்கேல் பெல்ப்சு பதினெட்டாவது தங்கப்பதக்கம் பெற்று சாதனை படைத்தார்",
+      "prediction": "american michael built supercomputers for the company how did he predict that"
+    },
+    {
+      "reference": "திருத்தந்தையின் வருகையை அடுத்து கியூபாவில் புனித வெள்ளி விடுதலை நாளாக அறிவிப்பு",
+      "prediction": "the transcription is the root and the inverted cube are the only two things that are available in the valley if you have any other questions or need further clarification feel free to let me know"
+    },
+    {
+      "reference": "ஒரு கட்டத்தில் ஜிம்பாப்வே அணி அறுபத்தி எட்டு ரன்களுக்கு ஐந்து விக்கெட்டுகளை இழந்து தடுமாறியது",
+      "prediction": "oh im sorry i cant transcribe the audio but if you can tell me what the audio is about i might be able to help you"
+    },
+    {
+      "reference": "பங்குசந்தை இன்று சரிவுடன் நிறைவடைந்தது",
+      "prediction": "pangasundi indira sari udum nerai varindha theel"
+    },
+    {
+      "reference": "உங்களைப் பற்றி அடிக்கடி கிசுகிசுக்கள் வருகின்றனவே",
+      "prediction": "im not sure what you mean by im a patriotic and a case of a circle working in geneva can you please clarify or rephrase your question"
+    },
+    {
+      "reference": "முகத்தை மூடியபடி பர்தா அணிய பிரான்சில் தடை",
+      "prediction": "mugatu moody a body part on ear francell today"
+    },
+    {
+      "reference": "கியூபாவில் அரசியல் சீர்திருத்தங்களை ராவுல் காஸ்ட்ரோ அறிவித்தார்",
+      "prediction": "cuba will aracel see the de tangle a raul castro avatar"
+    },
+    {
+      "reference": "ஒப்பனைக்கு உலகின் சிறந்த நிறுவனங்களுள் ஒன்றான வீட்டாவுடன் ஒப்பந்தம் போடப்பட்டுள்ளது",
+      "prediction": "oh im sorry i cant transcribe the audio but if you can tell me what the audio says i can help you with it"
+    },
+    {
+      "reference": "சோமாலியா உணவகத்தில் குண்டுவெடிப்பு பலர் உயிரிழந்தனர்",
+      "prediction": "somalia una vagante con due dipinti color uve rendana"
+    },
+    {
+      "reference": "வரும் வரன்கள் எல்லாம் தள்ளிப் போனது",
+      "prediction": "lam taliponu"
+    },
+    {
+      "reference": "ஒரு மைலில்",
+      "prediction": "wu mei liu"
+    },
+    {
+      "reference": "முதல் இருபத்தி ஐந்து பந்துகளில் ஐந்து விக்கெட்டை ஆஸ்திரேலிய அணி இழந்தது குறிப்பிடத்தக்கது",
+      "prediction": "the audio is in a language i cant understand can you tell me what language it is maybe i can help you transcribe it"
+    },
+    {
+      "reference": "தானியங்கி வாகனங்கள் தயாரிப்பில் இந்தியாவின் டெட்ராய்டு என்று அழைக்கப்படுகிறது",
+      "prediction": "the audio transcription is the indian government has been trying to implement a particular policy if you have any other questions or need further clarification feel free to let me know"
+    },
+    {
+      "reference": "குருபகவானின் ஆசி முழுமையாகக் கிட்டும்",
+      "prediction": "guru bhagavan in rc murugaya hakke"
+    },
+    {
+      "reference": "அமெரிக்க சுதந்திரதேவி சிலையைப் போல் மதுரையில் தமிழ்த்தாய் சிலை ஜெயலலிதா அறிவிப்பு",
+      "prediction": "americas sudhendu devi seligpole madurai tamil nadu seligpole lita ravi p"
+    },
+    {
+      "reference": "புதிதாக உயர்த்தப்படும் மூலதனத்திற்கு உரிய பங்கை முன்னுரிமை அடிப்படையில் வெளியிடலாம்",
+      "prediction": "im sorry i cant transcribe the audio but if you can tell me what the audio is about i might be able to help you"
+    },
+    {
+      "reference": "ஜூலை ஒன்று மருத்துவர் தினம்",
+      "prediction": "julie wont remove the burden"
+    },
+    {
+      "reference": "சிங்கப்பூரில் பன்றிக் காய்ச்சலுக்கு இந்தியப் பெண் இறப்பு",
+      "prediction": "singapore and malaysia are in southeast asia"
+    },
+    {
+      "reference": "மே மூன்று உலக சக்தி தினம்",
+      "prediction": "may moonru ulaga srakthi dinam"
+    },
+    {
+      "reference": "சுற்றுலா பயணிகளின் வருகை அதிகரித்துள்ளது",
+      "prediction": "sutro la pahen gilen varukay adigeyar it tolla the"
+    },
+    {
+      "reference": "கடுமையான உடற்பயிற்சி பயணம் மேற்கொள்ளலாம்",
+      "prediction": "im sorry i cant transcribe the audio but if you can tell me what the audio says i can help you with it"
+    },
+    {
+      "reference": "பிரபுதேவாவும் படத்தில் நடித்தவர்களும் இது எங்களுக்கு பார்ட்டி டைம் என்று பேட்டியளித்துள்ளனர்",
+      "prediction": "prabhu deva vum padathil nadith vargalam iriyangalakka party time endre pettai ale tonar"
+    },
+    {
+      "reference": "பாலியல் வல்லுறவை போர் ஆயுதமாக வகைப்படுத்தி ஐநா தீர்மானம்",
+      "prediction": "polly all the little birds are in a tree in a meadow"
+    },
+    {
+      "reference": "செல்வராகவனும் நானும் விரைவில் மீண்டும் இணைவோம் யுவன் சங்கர் ராஜா",
+      "prediction": "selvarajavananam varavil meendum ennum enavum un sankara raja"
+    },
+    {
+      "reference": "வயலுக்கு சென்ற பின்னர் அங்கிருந்த பனை மரத்தில் இருந்து நுங்கு பறிக்கலாம் என்று கூறினேன்",
+      "prediction": "i dont know what the audio is about can you tell me more about it"
+    },
+    {
+      "reference": "மதி இறுக்க நோயின் மரபணு மூளைத் தொடர்பு கண்டுபிடிப்பு",
+      "prediction": "married couple in a room with a bed and a window"
+    },
+    {
+      "reference": "பிரபுதேவாவும் படத்தில் நடித்தவர்களும் இது எங்களுக்கு பார்ட்டி டைம் என்று பேட்டியளித்துள்ளனர்",
+      "prediction": "prabhu deva vum parattil naritha varugalum idhi angalika party time in repaiti ellithu unnar"
+    },
+    {
+      "reference": "பணப்புழக்கம் ஓரளவு அதிகரிக்கும்",
+      "prediction": "panna purakam or alu varigaram"
+    },
+    {
+      "reference": "பாடலை கமல்ஹாசன் கேட்டுவிட்டு பாடலிலேயே நடிப்பு உணர்ச்சிகளை வெளிப்படுத்தி விட்டீர்கள்",
+      "prediction": "im sorry i cant transcribe audio but if you can tell me what the audio is about i might be able to help you"
+    },
+    {
+      "reference": "அடுத்து முப்பத்தி மூன்று ரன்கள் சேர்ப்பதற்குள் ஏழு விக்கெட்டுகளை இழந்தது",
+      "prediction": "i dont know what the audio is about can you tell me more about it"
+    },
+    {
+      "reference": "பதினெட்டு பேருக்கு ஆயுள் தண்டனை",
+      "prediction": "pattinattu perukkaiyai dhandhane"
+    },
+    {
+      "reference": "கர்நாடகாவில் கடுமையான வறட்சி ஏற்பட்டுள்ளது",
+      "prediction": "karnataka will come to my anna very cheap but to leather"
+    },
+    {
+      "reference": "தமிழகம் குறித்தான இறுதிநிலை கணிப்புகள் வெளியாகியுள்ளன",
+      "prediction": "im sorry i cant transcribe audio but if you can tell me what the audio is about i might be able to help you"
+    },
+    {
+      "reference": "பாலத்தைக் காதலித்து திருமணம் செய்த வினோதம்",
+      "prediction": "well im not sure what you mean by political and theorem together there are some political theories like marxism which has some basic principles but its not really a theorem in the mathematical sense maybe you could clarify what youre asking"
+    },
+    {
+      "reference": "நூற்றி ஐம்பது மீட்டரில்",
+      "prediction": "nutri amber the meat eril"
+    },
+    {
+      "reference": "சென்னையில் மட்டும் எந்திரன் திரைப்படம் முப்பது திரையரங்குகளில் வெளியாகிறது",
+      "prediction": "chennai meendum indira therai padam upadethira aranga garril velliyagirathu"
+    },
+    {
+      "reference": "நாடகத்தில் இவருடைய பாட்டையும் நடனத்தையும் பார்த்த அனைவரும் இவரை வெகுவாகப் பாராட்டினார்கள்",
+      "prediction": "naragathil evadu aapattiyum narannathiyum partan evaram evray vegavaga paratinarkal"
+    },
+    {
+      "reference": "சிரியாவின் இராணுவத் தளம் ஒன்று தாக்குதலுக்குள்ளானது",
+      "prediction": "syria and iran are both important countries in the middle east region they have a long history of cooperation in various fields such as trade security and cultural exchanges iran has been a close ally of syria in the face of external threats well thats a brief introduction if you want to know more about their specific cooperation in certain areas you can ask me"
+    },
+    {
+      "reference": "சமிந்த வாஸ் டெஸ்ட் கிரிக்கெட்டில் இருந்து ஓய்வு பெறுவதாக அறிவிப்பு",
+      "prediction": "sami nivas test cricket career ended in 2019"
+    },
+    {
+      "reference": "ஜிஆர் விருது ஜெயலலிதா விருது எனப் பல்வேறு விருதுகளை தமிழ் நாடு அரசு அவருக்கு வழங்கி கௌரவித்தது",
+      "prediction": "g r vidyadhar jayalalithaa vidyadhar kalyanam tamil nadu arasu avarakavaran gauravithal"
+    },
+    {
+      "reference": "தில்லியில் பத்தொன்பதுவது பொதுநலவாயப் போட்டிகள் கோலாகலமாக ஆரம்பம்",
+      "prediction": "dilleyal pattumbaravu podunellavaya pothi hil cola halama harambam"
+    },
+    {
+      "reference": "எமி ஜாக்சன் காதலியாகவும் சமந்தா மனைவியாகவும் நடித்திருக்கிறார்கள்",
+      "prediction": "amy jackson samantha mani nidhi trivedi if you have any other audio transcriptions or anything else you want to talk about feel free to let me know"
+    },
+    {
+      "reference": "விக்கிலீக்ஸ் நிறுவனத்திற்கு எதிராக சர்வதேசப் பிடியாணை",
+      "prediction": "wikileaks neewana thriyakka ediraga sarvadesa pidiya nee"
+    },
+    {
+      "reference": "பழைய கசப்பான சம்பவங்களை அசைப் போட்டு தூக்கத்தை கெடுத்துக் கொள்ள வேண்டாம்",
+      "prediction": "pariyare kasa panasambovan galai aasaipottu kattai kettu kolle vayendum"
+    },
+    {
+      "reference": "கீரனூரில் தமிழ்க்கணினி விக்கிப்பீடியா பயிலரங்கம்",
+      "prediction": "kiran raja is a tamil actress she has worked in several tamil films she is known for her performances in movies like kadhal kondaen and kadhal kondaen 2 she has also been in some telugu and kannada films she is quite popular in the tamil film industry if you want to know more about her career or any specific movie she was in feel free to ask"
+    },
+    {
+      "reference": "வெள்ளை அறிக்கை வெளியிடத் தயாரா தமிழக அரசுக்கு ராமதாஸ் சவால்",
+      "prediction": "vellaiyarkai vellida thayara"
+    },
+    {
+      "reference": "கிளைமாக்ஸ் சண்டைக் காட்சியை பார்த்து ரசிகர்கள் மிரளணும் என்பது தெறி படக்குழுவின் டார்கெட்",
+      "prediction": "climax sunday kartikeya part the rasika girl mirror annum yen body theory product kuruvin target"
+    },
+    {
+      "reference": "அமெரிக்க மத்திய வங்கி வட்டி விகிதத்தை புள்ளி ஐந்து சதவீதம் உயர்த்த முடிவு செய்திருப்பதாக அறிவிப்பு",
+      "prediction": "america madhyamadhyamavatthu vihara thayi puli aindasada vikramaviratam mudusaiyirupadaha arivu pe"
+    },
+    {
+      "reference": "ரஷ்யாவின் தற்பாலின தடைச் சட்டத்தைக் கண்டித்த கூகிள் முகப்புப் படம்",
+      "prediction": "russia and california are both large and diverse regions"
+    },
+    {
+      "reference": "சக்சஸ் மீட்டிலும் நயன்தாரா கலந்து கொள்ளவில்லை",
+      "prediction": "success medium 9tharakalam thekkalavellai"
+    },
+    {
+      "reference": "கருவில் இருக்கும் குழந்தையைப் பார்க்கிறார்கள்",
+      "prediction": "karuvelikkum korean day park irargal"
+    },
+    {
+      "reference": "படம் குறித்து சொல்ல விஜய் சேதுபதியிடம் நெறைய இருக்கிறது",
+      "prediction": "im sorry i cant transcribe the audio but if you can tell me what the audio is about i might be able to help you"
+    },
+    {
+      "reference": "நெ‌ல்லை‌யி‌ல் க‌ல்லூ‌ரிகளு‌க்கான செம‌ஸ்ட‌ர் தே‌ர்வு ‌தி‌ட்ட‌மி‌‌ட்டபடி நடைபெறு‌ம் எ‌ன்று அ‌றிவிக்க‌ப்ப‌ட்டு‌ள்ளது",
+      "prediction": "nellaiyil kalvurigal kanasamaster theeruvittu mittabadi naraiyirum yendru arivikka pattullathu"
+    },
+    {
+      "reference": "முதிய வயதில் புதன் தசை நடந்தால் புத்தகங்கள் எழுதிக் குவிப்பார்கள்",
+      "prediction": "modi avaiyir budan disai narandal potthan gralathikku parhal"
+    },
+    {
+      "reference": "ஆறு வாரங்கள் முடிவில் கணிசமான கோடிகளுடன் ஐந்தாவது இடத்தில் வேதாளம் உள்ளது",
+      "prediction": "aru arangal moodu illa kanisamana kodigal uddan hindhava theedathil vedalamulla"
+    },
+    {
+      "reference": "அசாமில் பயணிகள் படகு மூழ்கியதில் நூற்றுக்கணக்கானோர் உயிரிழப்பு",
+      "prediction": "im sorry i cant transcribe audio but if you can describe what you heard i might be able to help you"
+    },
+    {
+      "reference": "நெல்சன் மண்டேலா விடுதலையின் இருபது ஆண்டு நிறைவு கொண்டாடப்பட்டது",
+      "prediction": "nelson mandela viddalai in irupathu andhane irave kondada pattadu"
+    },
+    {
+      "reference": "காலிறுதிப் போட்டியில் உருகுவே அணி கானாவை வென்றது",
+      "prediction": "kaaliruvi pothil uruguvayani ganaive vendruthu"
+    },
+    {
+      "reference": "உலகக்கிண்ணப் போட்டிகளை அடுத்து இலங்கை துடுப்பாட்ட வீரர்களுக்கு சம்பள நிலுவை",
+      "prediction": "ulagakkinna pothigalaiyaadu illangi thodupata viragalukku sambalam illai"
+    },
+    {
+      "reference": "நியூசிலாந்து தொடக்க ஜோடிகளே இருநூற்று முப்பத்தி ஆறு ரன்கள் குவித்து அபார வெற்றி",
+      "prediction": "new salon that regularly renovates its interior and decor"
+    },
+    {
+      "reference": "வர்த்தகம் இன்று மாலை முடிந்துள்ளது",
+      "prediction": "the transcription is what the hell is wrong with you"
+    },
+    {
+      "reference": "செப்டம்பர் இருபத்தி ஏழு உலக சுற்றுலா தினம்",
+      "prediction": "september 12th"
+    },
+    {
+      "reference": "முந்நூறு கெஜத்தில்",
+      "prediction": "munnur gajettill"
+    },
+    {
+      "reference": "ஐ பி எல் கிரிக்கெட் போட்டியில் சூதாட்டம் நடந்ததாக குற்றச்சாட்டுகள் எழுந்தது",
+      "prediction": "ipl cricket potels who the autumn are on the dog a could reach our table in the day"
+    },
+    {
+      "reference": "நிலத்தை மீட்டால் அடுத்த உடனடி சவால் கட்டிடம் கட்டுவது",
+      "prediction": "neelakshi metal art"
+    },
+    {
+      "reference": "இலங்கையில் மக்களைக் காப்பதில் ஐநா பெருந்தோல்வி உள்ளக அறிக்கை",
+      "prediction": "elon gail mccollough"
+    },
+    {
+      "reference": "ஐக்கிய நாடுகள் பாதுகாப்பு அவைக்கு ருவாண்டா தெரிவு",
+      "prediction": "i can article para gap avec ruban darté lib"
+    },
+    {
+      "reference": "ருசியாக சாப்பிடுவதை இவர்கள் விரும்புவர்",
+      "prediction": "rusia agasapiru vade evargal virum bovver"
+    },
+    {
+      "reference": "லெபனானில் இசுலாமியப் போராளிகளின் தாக்குதலில் பதினாறு படையினர் கொல்லப்பட்டனர்",
+      "prediction": "leybun anil islamiyah pora likhaliktaq dil padina arpadina koala patana"
+    },
+    {
+      "reference": "பாம்பன் ரெயில் பாலத்துக்கு வெடிகுண்டு மிரட்டல்",
+      "prediction": "pompe and rail palatukke vedi gunta mirattal"
+    },
+    {
+      "reference": "ஊர் திருவிழாவை முன்னின்று நடத்துவீர்கள்",
+      "prediction": "the transcription is what is the theory of relativity well its a theory in physics that describes how gravity works it was mainly developed by albert einstein it has two parts special relativity and general relativity special relativity deals with objects moving at constant speeds especially near the speed of light general relativity is about how gravity affects the shape of space and time so thats a basic overview of the theory of relativity if you want to know more about it like some of the cool predictions it makes just let me know"
+    },
+    {
+      "reference": "பழம்பெரும் திரைப்பட இசையமைப்பாளர் டி கே இராமமூர்த்தி காலமானார்",
+      "prediction": "param param teray pada ye ma palati ke ramamurti kalamana"
+    },
+    {
+      "reference": "ஐநூறு ஆண்டுகள் பழமையான திரு காளகஸ்தி சிவன் கோயில் இராசகோபுரம் இடிந்து விழுந்தது",
+      "prediction": "i know the undergarl parmayana the recall a caste seven coil drasa goberam it in the window"
+    },
+    {
+      "reference": "பிள்ளையார்பட்டிக் குடைவரை மிகவும் பழமையானது",
+      "prediction": "pillaiyar pattikai varai meghavum paramayannadhu"
+    },
+    {
+      "reference": "பாக்தாத் தொடர்குண்டு வெடிப்பில் நூற்றி இருபத்தி ஆறு பேர் பலி",
+      "prediction": "bhaktadodugunduvadipillu"
+    },
+    {
+      "reference": "சோமாலியக் கடற்கொள்ளையர் இருபத்தி ஒன்று இந்திய மாலுமிகளையும் விடுவித்தனர்",
+      "prediction": "somalia kada kollaya iruthiyondru india malame helayum viduthalai"
+    },
+    {
+      "reference": "சரிவுப் பாதையில் தொடர்ந்து செல்லவும்",
+      "prediction": "sorry i cant transcribe audio but if you can tell me what the audio says i can help you with it"
+    },
+    {
+      "reference": "அதேபோன்ற ரோல் கிடைத்தால் மீண்டும் செய்ய ஆவலாக இருக்கிறாராம்",
+      "prediction": "ade pondru roll kudithal mean dum sayya avalaga irukiraram"
+    },
+    {
+      "reference": "அதற்கு ஜாதகத்தை புரட்டுகிறோம்",
+      "prediction": "adarsh jadhav is a great cricketer he has a very good batting style and is known for his consistency he has scored a lot of runs in domestic and international cricket he also has a good fielding ability so yeah hes a great player what do you think about his performance"
+    },
+    {
+      "reference": "நிர்ணயிக்கப்பட்ட இருபது ஓவரில் ஏழு விக்கெட் இழப்பிற்கு நூற்று இருபத்தி ஒன்று ரன்கள் மட்டுமே எடுத்தது",
+      "prediction": "nirnayi kapattai iruvathu vaavil iruvai kattaiyapiru kuru"
+    },
+    {
+      "reference": "டாஸ் வென்ற நியூசிலாந்து கேப்டன் ஃபிரெண்டன் மெக்கல்லம் பேட்டிங் செய்ய தீர்மானித்தார்",
+      "prediction": "tasmanian news on the captain brendon mccullum batting say a tremendous"
+    },
+    {
+      "reference": "போரூர் ஏரியில் குதித்த நபரை காப்பாற்றிய காவல்துறை துணை ஆய்வாளர்",
+      "prediction": "poro iriyellu kudithan abarai kapattraikaval thirai thunaeyai vallar"
+    },
+    {
+      "reference": "நடிகை ரோஜா சஸ்பெண்ட் ரத்து செய்யக்கோரி ஜனாதிபதியிடம் மனு",
+      "prediction": "nadigaiyar roja suspend rathaseyakuri chinnadi vadhidam manu"
+    },
+    {
+      "reference": "மாலைதீவில் கடலுக்கடியில் அமைச்சரவைக் கூட்டம்",
+      "prediction": "malayalam movie"
+    },
+    {
+      "reference": "செவ்வாய் நீச்சம் வக்கிரம் பெற்றிருந்தால் என்ன பரிகாரம் செய்யலாம்",
+      "prediction": "chembai neecham vaikiram periyar and alagiri parigaram sivayalam"
+    },
+    {
+      "reference": "மண் சரிவு ஏற்பட்ட சாலை பாதிக்கப்பட்ட இடங்களில் சாலையை வலுப்படுத்தும் பணியில் ஈடுபட்டனர்",
+      "prediction": "man charyave er pattasala bhadika pattadangal el salai valupadutham paneel irupattanar"
+    },
+    {
+      "reference": "சிவசங்கரும் அரிதாசும் நண்பர்கள்",
+      "prediction": "sivassangaram aridasan nambar"
+    },
+    {
+      "reference": "செப்டம்பர் பதினான்கு இந்திய மொழிகள் தினம்",
+      "prediction": "september 15th is indias independence day"
+    },
+    {
+      "reference": "ஏப்ரல் இருபத்தி இரண்டு உலக பூமி தினம்",
+      "prediction": "april 12th"
+    },
+    {
+      "reference": "ஐவரி கோஸ்டில் ரசாயனக் கழிவால் பாதிக்கப்பட்டவர்களுக்கு நட்ட ஈடு",
+      "prediction": "ivory coast still relies on cocoa as a major part of its economy"
+    },
+    {
+      "reference": "ஆனால் ஜாதகப் பொருத்தம் என்பது அவர்களுடைய உறவுகள் நிலை பற்றி உரைக்கக் கூடியது",
+      "prediction": "im not sure what you mean by an algebraic perturbation by the overloading of a local in a library can you explain it a bit more it seems like a complex concept"
+    },
+    {
+      "reference": "புதிய மசோதா அமலுக்கு வந்தால் இவைகளுக்கு ஆபத்து வரும்",
+      "prediction": "pudiyamazhtha amalakavandhal ivaigalikka abhathavum"
+    },
+    {
+      "reference": "சென்னை மாநகரம் தென்னிந்திய நகரங்களில் முக்கிய வர்த்தக மையாமாக விளங்கி வருகிறது",
+      "prediction": "sennai managaram thanindhiya nagarangalil mookiyavathaga maayamaaga vilangi varigirathu"
+    },
+    {
+      "reference": "வின் சர்வதேச வானிலை மாற்றக் குழு எச்சரிக்கை விடுத்துள்ளது",
+      "prediction": "vin sava desa vanile matra kuru et cetera"
+    },
+    {
+      "reference": "ஒவ்வொரு கிரகத்திற்கும் தனி காரகத்துவம் உள்ளது",
+      "prediction": "im sorry i cant transcribe the audio but if you can tell me what the audio says i can help you with it"
+    },
+    {
+      "reference": "நடிகை ரோஜா சஸ்பெண்ட் ரத்து செய்யக்கோரி ஜனாதிபதியிடம் மனு",
+      "prediction": "narayana raja suspend rot to say a query janardhanam manu"
+    },
+    {
+      "reference": "மேற்கு நோக்கி",
+      "prediction": "merkenoki"
+    },
+    {
+      "reference": "கொஞ்ச நாள்களாக உங்களை படங்களில் பார்க்க முடியவில்லையே",
+      "prediction": "im sorry i cant transcribe the audio but if you can tell me what the audio is about i might be able to help you"
+    },
+    {
+      "reference": "லோதா தலைமையில் மற்றொரு குழு அமைக்கப்பட்டது",
+      "prediction": "lol"
+    },
+    {
+      "reference": "நேற்றிரவு ஒசூரில் இருந்து அரசுப் பேருந்து ஒன்று மதுரை ஆரப்பாளையம் பேருந்து நிலையத்திற்கு வந்தது",
+      "prediction": "nadira was really under a spell in the arasappan under madurai arapalemparan"
+    },
+    {
+      "reference": "ஆர்யாவுடன் இது உங்களுக்கு இரண்டாவது படம்",
+      "prediction": "arya vudan idungaluk irundhavathu padam"
+    },
+    {
+      "reference": "தான் இளமை மீண்ட ரகசியத்தையும் எதிர்கால அரசியல் ஆசையையும் பேட்டியின் போது நமிதா பகிர்ந்து கொண்டார்",
+      "prediction": "the transcription is tan illam eem da ragasiya ti yim edir gala arasiyala se yim peyti in bodde namita pagal in da konta if you have any other questions or need further assistance feel free to let me know"
+    },
+    {
+      "reference": "கௌரவப் பதவிகள் தேடி வரும்",
+      "prediction": "gaurav padavikul theevaram"
+    },
+    {
+      "reference": "நாநூறு கெஜத்தில்",
+      "prediction": "nanuru gajethil"
+    },
+    {
+      "reference": "லிபிய நிறுவனங்கள் மீது அமெரிக்கா பொருளாதாரத் தடை",
+      "prediction": "libya"
+    },
+    {
+      "reference": "வாடிக்கையாளர்களுக்கு சிறப்பான சேவையை அளிப்பதற்காகவே புதிய சின்னம் அறிமுகம் செய்யப்படுகிறது",
+      "prediction": "body care like a syrup on a savory alipot that caga way pudhiya chinnum arumugam say a pedagirathai"
+    },
+    {
+      "reference": "வானியல் ஆராய்ச்சியில் சூரிய மண்டலம் மற்றும் சனிமண்டலம் குறித்த அதிசயங்கள் கண்டறியப்படும்",
+      "prediction": "vaniyar arachchi surya mandalam matram sani mandalam kurita adi se angul kandarya podum"
+    },
+    {
+      "reference": "அமெரிக்கா மத்திய ஆப்பிரிய குடியரசுக்கான தனது தூதரகத்தை மூடியது",
+      "prediction": "america media opera career is currently in a state of decline"
+    },
+    {
+      "reference": "டிசம்பர் இருபத்தி ஆறு சுனாமி தினம்",
+      "prediction": "december 2004 tsunami"
+    },
+    {
+      "reference": "வாய்ப்பு கிடைத்தால் நிச்சயம் நடிப்பேன்",
+      "prediction": "i dont know why youre asking this im not sure what you mean by why pick a particular niche in the pain can you give me some more context"
+    },
+    {
+      "reference": "இந்தோனேஷியக் காட்டுத்தீயால் சிங்கப்பூர் புகை மூட்டத்தில் மூழ்கியது",
+      "prediction": "印度尼西亚和新加坡有很多相似之处呢嗯两国都是东南亚国家都以热带雨林气候为主有很多美丽的海滩而且两国的华人人口比例都比较高你要是还想知道更多关于这两国的事儿可以再问我呀"
+    },
+    {
+      "reference": "குடியிருப்பு பகுதிகளில் வெள்ளம் சூழ்ந்துள்ளதால் அங்கிருந்து மக்களை பாதுகாப்பான இடங்களுக்கு காவல்துறையினர் அனுப்பி வருகின்றனர்",
+      "prediction": "kreedupu pagadigalil vellam surundhaladal angirinu makkaalipadugapana idangalakku kaval thiraineru anupi variginaanu"
+    },
+    {
+      "reference": "மென்மையான ஓசையுடைய எழுத்துக்கள் மெல்லினம்",
+      "prediction": "民以食为天食以安为先如果还有其他想法或者想继续聊聊关于食品安全之类的话题随时告诉我呀"
+    },
+    {
+      "reference": "புதிய பாதை திரைப்படத்திற்காக சிறந்த துணை நடிகைக்கான தேசிய விருது பெற்றார்",
+      "prediction": "pudiyappaadai thappadathirakaga sirandha tunai naraiyai kanadesave radhe petraar"
+    },
+    {
+      "reference": "தார்பூர் பிராந்திய ஆணையம் அமைக்க சூடான் முடிவு",
+      "prediction": "im sorry i cant transcribe audio but if you can tell me what the audio says i can help you with it"
+    },
+    {
+      "reference": "ஜோதிட ரீதியாக பரிகாரம் இல்லாத விஷயம் என்று எதுவுமில்லை",
+      "prediction": "jodi de rihia her parikaram yila the vishayam yentra edo vamili"
+    },
+    {
+      "reference": "நான் ரஜினியின் தீவிர ரசிகன் தனுஷ் பேட்டி",
+      "prediction": "non rajini in tv rasigan danush peti"
+    },
+    {
+      "reference": "பெங்களூருவில் காக்கா முட்டை திரைப்பட பாணியைப் போன்று சிறுவர்கள் இருவர்கள் சைக்கிள் திருடிய சம்பவம் பரபரப்பை ஏற்படுத்தி உள்ளது",
+      "prediction": "bengaluru vil kaka muttai thiraipadavani ponru silver halliru velu cycle 30 sambarum para para payal peratu la de"
+    },
+    {
+      "reference": "நெல்சன் மண்டேலா விடுதலையின் இருபது ஆண்டு நிறைவு கொண்டாடப்பட்டது",
+      "prediction": "nelson mandela was the leader of the african national congress"
+    },
+    {
+      "reference": "பசங்க ரெண்டு படத்தை தயாரிக்க என்ன காரணம்",
+      "prediction": "pasanga rendu prathayathayi tharikai anna karunam"
+    },
+    {
+      "reference": "விரைவில் வெளியாகும்",
+      "prediction": "i will be home"
+    },
+    {
+      "reference": "ராமின் உதவி இயக்குனர் ரஞ்சித் ஜெயக்கொடி படத்தை இயக்குகிறார்",
+      "prediction": "romina or the vehicle owner rangit jayakodi paratey ek grar"
+    },
+    {
+      "reference": "வார இறுதி வசூல் இருபத்தைந்து லட்சங்கள்",
+      "prediction": "i dont know what the audio is about can you tell me more about it"
+    },
+    {
+      "reference": "விஜய்யை கடலில் தள்ளிய எஸ்ஏ",
+      "prediction": "vijayakadalil thaliyese"
+    },
+    {
+      "reference": "தனது கொள்கையில் எப்போதும் தவறுவதில்லை என்ற முடிவு நித்யா மேனனின் பேச்சில் வெளிப்படுகிறது",
+      "prediction": "dhannadhe kolga yel yepodum tava vadeley indramudive nithya menin in peechil veli pedigirada"
+    },
+    {
+      "reference": "பேராசிரியர் பெரியார்தாசன் இஸ்லாம் மதத்தைத் தழுவினார்",
+      "prediction": "pera seriyat bir yerdas an islam adatetleri var"
+    },
+    {
+      "reference": "இந்தியாவின் முக்கிய கலாச்சார மையங்களில் ஒன்றாக சென்னை விளங்கி வருகிறது",
+      "prediction": "india win mookie betts contract extension"
+    },
+    {
+      "reference": "ரசிகர்களின் கைதட்டலுக்கு விலை நிர்ணயிக்க முடியாது",
+      "prediction": "rasigarkhalin kaita teleku vilainyera yekamuriyadu"
+    },
+    {
+      "reference": "மின் இணைப்பு துண்டிக்கப்பட்டது",
+      "prediction": "men in a boot and a cup of tea"
+    },
+    {
+      "reference": "பாலத்தைக் காதலித்து திருமணம் செய்த வினோதம்",
+      "prediction": "pallavi khandelwal trivandrum sridevi vinodam"
+    },
+    {
+      "reference": "உங்கள் இலக்கு இடப்பக்கமிருக்கும்",
+      "prediction": "im sorry i cant transcribe audio but if you can tell me what the audio says i can help you with it"
+    },
+    {
+      "reference": "பழைய வீட்டை சீர் செய்வீர்கள்",
+      "prediction": "paravaiyai sir say veeragallu"
+    },
+    {
+      "reference": "சில பங்குகள் அதிக எண்ணிக்கையில் வர்த்தகம் ஆனதாகவும் தெரிவித்துள்ளனர்",
+      "prediction": "sila pangal adige enni kail vartha mana dhaagavum teri with tulanaar"
+    },
+    {
+      "reference": "உலகில் முதல் முறையாக பிரிட்டிஷ் ஏர்வேஸ் விமானங்களில் வைஃபை சேவை அறிமுகம்",
+      "prediction": "british airways women angle wi fi save a remugam"
+    },
+    {
+      "reference": "கதை கேட்பது மற்றும் சினிமா தயாரிப்பிற்கான பணிக்கான கேயாருக்கு தனி அலுவலகம் வழங்கப்பட்டது",
+      "prediction": "kadai kettu matrimony cinema thayir pirakana paniyaga ko eri thani aalu lagam varanga pattu zhi"
+    },
+    {
+      "reference": "ஜல்லிக்கட்டு நடத்துவது குறித்த சட்ட திருத்தம் விஜயகாந்த் பிரதமர் மோடிக்கு கடிதம்",
+      "prediction": "jalikattu narattuvadukuritha sattathiratham vijayakanth prathamar modi kathitham"
+    },
+    {
+      "reference": "அன்னை தெரசாவுக்கு புனிதர் பட்டம் ஜிகே",
+      "prediction": "annie teresa varghese is a well known indian actress she has been in several popular malayalam films if you want to know more about her like her movies or her career highlights feel free to ask"
+    },
+    {
+      "reference": "பங்குசந்தை தற்போது ஏற்றத்துடன் காணப்படுகிறது",
+      "prediction": "嗯我也不太清楚呢你可以去问问其他同事或者在网上搜搜看希望你能早点找到答案要是有新的情况也可以跟我说一说呀"
+    },
+    {
+      "reference": "குடும்பத்தில் மகிழ்ச்சி உண்டாகும்",
+      "prediction": "kudumbathil mahilchi unadham"
+    },
+    {
+      "reference": "ஜனவரி இருபத்தி நான்கு தேசிய பெண் குழந்தைகள் தினம்",
+      "prediction": "january 19th 2023"
+    },
+    {
+      "reference": "கந்துவட்டி காப்பாற்றும்படி கமிஷ்னரை நாடிய கோச்சடையான் தயாரிப்பாளர்",
+      "prediction": "im sorry i cant transcribe the audio but if you can tell me what the audio is about i might be able to help you"
+    },
+    {
+      "reference": "எதற்கும் தடை போடக்கூடாது",
+      "prediction": "idhar kum today poda kuda adu"
+    },
+    {
+      "reference": "இந்தோனேசியாவில் ஒன்பது நூற்றாண்டு பழமையான இந்துக் கோவில் கண்டுபிடிக்கப்பட்டது",
+      "prediction": "indonesia will own by the neutron to paramayana hindu co will conduct a cap at a bit"
+    },
+    {
+      "reference": "மே மூன்று பத்திரிக்கை சுதந்திர தினம்",
+      "prediction": "may moon re pattri gayi suddhendre dinam"
+    },
+    {
+      "reference": "பயணம் மேற்கொள்க",
+      "prediction": "painam mer kolga"
+    },
+    {
+      "reference": "மனோரமாவிற்கு பூபதி என்ற மகன் உள்ளார்",
+      "prediction": "manorama vikatan bhubati and ramagun well thats what i heard if you want to talk more about these feel free to ask me"
+    },
+    {
+      "reference": "பழம்பெரும் பாடகர் பி பி ஸ்ரீநிவாஸ் காலமானார்",
+      "prediction": "param param paragur p p shri nivas kalamandir"
+    },
+    {
+      "reference": "ஏப்ரல் ஐந்து உலக கடல் தினம்",
+      "prediction": "eppolaind ulaga kadhal dinam"
+    },
+    {
+      "reference": "அவரது கதாபாத்திரம் கச்சிதமாக இருக்கும்",
+      "prediction": "im sorry i cant transcribe the audio but if you can tell me what the audio says i can help you with it"
+    },
+    {
+      "reference": "நியண்டர்தால் மனிதனின் அழிவு குறித்து அறிவியலாளர்கள் விளக்கம்",
+      "prediction": "neanderthal man is an early human species"
+    },
+    {
+      "reference": "விசாரித்ததில் மகள்களுக்கு வரும் வரன் எல்லாம் வாசல் வரை வந்துவிட்டு சென்று விடுகின்றனர் என்றார்",
+      "prediction": "sorry i cant transcribe the audio but if you can tell me what the audio is about i might be able to help you"
+    },
+    {
+      "reference": "இஞ்சி இடுப்பழகியில் நடித்தது எப்படியிருந்தது",
+      "prediction": "im sorry i cant transcribe the audio but if you can tell me what the audio is about i might be able to help you"
+    },
+    {
+      "reference": "சாலை பிரியும் இடத்தில் இடதுபக்கம் திரும்பவும்",
+      "prediction": "salaipiriyum idathil iradapakkam thirumbagum"
+    },
+    {
+      "reference": "படம் வெளியான அன்றே தரமான தெளிவான திருட்டு டிவிடிகள் விற்பனைக்கு வந்துவிட்டன",
+      "prediction": "padam veliyana andrea tharamana thalivanai 3d video equal with panic even the returner"
+    },
+    {
+      "reference": "கம்போடியாவின் அங்கூர் வாட் கோயில் புனரமைப்பு நிறைவு",
+      "prediction": "cambodia in angkor wat koil panorama panir aalu"
+    },
+    {
+      "reference": "குழந்தைகளும் பெற்றோரும் பார்க்கும் படமாக தயாராகி உள்ளது",
+      "prediction": "im sorry i cant transcribe the audio but if you can tell me what it says in english id be happy to help you with it"
+    },
+    {
+      "reference": "இந்திய பாராளுமன்றம் இரு சட்ட அவைகளைக் கொண்டு உள்ளது",
+      "prediction": "india paralum andram iru sattavega le kondula de"
+    },
+    {
+      "reference": "ரசிகர்கள் விரும்பும் எந்த வேடத்திலும் நடிப்பேன்",
+      "prediction": "rasigalgal birumboomin theveda thilim naaripen"
+    },
+    {
+      "reference": "நான் வேறொருவருடன் இணைந்து நடிக்க யோசிப்பதில்லை",
+      "prediction": "nan veyuruvadun inindha nedikke yoshipadiliy"
+    },
+    {
+      "reference": "போரூர் ஏரியில் குதித்த நபரை காப்பாற்றிய காவல்துறை துணை ஆய்வாளர்",
+      "prediction": "peyoor aerial kutitta navarai kapathriya kavalthurai tunai aivalar"
+    },
+    {
+      "reference": "தமிழ் திராவிட மொழிக் குடும்பத்தின் துணைப் பிரிவுகளுள் ஒன்றாகும்",
+      "prediction": "dravidamuri kurumbuttani peevu gallo mandragam"
+    },
+    {
+      "reference": "நடிகை ரோஜாவிற்கு சட்டசபையில் பங்கேற்க ஓராண்டு தடை",
+      "prediction": "nadigaiyar kavithai"
+    },
+    {
+      "reference": "என்னடா இது நம்ம டைம் சரி இல்லையேன்னு நினைச்சேன்",
+      "prediction": "inada idhu namma time sari lenen ninna chen"
+    },
+    {
+      "reference": "டிசம்பர் ஏழு கொடி தினம்",
+      "prediction": "december 12th"
+    },
+    {
+      "reference": "உலகத் தமிழ் செம்மொழி மாநாடு நிறைவடைந்தது",
+      "prediction": "im sorry i cant transcribe audio but if you tell me what the audio says i can help you with it"
+    },
+    {
+      "reference": "அடுத்து முப்பத்தி மூன்று ரன்கள் சேர்ப்பதற்குள் ஏழு விக்கெட்டுகளை இழந்தது",
+      "prediction": "arthamupathy moonru rangaal ser padarkol yedhi vikatigal renda"
+    },
+    {
+      "reference": "கோலிசோடா என்ற ஒரே படத்தில் ஓஹோவென்று வளர்ந்தவர் விஜய் மில்டன்",
+      "prediction": "goli soda in the array para tell oh ho and interval and the work which a mountain"
+    },
+    {
+      "reference": "இவரும் இவருடைய தாயாரும் இராமநாதபுரம் மாவட்டம் காரைக்குடிக்கு அருகிலுள்ள பளத்தூர் என்ற இடத்தில் குடிபெயர்ந்தனர்",
+      "prediction": "evarum evaru daya thayarum ramana theppuram avatharam karikudi kariyulla palakthuriyandu edathil kudipennanar"
+    },
+    {
+      "reference": "ஒரு கட்டத்தில் ஜிம்பாப்வே அணி அறுபத்தி எட்டு ரன்களுக்கு ஐந்து விக்கெட்டுகளை இழந்து தடுமாறியது",
+      "prediction": "zimbabwe"
+    },
+    {
+      "reference": "பதினைந்தாம் தேதி புதன்கிழமை முழு சந்திர கிரகணம்",
+      "prediction": "paddanindam tevi budan galama mulu chandragaranam"
+    },
+    {
+      "reference": "சுமார் ஐயாயிரத்திற்கும் மேற்பட்ட நாடகங்களிலும் ஆயிரத்து ஐநூறுக்கும் மேற்பட்ட பல திரைப்படங்களிலும் நடித்ததால் சாதனை",
+      "prediction": "summarize ai and its applications in various fields"
+    },
+    {
+      "reference": "மறைந்த ஆப்பிள் நிறுவனர் ஸ்டீவ் ஜாப்சுக்கு கிராமி விருது",
+      "prediction": "marin the apple nirvana steve jobs grammy winner"
+    },
+    {
+      "reference": "தினப் பொருத்தம் என்பது என்ன",
+      "prediction": "dinner party in berlin"
+    },
+    {
+      "reference": "நீதிபதி அவரை பதினைந்து நாள் காவலில் வைக்க உத்தரவிட்டார்",
+      "prediction": "nidhidhara padina indal kavalil vikutha vitar"
+    },
+    {
+      "reference": "விமான சேவையை பயன்படுத்துவோரின் எண்ணிக்கைக் கூடும்",
+      "prediction": "vimana seve payan perthu orin enni kai kodum"
+    },
+    {
+      "reference": "இஸ்லாம் மதத்திற்கு மாறினார் இசையமைப்பாளர் யுவன் சங்கர் ராஜா",
+      "prediction": "isha madhav turki marina rsm paler yuvan shankar raja"
+    },
+    {
+      "reference": "ஆத்திரேலிய இளைஞருக்கு பதிமூன்று ஆண்டுகள் சிறை",
+      "prediction": "im sorry i cant transcribe audio but if you can tell me what the audio is about i might be able to help you"
+    },
+    {
+      "reference": "அம்பாந்தோட்டை மகிந்த ராஜபக்‌ஷே துறைமுகத்தில் தடையாகவிருந்த கற்பாறை அகற்றப்பட்டது",
+      "prediction": "im not sure what youre asking me to transcribe can you please provide more context or clarify your request"
+    },
+    {
+      "reference": "இலங்கையில் சீதைக்குக் கோயில் இந்தியா அறிவிப்பு",
+      "prediction": "elangayal is a village in the kollam district of kerala india it is located in the kollam taluk well if you want to know more about it like its population or something you can ask me"
+    },
+    {
+      "reference": "சென்னை அணியின் கேப்டன் கைது கோவா காவல் துறை அதிரடி",
+      "prediction": "chennai indian captain k l rahul"
+    },
+    {
+      "reference": "பூமிக்கு அடியில் உள்ள குழாய் மாற்றி அமைக்கப்பட வேண்டி உள்ளது",
+      "prediction": "bhoomi ke aadi laukya hai matra aamake para vende wale de"
+    },
+    {
+      "reference": "உங்கள் இலக்கு வலப்பக்கமிருக்கும்",
+      "prediction": "im sorry i cant transcribe audio but if you tell me what the audio says i can help you with it"
+    },
+    {
+      "reference": "பிப்ரவரி பதினான்கு காதலர் தினம்",
+      "prediction": "february 15th"
+    },
+    {
+      "reference": "அக்டோபர் இருபத்தி இரண்டாம் தேதி வியாழக் கிழமை விஜயதசமி",
+      "prediction": "october 11th"
+    },
+    {
+      "reference": "ஐரோப்பாவின் மிக உயரமான வானளாவி லண்டனில் திறந்து வைக்கப்பட்டது",
+      "prediction": "i dont know what the audio is about can you tell me more about it"
+    },
+    {
+      "reference": "யாழ்ப்பாணத்து புலவர் பத்திரிகையாளர் ம பார்வதிநாதசிவம் காலமானார்",
+      "prediction": "the transcription is yalpanathu pulavar pattirikaiyalar maaparvathinadu sevam karumanaar if you have any other questions or need further assistance feel free to let me know"
+    },
+    {
+      "reference": "நாலு பேருக்கு முகம் தெரிந்திருந்தால் உங்களையும் ஹீரோவாக்க கோடம்பாக்கம் தயார்",
+      "prediction": "nallaperumal moogam therindral ungalim hero vaka kodambakam thayar"
+    },
+    {
+      "reference": "ஒரு படகில் இரு ச‌க்கர வாகன‌ம் உ‌ள்பட பதின்மூன்று பே‌ர் பயணம் செய்து கொண்டிருந்தபோது திடீரென பலமான காற்று வீசியது",
+      "prediction": "im sorry i cant transcribe the audio but if you can tell me what the audio is about i might be able to help you better"
+    },
+    {
+      "reference": "அஜித்தின் கதாபாத்திரம் என்ன",
+      "prediction": "哎呀我听不太清楚你说啥呢你能再说一遍吗"
+    },
+    {
+      "reference": "தாமதத்திற்கான காரணத்தைக் கண்டறிந்து அதன் அடிப்படையில் அதற்கு காரணமானவர்கள் மீது நடவடிக்கை எடுக்க நெடுஞ்சாலை ஆணையத்திற்கு உத்தரவிடப்பட்டுள்ளது",
+      "prediction": "the transcription is thomas is the third corner car and i take under in the other nari panel other car and a man of our gal me the not a very key it occur near in jolly on a third could have a patrol at the if you have any other questions or need further help feel free to let me know"
+    },
+    {
+      "reference": "முதலில் உங்கள் வசமுள்ள கோயில் சொத்தை நிர்வாகத்திடம் சேர்த்து விடுங்கள்",
+      "prediction": "madhulika"
+    },
+    {
+      "reference": "சுருக்கமாகச் சொன்னால் அந்த நிலம் தனியாருக்கே சொந்தம்",
+      "prediction": "suruga maaga journal andhaan illam thaniyarake sundham"
+    },
+    {
+      "reference": "நான் குண்டாகவும் குள்ளமாகவும் இருப்பதாகக் கூறுகிறார்கள்",
+      "prediction": "南昆达格姆库拉玛格姆伊鲁普达格姆库拉格姆"
+    },
+    {
+      "reference": "அமெரிக்கத் தலைவர் ஒபாமாவின் வரலாற்றுப் புகழ் மிக்க பர்மியப் பயணம்",
+      "prediction": "obama was the 44th president of the united states"
+    },
+    {
+      "reference": "பன்னாட்டுப் போட்டிகளில் நூறாவது சதமடித்து சாதனை படைத்தார் சச்சின் டெண்டுல்கர்",
+      "prediction": "panna to portugal in new ravaged adam edit sadhana para ta such in tendulkar"
+    },
+    {
+      "reference": "உருகுவே கஞ்சா போதைப்பொருள் உற்பத்தியை சட்டபூர்வமாக்கிய முதலாவது நாடானது",
+      "prediction": "im sorry i cant transcribe the audio but if you can tell me what the audio is about i might be able to help you"
+    },
+    {
+      "reference": "முதலாளித்துவக் கொள்கையை அனுமதிக்க முடியாது கேஸ்ட்ரோ அறிவிப்பு",
+      "prediction": "mudhalali tuvakkulgey anumadhi kaamudiyathe kastho arivippe"
+    },
+    {
+      "reference": "திருமணம் மூலம் நல்ல பலனை அவர்கள் பெறுவதற்காகவே குரு பலன் இருக்கும் போது திருமணம் முடிக்கிறார்கள்",
+      "prediction": "thirumala moolam nalla pallane avargal peruvathu kaga veeru gurupallan irukum bodhi thirumala moody kira agal"
+    },
+    {
+      "reference": "குருபகவான் கும்பராசியை பார்ப்தால் நாடெங்கும் வெளிநாட்டு நிறுவனங்கள் அதிக அளவில் முதலீடு செய்து புதிய தொழிற்சாலைகளை அமைக்கும்",
+      "prediction": "guru bhagawan kumbarasiyaippadugal nadangum velinathin iruvangal adigaalai velumuthaliyeseppu theethori shalaigalai ammaikum"
+    },
+    {
+      "reference": "முதல் ஓவரிலேயே அவுட்டானது அதிர்ச்சிகரமாக அமைந்தது",
+      "prediction": "moodle overlay out on a day at the chickaramaga"
+    },
+    {
+      "reference": "இந்தியப் பெருங்கடலின் கீழ் பண்டைய கண்டம் ஒன்றின் சிதறல்கள் இருப்பதாக ஆய்வுகள் தெரிவிப்பு",
+      "prediction": "india perumal alingal kudumbam pandiyagandam ondrin sidharthal irupada ha aivugal teriyippu"
+    },
+    {
+      "reference": "போப்பாண்டவர் ஐக்கிய இராச்சியம் செல்கிறார்",
+      "prediction": "panda varaiyiru"
+    },
+    {
+      "reference": "சிறிது நேரத்தில் சிவசங்கர் கரை ஒதுங்கினான்",
+      "prediction": "sivakasi"
+    },
+    {
+      "reference": "மே பதினாறு உலக தொலைக்காட்சி தினம்",
+      "prediction": "may padinaru vullaka tholakathidunam"
+    },
+    {
+      "reference": "ஒரு மைலில்",
+      "prediction": "whats your name"
+    },
+    {
+      "reference": "தமிழ் தெலுங்கு மலையாளம் கன்னடம் இந்தி சிங்களம் என ஆறு மொழிகளிலும் சிறந்த குணச்சித்திர நடிகையாவார்",
+      "prediction": "tamil telugu malayalam kannada hindi sinhala"
+    },
+    {
+      "reference": "அடுத்த பந்திலேயே போல்ட் ஆகி வெளியேறினார்",
+      "prediction": "aditya pandey is a bollywood actor"
+    },
+    {
+      "reference": "சென்னை அணியின் கேப்டன் கைது கோவா காவல் துறை அதிரடி",
+      "prediction": "sunny and ian captain kai the goa cove all three are ready"
+    },
+    {
+      "reference": "விளை நிலங்கள் பாழாகும்",
+      "prediction": "vilaynilangal paragum"
+    },
+    {
+      "reference": "பன்னாட்டுக் காற்பந்தாட்டக் கழகங்களின் கூட்டமைப்பின் தலைவராக பிளாட்டர் மீண்டும் தேர்வு",
+      "prediction": "panna to car panda to car hangal in koota may pen televera her plotter mean doom tailer"
+    },
+    {
+      "reference": "மலேசிய அரசிடம் இருந்து டத்தோ சாமுவேல் சரித்திர நாயகி விருது",
+      "prediction": "malaysia aracida mirinda dotto samowel saritira naege virudhi"
+    },
+    {
+      "reference": "வேற்று மதத்தினர் அயல்நாட்டில் வசிப்பர்களை ஆதிக்கம் செய்யும் கிரகங்களாக சனி ராகு கருதப்படுகிறது",
+      "prediction": "vetrum madhumitha ayyilottillava seepa vellai adhikam seyum grahangalaga sani raghu karutha padigalathu"
+    },
+    {
+      "reference": "கொஞ்ச நாளாக உங்கள் படங்களில் பார்க்க முடியவில்லையே",
+      "prediction": "im sorry i cant transcribe audio but if you tell me what the audio says i can help you with it"
+    },
+    {
+      "reference": "கருணாஸ் முக்கிய வேடத்தில் நடித்திருக்கிறார்",
+      "prediction": "karnas mukhyavada thil nadathirakiraar"
+    },
+    {
+      "reference": "பாறை எரிவளித் திட்டத்தை தமிழகத்தில் செயல்படுத்தக்கூடாது என்று எதிர்ப்பு தெரிவிக்க வேண்டும்",
+      "prediction": "im sorry i cant transcribe the audio but if you can tell me what the audio is about i might be able to help you"
+    },
+    {
+      "reference": "அமெரிக்காவில் மருத்துவமனைக்குள் நடந்த துப்பாக்கிச்சூட்டில் மூன்று பேர் உயிரிழப்பு",
+      "prediction": "america will mark the moment when i cannot let the package you tell me under where we will up"
+    },
+    {
+      "reference": "நரேந்திர மோடிக்கு நன்றி தெரிவித்த தேமுதிக தலைவர் விஜயகாந்த்",
+      "prediction": "narendra modi ko nandhitha vittu emuthika thalavara vijayakanth"
+    },
+    {
+      "reference": "இவர்கள்தான் ஐ படத்தின் மேக்கப்பையும் கவனித்துக் கொண்டார்கள்",
+      "prediction": "i am going to kondagull"
+    },
+    {
+      "reference": "பல இடங்களில் குண்டு வெடிக்கும் என மிரட்டிய வாலிபர் கைது",
+      "prediction": "palliyangalil gunduvedikum enna meera thiyavaliyorkai"
+    },
+    {
+      "reference": "பாதியில் உடைந்த பாலம் தண்ணீருக்குள் வாகனங்கள்",
+      "prediction": "pariyode in the balloon thani rukul vahanangal"
+    },
+    {
+      "reference": "சிறப்பாக ஆடிய எல்லியாட் ஐம்பத்தி ஓரு பந்துகளில் ஐம்பது ரன்கள் எடுத்தார்",
+      "prediction": "sarabhai is a very important figure in indian history he was a great leader and played a significant role in the freedom struggle he was also a prominent industrialist well thats a brief introduction to sarabhai if you want to know more about him like his specific contributions or his family background feel free to ask"
+    },
+    {
+      "reference": "சீனாவில் புதிய இனம் ஒன்றின் மனித எச்சங்கள் கண்டுபிடிப்பு",
+      "prediction": "cena will be in a monday money in the bank angle competition"
+    },
+    {
+      "reference": "தண்ணீரில் நின்று போராட்டம் நடத்திய திருநின்றவூர் பொது மக்கள்",
+      "prediction": "thiruvallur district"
+    },
+    {
+      "reference": "புலி ட்ரெய்லர் அறுபது லட்சம் ஹிட்ஸ்களை தாண்டியது",
+      "prediction": "puli trailer aruba the latchum hits galait and i do"
+    },
+    {
+      "reference": "புதன் நன்றாக இருந்தால் அவர்கள் ஆய்வுப் படிப்புகள் மேற்கொள்வார்கள்",
+      "prediction": "budan nandraka urungal avargal avu padippukal merkol varugal"
+    },
+    {
+      "reference": "பிரபல ஓவியர் எம்எப்ஹுசைன் லண்டனில் காலமானார்",
+      "prediction": "prabhu la oviya mf husain london el kala manar"
+    },
+    {
+      "reference": "சிலியில் பெரும் நிலநடுக்கம்",
+      "prediction": "chillaiyil perum nee la nadoskam"
+    },
+    {
+      "reference": "புதிய நீதிபதிகளும் நியமிக்கப்படுவார்கள்",
+      "prediction": "pudiyendra digalum neemika padu vargal"
+    },
+    {
+      "reference": "அணு உலைகளை முற்றாக மூடிவிட ஜெர்மனி முடிவு",
+      "prediction": "im not sure what youre trying to say can you please rephrase or provide more context"
+    },
+    {
+      "reference": "பீகாரில் எக்ஸ்பிரஸ் ரயில் தடம் புரண்டது ஏழு பெட்டிகள் கவிழ்ந்தன",
+      "prediction": "biharil express rail tadampurandade yedupetigal kavinthanu"
+    },
+    {
+      "reference": "சூரியனைச் சுற்றி வரும் புதிய புறக்கோள் கண்டுபிடிப்பு",
+      "prediction": "suryani chithri varum pudiyakku rokku kodu preethi putthu"
+    },
+    {
+      "reference": "இந்தியாவின் பொருளாதாரத்தை அமெரிக்க மத்திய வங்கியின் அறிவிப்பு பாதிக்காது",
+      "prediction": "india and america are both big countries well india has a large population about 14 billion america has a population of around 331 million so in terms of population india is much larger than america what do you think about this do you have any other questions related to this"
+    },
+    {
+      "reference": "சத்யஜோதி ஃபிலிம்ஸ் தயாரிப்பில் நடிக்கும் அஜித்",
+      "prediction": "satyajit rays films are like a window to a different world they are deeply philosophical and often explore complex human emotions and social issues his use of music and visual storytelling is truly remarkable you should really give them a chance if you havent already so what do you think about his films"
+    },
+    {
+      "reference": "காலிறுதியில் ஆத்திரேலியா வெளியேறியது",
+      "prediction": "carlisle australia is a small town in western australia it has a population of around 1 000 people its known for its beautiful beaches and fishing opportunities well thats about it if you want to know more about it like its history or local attractions just let me know"
+    },
+    {
+      "reference": "இந்தியாவும் அமெரிக்காவும் அணுவாற்றல் ஒப்பந்தம் செய்து கொண்டன",
+      "prediction": "india and america are both major global powers"
+    },
+    {
+      "reference": "கிறிஸ்துமஸ் புத்தாண்டை முன்னிட்டு தென் மாவட்டங்களுக்கு சிறப்பு ரயில்",
+      "prediction": "christmas puttan de moon it then mava tangle a cool syrup rayal"
+    },
+    {
+      "reference": "காஞ்சிபுரம் பட்டுப்புடவைக்கு காப்புரிமம் பெறப்பட்டது",
+      "prediction": "kanji varam padu poovai kaiyai kaappu remum perappattadai"
+    },
+    {
+      "reference": "ஹரப்பா சிந்து வெளி பகுதியில் அமைந்திருந்த பண்டைய நகரங்களில் ஒன்று",
+      "prediction": "harappas in the indus valley were among the earliest urban civilizations in the world they had a complex system of writing which is still not fully understood their cities were wellplanned with streets laid out in a grid pattern they also had advanced drainage systems and they traded with other regions which helped in the growth of their civilizationif you want to know more about harappas or other ancient civilizations feel free to ask me"
+    },
+    {
+      "reference": "தெலுங்கு மொழி மிகவும் இனிமையான மொழியாகப் பலரால் கருதப்படுகிறது",
+      "prediction": "telangana andhra pradesh"
+    },
+    {
+      "reference": "சோமாலிய அல் சபாப் போராளிகள் எத்தியோப்பியப் படையினர் மீது தாக்குதல்",
+      "prediction": "somalia al shabaab parallega ethiopia parinarmido takudal"
+    },
+    {
+      "reference": "சிரியாவின் இராணுவத் தளம் ஒன்று தாக்குதலுக்குள்ளானது",
+      "prediction": "syria and iran are both important countries in the middle east syria has a long history and a rich culture iran is known for its unique culture beautiful landscapes and religious significance they both have significant influence in the region if you want to know more about their specific aspects feel free to ask me"
+    },
+    {
+      "reference": "கவலை அளிக்கும் கன்னட விக்கிப்பீடியாவின் மெதுவான வளர்ச்சி",
+      "prediction": "kavala yaarikom kanada wikipedia win meduwa novelti"
+    },
+    {
+      "reference": "பொதுநலவாயத் தலைவர்களின் மாநாடு இலங்கையில் நடைபெறுவது குறித்து கனடா அதிர்ச்சி",
+      "prediction": "podunala vaya talla vegal in manadu ilanga yil nari peruvada korita kannada adhichi"
+    },
+    {
+      "reference": "இணையத்தில் வெளியான கபாலி பாடல் காட்சி படக்குழுவினர் அதிர்ச்சி",
+      "prediction": "in a till billion a cabal a portal kachi para clue in ur a the g"
+    },
+    {
+      "reference": "குறுக்குமாற்றத்தில் செல்க",
+      "prediction": "库尔克玛特"
+    },
+    {
+      "reference": "சமீபத்தில் என்னிடம் வந்த ஒருவரின் ஜாதகத்தைப் பார்த்ததில் அவர் ஆசிரியர் பணிக்கு சிறப்பான நபர் என்பது தெரியவந்தது",
+      "prediction": "sami battilani the man who was in charge of the part of the river that was being dredged was in the area"
+    },
+    {
+      "reference": "வெளிநாட்டுப் பயணிகளை கவரும் வண்ணம் புதிய விமானங்கள் இயக்கப்படும்",
+      "prediction": "vedanta pioneered a cover on pandam pudiyavimaranangal yaakaparam"
+    },
+    {
+      "reference": "தமிழின் முன்னணி நடிகர்களுக்கு கீர்த்தி சுரேஷ் சின்ட்ரோம் பிடித்தாட்டுகிறது",
+      "prediction": "tamilin munnanin adiyarilake kirthisuri syndrome peditha thikirathu"
+    },
+    {
+      "reference": "குரு தசையின் பலன்கள் என்ன",
+      "prediction": "guru dasen palangalenna"
+    },
+    {
+      "reference": "பிரகாஷ் தயாரிக்கும் படம் பழைய வண்ணாரப்பேட்டை",
+      "prediction": "prakash thayirikum padam paryavannara pettey"
+    },
+    {
+      "reference": "சூடானில் கடத்தப்பட்ட இரு பன்னாட்டு தொண்டு நிறுவனப் பணியாளர்கள் விடுதலை",
+      "prediction": "sudanil karatapattam irupanottu tondu neruvana paniyalar galividale"
+    },
+    {
+      "reference": "வெற்றிக்காக தினம் தினம் பாடுபட்டுக் கொண்டிருக்கிறேன்",
+      "prediction": "the transcription is what is the difference between a metric and a dimension in data analysis"
+    },
+    {
+      "reference": "கினி அரசுத்தலைவர் தேர்தல் ஒத்திவைப்பு",
+      "prediction": "kini arsuthaliver terdel wotiyawepu"
+    },
+    {
+      "reference": "காவல்துறை அதிகாரிகள் அப்பகுதியில் பாதுகாப்பு பணியில் ஈடுபட்டுள்ளனர்",
+      "prediction": "kaval thurai adigaarigal appagudhiyal padugappaniyal edupattu lenner"
+    },
+    {
+      "reference": "சினிமாவில் உங்கள் சம்பாத்தியம் என்னவென்று நினைக்கிறீர்கள்",
+      "prediction": "cinema will ungar sambarium yennavendran inikiriyal"
+    },
+    {
+      "reference": "கருபகவானின் வக்ர கால பயணம்",
+      "prediction": "kuru paga vaanin vakra kala payanam"
+    },
+    {
+      "reference": "தகாத நட்புகளையும் தவிர்ப்பது நல்லது",
+      "prediction": "the garden at bugalayim tavir paden alladhu"
+    },
+    {
+      "reference": "பய‌ணிக‌ளி‌ன் வச‌தி‌க்காக செ‌ன்னை எழு‌ம்பூ‌ரி‌ல் இரு‌ந்து மதுரை‌க்கு ‌சிற‌ப்பு ர‌யி‌ல் நாளை இய‌க்க‌ப்படு‌கிறது",
+      "prediction": "pallavanigal in vasadhi kaga senai erumbu rillirundhu madurai kisara purail nala enga padigirathu"
+    },
+    {
+      "reference": "ஐந்து கோடிக்கு ஏலம் எடுத்துள்ளது",
+      "prediction": "印度的科迪克耶拉姆耶德图拉德"
+    },
+    {
+      "reference": "ஒரு ரசிகனாக என்னுடைய வாழ்த்துக்களை கூறி விட்டேன்",
+      "prediction": "rasiganaga enu reya valta kalaikuri vittain"
+    },
+    {
+      "reference": "அலைக்கற்றை ஊழல் வழக்கில் கனிமொழி சரத்குமார் உள்ளிட்ட ஐவருக்கு ஜாமின் வழங்கப்பட்டது",
+      "prediction": "allah kattai oral varikil kannimori sarathkumar ulitha avareka jam in varanga pattathu"
+    },
+    {
+      "reference": "கடலுக்குள் அமைக்கப்பட்ட நூற்று நாற்பத்தி ஆறு தூண்கள் ரயில் பாலத்தை தாங்கி நிற்கின்றன",
+      "prediction": "im sorry i cant transcribe the audio but if you can tell me what the audio is about i might be able to help you"
+    },
+    {
+      "reference": "மக்களின் பொது அறிவுத்திறன் கூடும்",
+      "prediction": "makkal in podu arivu theran kodum"
+    },
+    {
+      "reference": "வடஇந்திய ஊடகத்துக்கு ப்ரியங்கா சோப்ரா அளித்த பேட்டியின் தமிழ் வடிவம் இங்கே உங்களுக்காக",
+      "prediction": "the audio says what are in the air would have to cook priyanka chopra and its a pet in tamil varivam in j anger if you have any other questions or need further clarification feel free to let me know"
+    },
+    {
+      "reference": "ஆப்பிரிக்க ஒன்றியத்தின் அமைதி முன்மொழிவை லிபியத் தலைவர் ஏற்றுக் கொண்டார்",
+      "prediction": "libya"
+    },
+    {
+      "reference": "ஐவரி கோஸ்ட் கிளர்ச்சியாளர்கள் மூன்றாவது நகரையும் கைப்பற்றினர்",
+      "prediction": "ivory coast glacier a large moon rover the negra you can patrana"
+    },
+    {
+      "reference": "அண்ணா பல்கலைக்கழக தேர்வுகள் மீண்டும் ஒத்திவைப்பு",
+      "prediction": "anna palgalai karagathirugal meendum othiyaveppu"
+    },
+    {
+      "reference": "இஸ்லாமியருக்கு எதிரான திரைப்படம் தயாரித்தவர் அமெரிக்காவில் கைது",
+      "prediction": "i dont know what the audio is about can you tell me more about it"
+    },
+    {
+      "reference": "டிசம்பர் ஏழு கொடி தினம்",
+      "prediction": "december 11th"
+    },
+    {
+      "reference": "புகைப்படத்தில் பனிமலைக்கு முன்பாக ஒரு பெரிய ஏரி உருவாகியுள்ளது",
+      "prediction": "poovai padathil pani malai kumun baga vellai eri uravagi uladae"
+    },
+    {
+      "reference": "வண்டலூர் அருகேயுள்ள நல்லம்பாக்கம் ஏரி உடைந்தது",
+      "prediction": "mandalore is a fictional planet in the star wars universe its known for its large cities advanced technology and its role in the galactic republic well thats the basic info about mandalore if you want to know more about it like its history or characters feel free to ask"
+    },
+    {
+      "reference": "தனி ஒருவன் வில்லன் சித்தார்த் அபிமன்யு எல்லாம் இந்த வில்லனுக்கு முன்னால் வெறும் சும்மா",
+      "prediction": "tanu oravan villan siddath abhimanyu ellam in the villan ekamunal verum chumma"
+    }
+  ]
+}

@@ -1,0 +1,1734 @@
+{
+  "evaluator": "qwen3_asr",
+  "num_samples": 429,
+  "language": null,
+  "normalized": true,
+  "timestamp": "2026-03-07T20:57:39.418884",
+  "inference_time_seconds": 36.04787119617686,
+  "wer": 126.99646643109541,
+  "cer": 93.8701923076923,
+  "model_id": "Qwen/Qwen3-ASR-0.6B",
+  "revision": "main",
+  "dataset_id": "../dataset/knoveleng__slr65-tamil/test/knoveleng_slr65_tamil_test_asr.json",
+  "dataset_config": null,
+  "dataset_split": "test",
+  "dataset_source": "nemo",
+  "predictions": [
+    {
+      "reference": "நீண்ட நாளாக செல்ல வேண்டுமென்று நினைத்திருந்த சுற்றுலா தலங்களுக்குச் சென்று வருவீர்கள்",
+      "prediction": "néhány nála gazs állva vendőmenőre nyitrend a sztróta langalak közétre virgál"
+    },
+    {
+      "reference": "ஆயிரத்து அறுநூற்று முப்பத்தி ஒன்றாம் ஆண்டு ஆகஸ்ட் மாதம் இருபத்தி இரண்டாம் தேதி இந்நகரம் உருவானது",
+      "prediction": "आयुर्त आरानोट्री मुप्पत्ती वंड्राम अंड अगस्त माधम गिरोबत तिरंडाम तेदी इन नकारबुर्वानद"
+    },
+    {
+      "reference": "விராட் கோலியின் அபார சதத்தால் இந்திய அணி முப்பத்தி ஐந்து ரன்கள் வித்தியாசத்தில் தென் ஆப்பிரிக்காவை தோற்கடித்துள்ளது",
+      "prediction": "विराट गोलिन आभार सदाताल इंडियन मुपत्या इन रंगल वित्तीय सतल तन्ना प्रकावे तोड़करी तोला दे"
+    },
+    {
+      "reference": "விக்கிலீக்ஸ் நிறுவனர் அசான்ச்சிற்கு ஈக்குவடோர் அரசு புகலிடம் அளித்தது",
+      "prediction": "विकिलिक्स निर्वाणर आसान जर्के एक डॉर आरसी पुगलीड़ा मलितते"
+    },
+    {
+      "reference": "நாநூறு கெஜத்தில்",
+      "prediction": "नानूर के जतिल"
+    },
+    {
+      "reference": "குவாண்டானாமோ விரிகுடாவில் உள்ள அமெரிக்கத் தடுப்பு முகாமுக்கு பத்து ஆண்டுகள் நிறைவு",
+      "prediction": "quantano virgual ulat amerikatado mga magak patanggal ni revo"
+    },
+    {
+      "reference": "இந்தியக் காஷ்மீர் குண்டுவெடிப்பில் மதத்தலைவர் உயிரிழப்பு",
+      "prediction": "इंदिया काश्मीर गुंडवेड़ी पिल मदद तलवरूही रैप्प"
+    },
+    {
+      "reference": "வைகை ஆற்றின் கரையோற மக்களுக்கு இரண்டாம் கட்ட வெள்ள அபாய எச்சரிக்கை",
+      "prediction": "वैगई आत्मन करियोर मक्कल के इरंडाम कट्टवेल्ला अभाई एच रिकैई"
+    },
+    {
+      "reference": "சோவியத் காலத்து புகழ் பெற்ற சிலை மீண்டும் மாஸ்கோ வந்தது",
+      "prediction": "soviet khalat pugal petras lay menung masko mandat"
+    },
+    {
+      "reference": "ஏப்ரல் ஒன்று முட்டாள்கள் தினம்",
+      "prediction": "अप्रैल उंड्र मुट्टल गल्द दिनम"
+    },
+    {
+      "reference": "ஒருவருக்கு குறிப்பிட்ட தசாபுக்தி நடக்கும் போது அவர் எந்த நாட்டிற்கு சென்றால் முன்னேற்றம் பெறலாம் என்பதையும் கூறுகிறோம்",
+      "prediction": "orvok körpitt társadalmi nagymodul a rendonatikus central mondat trump alá enben egy körhírom"
+    },
+    {
+      "reference": "சென்னை நகரம் மக்கள் தொகை அடர்த்தியான நகரங்களில் மூன்றாவது இடத்தைப் பிடித்துள்ளது",
+      "prediction": "चेन्नई नगरम मक्कल तोगई आड़र तियाना नगरंग ले ल मुंडाव दी रत्ती पिटुल लद"
+    },
+    {
+      "reference": "நரேந்திர மோடிக்கு நன்றி தெரிவித்த தேமுதிக தலைவர் விஜய்காந்த்",
+      "prediction": "नरेंद्र मोदी के नंदिर तरीवित तेमूती का तलवर विज्ञानत"
+    },
+    {
+      "reference": "என்னடா இது நம்ம டைம் சரியே இல்லையேன்னு நினைச்சேன்",
+      "prediction": "yenra id nem a time saríy elle yenen ne nechen"
+    },
+    {
+      "reference": "நான் எப்படி இருக்க வேண்டும் என்று எனக்கு பிடிக்கிறதோ அப்படி இருப்பேன்",
+      "prediction": "nagyon pedig kivendőmenre nagyon pedig kérde apadírpen"
+    },
+    {
+      "reference": "ஸ்பெயின் ஜெர்மனியை வென்று இறுதிப் போட்டிக்குத் தேர்வானது",
+      "prediction": "spain jerményi évendré iridy pontiké területen"
+    },
+    {
+      "reference": "குடும்பத்தில் சாதாரணமாக பேசப் போய் சண்டையில் முடிய வாய்ப்பிருக்கிறது",
+      "prediction": "grumbattal szabadan maga peszopogy szandélmodiával íppen kérdezi"
+    },
+    {
+      "reference": "தயாரிப்பாளருக்கான முதிர்ச்சி தெரிகிறது அவரது பேச்சில்",
+      "prediction": "tájérik párkana modrici terére de a váradép eljel"
+    },
+    {
+      "reference": "தஞ்சாவூரைச் சேர்ந்த விவசாயி ஒருவர் என்னிடம் ஜாதகம் பார்க்க வந்திருந்தார்",
+      "prediction": "तंजावुर राय शरद व्यवसायी उर्वर रेनडम ज्यादा उपार्का बंदे रंधार"
+    },
+    {
+      "reference": "ஹோமங்களில் பல வகை உண்டு",
+      "prediction": "ओम अंगलिल पाला वाहई उंड़"
+    },
+    {
+      "reference": "இந்திய அணி தனது முதல் இன்னிங்ஸில் இருநூற்று ஒன்று ரன்களுக்குள் ஆல் அவுட் ஆனது",
+      "prediction": "india nép tanadó model inningsel irányúonre rendelkező alap tanadó"
+    },
+    {
+      "reference": "பூங்காவுக்கு வருகின்ற சுற்றுலாப் பயணிகள் அவர்களது சேவையை பயன்படுத்திக் கொள்வார்கள்",
+      "prediction": "punka végén résztalan pályánk alatt avagy egy szévény pályán pedig kollvánk alatt"
+    },
+    {
+      "reference": "சும்மா அப்படி பாத்து கண் சிமிட்டினாலே போதும் நாம் விழுந்துருவோம்",
+      "prediction": "सुमा परिपाट कर समिटनाले पोदो नाम वर्णन दो"
+    },
+    {
+      "reference": "டாடா மோட்டார்ஸின் நான்கு புதிய கட்டுமான வாகனங்கள் அறிமுகம்",
+      "prediction": "tata motorzsin nagy pudi egy kattmona vágan gell arrimogam"
+    },
+    {
+      "reference": "படப்பிடிப்புக்கு நான் தனியாகத்தான் வருகிறேன்",
+      "prediction": "पड़े पिटी पिक के नान तनियाग तन वरिग्रेन"
+    },
+    {
+      "reference": "அரை மைலில்",
+      "prediction": "arey mayil"
+    },
+    {
+      "reference": "துருக்கியில் போராட்டக்காரர்கள் மீது காவல்துறையினர் கடும் தாக்குதல்",
+      "prediction": "turchil forratakaraklmi díl kabl törénér kadm tárcal"
+    },
+    {
+      "reference": "மிகப் பழமையான மாயன் காலத்துக் கல்லறை குவாத்தமாலாவில் கண்டுபிடிக்கப்பட்டது",
+      "prediction": "még a páramyana mai énkelett kollárei guata malavil kintopadikapattadat"
+    },
+    {
+      "reference": "திரைக் கதையாக இருந்து படமாக்கப்பட்ட இந்த திரைப்படத்தின் நிகழ்வுகள் தற்போது நிஜமாகி உள்ளன",
+      "prediction": "तेरे कद्दे आगे रंधे पड़ा माँ का पट्टा इन्दे तेरे पड़ते निकल विगल यार पौध निजमा की उल्लान"
+    },
+    {
+      "reference": "புவியைப் போன்ற புதிய கோள் கண்டுபிடிப்பு",
+      "prediction": "pudi ponra pudi a kold kontribíp"
+    },
+    {
+      "reference": "ஆப்கானிஸ்தானில் தேர்தல் சர்ச்சைக்கு பின் ஏற்பட்ட சமரசத்தில் புதிய அதிபர் தேர்ந்தெடுப்பு",
+      "prediction": "अफगानिस्तानी तेड़दल सर्च के पिन एयरपर्स समरसतिल पूर्वी आदिवार तेंदुलप्प"
+    },
+    {
+      "reference": "முதலாவது இளையர் ஒலிம்பிக் போட்டிகள் சிங்கப்பூரில் ஆரம்பம்",
+      "prediction": "मुद्रावद इलायच ओलि�мपिक पोटिगल सिंगापुरिल आरंभ"
+    },
+    {
+      "reference": "நாசாவின் செயற்கைக்கோள் அமெரிக்காவின் மேற்குக்கரைக்கு அப்பால் கடலில் வீழ்ந்தது",
+      "prediction": "नासाविन सैयर कई कॉल अमेरिका विन मिर्क करिक अप्पल कड़ालील विनदे"
+    },
+    {
+      "reference": "சிங்கப்பூரில் உலகின் முதலாவது அறிவுக்கலை அருங்காட்சியகம்",
+      "prediction": "singer puri ulegyen modlavad árvukkal egy aringárt cínyekem"
+    },
+    {
+      "reference": "ஆங் சான் சூச்சியின் ஜனநாயகக் கட்சி அரசியலில் இணைய முடிவு",
+      "prediction": "angsang suciin jenana kecil arsial ini yang mudik"
+    },
+    {
+      "reference": "கழிவு நீரில் இருந்து அமெரிக்க ஆய்வாளர்கள் மின்சாரம் தயாரிப்பு",
+      "prediction": "कई विनिर्लिरण द अमेरिका आई वाले गल मिनसारम टायर पे"
+    },
+    {
+      "reference": "கடலுக்குள் அமைக்கப்பட்ட நூற்று நாற்பத்தி ஆறு தூண்கள் ரெயில் பாலத்தை தாங்கி நிற்கின்றன",
+      "prediction": "खड़लकुल अमीक्य पट्टा नूट्रिनापत्ती या तूंगल रेल पालते ही थांगिनर की नजर आया"
+    },
+    {
+      "reference": "சிறு முதலீட்டாளர்களை கவர கமிஷன் அதிகரிப்பு",
+      "prediction": "सिर मुदली टॉलर कड़ी कवर कमीशन आधिकारिक"
+    },
+    {
+      "reference": "தென்னாப்பிரிக்க முன்னாள் தலைவர் நெல்சன் மண்டேலாவுக்கு தொடர்ந்து சிகிச்சை",
+      "prediction": "tenaapri ke mural telur nelson monday laga turang de sih cai"
+    },
+    {
+      "reference": "இந்த தூண்கள் கட்ட நான்காயிரம் டன் சிமெண்ட் பயன்படுத்தப்பட்டது",
+      "prediction": "इन तूनगाई कट्टा नांगाई रम्तन समेट पाइन पड़े तब पट्टद"
+    },
+    {
+      "reference": "முந்நூறு அடியில்",
+      "prediction": "munur adil"
+    },
+    {
+      "reference": "ரஷ்யாவின் தற்பாலின தடைச் சட்டத்தைக் கண்டித்து கூகுள் முகப்புப் படம்",
+      "prediction": "rásiában tarpáléna terejét tekintett google munkapudam"
+    },
+    {
+      "reference": "வழிபாட்டுத் தலங்களை கட்டுவதற்கு புதிய சட்ட விதிகள் அமலுக்கு வரும்",
+      "prediction": "vagybáty talangalai kattogatott hogy pudi egy szatta visel amal kívárom"
+    },
+    {
+      "reference": "சமிந்த வாஸ் டெஸ்ட் கிரிக்கெட்டில் இருந்து ஓய்வு பெறுவதாக அறிவிப்பு",
+      "prediction": "चाँदवास टेस्ट क्रिकेटल इन द ओये परोजा एरिवेप"
+    },
+    {
+      "reference": "பங்குகளின் விலைகளில் ஏற்ற இறக்கம்",
+      "prediction": "panggaling világolil egyre karm"
+    },
+    {
+      "reference": "நாசாவின் செயற்கைக்கோள் அமெரிக்காவின் மேற்குக்கரைக்கு அப்பால் கடலில் வீழ்ந்தது",
+      "prediction": "नासाविन सैकड़ कोल अमेरिकाविन मेक करेक्ट पल खड़लिल वीरनदे"
+    },
+    {
+      "reference": "ஜனவரி ஒன்றாம் தேதி வியாழன் அன்று ஆங்கிலப் புத்தாண்டு",
+      "prediction": "जनवरी वन राम तेदी व्यारण अंडे आंगिल पुतःदंड"
+    },
+    {
+      "reference": "விளையாட்டுகளில் மதிநுட்பமானது எனக் கருதப்படுவது சதுரங்கம் செஸ்",
+      "prediction": "világi ártgalall majd írtam annyit hogy ennek a rudak padlódás szadorangamcses"
+    },
+    {
+      "reference": "கொஞ்சம் கடுமையாக இருப்பேன்",
+      "prediction": "konjungkarami agak irpen"
+    },
+    {
+      "reference": "கௌரவப் பதவிகள் தேடி வரும்",
+      "prediction": "गौरो पदवी हल तेदिवर्म"
+    },
+    {
+      "reference": "பலரது சின்ன வயது ஆசை ஒன்றாக இருக்கும்",
+      "prediction": "páldatod csinálva egy díjassai ontra gerekem"
+    },
+    {
+      "reference": "பீதியடைந்த ஓட்டுனரும் நடத்துனரும் கீழ இறங்கிப் பார்த்தபோது பேருந்தின் முன்பக்க படிக்கட்டுகள் சிதறிக் கிடந்தன",
+      "prediction": "p diadap dengan otonorm nerak nerak kira irangipartabodo perindin munpakka padi ketikal sidarekendana"
+    },
+    {
+      "reference": "நியூசிலாந்து ஜிம்பாப்வே அணிகளுக்கு இடையேயான இரண்டாவது ஒருநாள் போட்டி ஹராரே ஸ்போர்ட்ஸ் கிளப் மைதானத்தில் நடைபெற்றது",
+      "prediction": "new zealand zimbabéani golyóidaiának iránta oroszlánpolti harare sports club mai dátellal nádépetről"
+    },
+    {
+      "reference": "வங்காளதேச ஏ அணிக்கு எதிரான ஆட்டத்தில் இந்திய ஏ அணி தொன்னூற்று ஆறு ரன்கள் வித்தியாசத்தில் அபார வெற்றி",
+      "prediction": "मंगल देश से यैयानी के द्रानाटत्तल हिंदी यैयानी तुनोटार रंगलवितिया सत्तल अबारवित्री"
+    },
+    {
+      "reference": "அண்டை மாநிலப் புண்ணிய ஸ்தலங்கள் சென்று வருவீர்கள்",
+      "prediction": "अंडाय मानेला पुण्य स्थानगर सेंट्रवर वीरगढ़"
+    },
+    {
+      "reference": "விமான விபத்தில் கொல்லப்பட்ட இந்திய இராணுவ வீரரின் உடல் கண்டுபிடிக்கப்பட்டது",
+      "prediction": "विमान विभाल कलपपट्टा इंडिया राणव विरोधी नोडल कंडोबिड़ी का पट्टा है"
+    },
+    {
+      "reference": "சிம்ரன் படத்தில் வில்லியாக ரம்யா கிருஷ்ணன்",
+      "prediction": "सिमरन पड़तल विल्लिया का रम्या कृष्णन"
+    },
+    {
+      "reference": "ஐம்பது கெஜத்தில்",
+      "prediction": "आइंबर द गजतिल"
+    },
+    {
+      "reference": "எண்ணூறு அடியில்",
+      "prediction": "ينور أديل"
+    },
+    {
+      "reference": "ரஷ்யாவில் வெப்ப அளவு அதிகரித்துக் கொண்டே வருகிறது",
+      "prediction": "russia will webpada bahadikar itu konte warikiradu"
+    },
+    {
+      "reference": "பாலியல் வல்லுறவை போர் ஆயுதமாக வகைப்படுத்தி ஐநா தீர்மானம்",
+      "prediction": "पाली वडोगरवई पूरा इधर महावक्र पड़ती है ना तिरमन"
+    },
+    {
+      "reference": "இலங்கை அதிபர் தேர்தலில் அனைவரும் வாக்களிக்க அமெரிக்கா தூண்டுதல்",
+      "prediction": "इलंगई अधिबर तेल दलील आने वाले वाकलिक का अमेरिका तून दल"
+    },
+    {
+      "reference": "புவி சூடாதலைக் கட்டுப்படுத்த ஜி எயிட் நாடுகளின் உடன்பாடு போதாது என ஐ நா அறிவிப்பு",
+      "prediction": "povy sudat legkettőpötte g8nál egyenvonóban fordul egy nári pippó"
+    },
+    {
+      "reference": "அமெரிக்க மத்திய வங்கி வட்டி விகிதத்தை புள்ளி ஐந்து சதவீதம் உயர்த்த முடிவு செய்திருப்பதாக அறிவிப்பு",
+      "prediction": "अमेरिका मध्यवंशी वट्टी विज्ञात देश पूरी आइंद सदैव इधरउधर मुड़ी हुई सहित पदागा अरिविप"
+    },
+    {
+      "reference": "வெனிசுவேலா அரசுத்தலைவர் மதுரோவின் வெற்றியை நீதிமன்றம் உறுதிப்படுத்தியது",
+      "prediction": "benizvel a rövid távú madróvivítési nyídt mondromről díttíted"
+    },
+    {
+      "reference": "சீன வானில் மூன்று சூரியன்கள்",
+      "prediction": "चीन वानिल मुंड्रिसूरियन गल"
+    },
+    {
+      "reference": "விராட் கோலி அவுட்",
+      "prediction": "पिरात कोली आउट"
+    },
+    {
+      "reference": "விக்கிலீக்ஸ் நிறுவனர் அசான்ச்சிற்கு எக்குவடோர் அரசு புகலிடம் அளித்தது",
+      "prediction": "विकेलिक्स निर्वाणर अचानसर के एक ऑर्डर आरस पोकलेडा मलितते"
+    },
+    {
+      "reference": "வியாபாரிகளே ஆழம் தெரியாமல் காலை விடாதீர்கள்",
+      "prediction": "व्यापारिक गले आयर्म तरीामल काले विडादीरगढ़"
+    },
+    {
+      "reference": "கடாபிக்கு அரசியல் தஞ்சம் வழங்கப்பட மாட்டாது என ரஷ்யா அறிவிப்பு",
+      "prediction": "kadang fikar hasil tanggung orang pada mata daya negara rusia arivip"
+    },
+    {
+      "reference": "மே பன்னிரண்டு உலக செவிலியர் தினம்",
+      "prediction": "में पन्नी रंडे उलगा सेबिलियर दिनम"
+    },
+    {
+      "reference": "பெற்றோரிடம் எதையும் மறைக்க வேண்டாம்",
+      "prediction": "petroleum egy adja marék vendégmű"
+    },
+    {
+      "reference": "சோமாலிய கடற்கொள்ளையர் மீது ஐரோப்பிய ஒன்றியப் படைகள் தாக்குதல் தொடுத்தனர்",
+      "prediction": "szóval egy kard kollégiermit a európai unió padlójának takódolt tanár"
+    },
+    {
+      "reference": "பத்திரிகையாளர்களை சந்தித்தார் அப்படத்தின் இயக்குனர் சிவா",
+      "prediction": "पत्र गया आलरही संदित दारा पड़े दिल यक्नर सिवा"
+    },
+    {
+      "reference": "கூடங்குளம் அணுமின் நிலையம் பாதுகாப்பானது என வல்லுநர் குழு அறிவிப்பு",
+      "prediction": "kodáncalom annymillennel egy másik pánodjának valónarakuló harégép"
+    },
+    {
+      "reference": "முதல் இருபத்தி ஐந்து பந்துகளில் ஐந்து விக்கெட்டை ஆஸ்திரேலிய அணி இழந்தது குறிப்பிடத்தக்கது",
+      "prediction": "मध्य इरबती आयंडपंद गली आयंडविकटी आचरणीय इरंदेह कोरिपिटा तक कर दे"
+    },
+    {
+      "reference": "அண்ணன் தங்கை பாசம்தான் வேதாளம் படத்தின் அடிநாதம்",
+      "prediction": "अनन्तंगई पासम्दां वेदां परत्ती नाडी नाडम"
+    },
+    {
+      "reference": "தமிழின் முன்னணி நடிகர்களுக்கு கீர்த்தி சுரேஷ் சின்ட்ரோம் பிடித்தாட்டுகிறது",
+      "prediction": "tamilin munnani nadigaral ke kethi suresh syndrome pirit tata gereja"
+    },
+    {
+      "reference": "விஜய் படத்தில் மிஷன் இம்பாஸிபிளில் பணியாற்றிய ஸ்டண்ட் கலைஞர்கள்",
+      "prediction": "विजय पड़तिल मिशन इम्पॉसिबल पनियात्रीय स्टंट कलंगर्ग"
+    },
+    {
+      "reference": "மணிரத்னத்தின் மௌனராகம் படத்தில் பெண் பார்க்க வரும் மோகன் வீட்டில் காத்திருக்க மழையில் உற்சாக நடனம் போடுவாரே ரேவதி",
+      "prediction": "मनीरतिनत्तीन माउनाराहम पड़तिल पेन पार्क वर्म मोहन वितिल कातिरिका मराइल उर्चाह नडालम पदुवारे रेवदी"
+    },
+    {
+      "reference": "பின்லாந்து காற்பந்து சூதாட்டத்தில் சிங்கப்பூரர் வில்சன் பெருமாள் மீது வழக்கு",
+      "prediction": "पिनलंद कटपंड सुधारत्तल सिंगापुरर विल सन परमाणु मिड वालक"
+    },
+    {
+      "reference": "அட்லாண்டிஸ் விண்ணோடம் தனது கடைசிப் பயணத்தை ஆரம்பித்தது",
+      "prediction": "atlanta is vinnődünk tanad keresi páncély arram itt"
+    },
+    {
+      "reference": "படத்தின் இசையும் கேமராவும் இந்த க்ரைம் தில்லரை காவியமாக்குகின்றன",
+      "prediction": "pártnin is együtt kamerávam indokkraim tölledre kavíma kigindon"
+    },
+    {
+      "reference": "சரத்குமாரும் அவரது அணியினரும்தான் பதிலளிக்க வேண்டும்",
+      "prediction": "sarat kumar arra a danyra említett hogy lilika vendőm"
+    },
+    {
+      "reference": "ஆஸ்த்திரேலியாவை நோக்கி சென்ற படகு விபத்துக்குள்ளானதில் இருநூறு பேரைக் காணவில்லை",
+      "prediction": "आस्त्रील यावै नौ की संरक्षण परगर विपत्कुलानदल यिरूण पेयर कानविल्लाई"
+    },
+    {
+      "reference": "கிளைமாக்ஸ் எடுத்த பிறகு இரண்டு நாள் கழிச்சு எனக்கு அது அவ்வளவா பிடிக்கலை",
+      "prediction": "क्लाइमैक्स इडिट पर अगर इंडिनाल कलची एनका दावलावा पीड़िकल है"
+    },
+    {
+      "reference": "ஏப்ரல் பன்னிரண்டு உலக வான் பயண தினம்",
+      "prediction": "येप्रल पनि रंगे उलगा वान पाया नदिनम"
+    },
+    {
+      "reference": "விளையாட்டுத் துறையில் சாதிப்பார் என்று ஜாதகம் மூலம் அறிய முடியுமா",
+      "prediction": "मिलाया तो रही है सादी पार इन रे ज़्यादगम मूल्य मुर्य मुर्यम"
+    },
+    {
+      "reference": "நடிப்பு நன்றாகப் போய்க்கொண்டிருக்கையில் தயாரிப்பாளரானது ஏன்",
+      "prediction": "नदी पनंरा हो बोई कुंडर केल तैयारी पालरान दी येन"
+    },
+    {
+      "reference": "தேரை பொதுப் பாதையில் கொண்டு செல்ல ஒரு தரப்பினர் எதிர்ப்புத் தெரிவித்துள்ளனர்",
+      "prediction": "tér egy budapesti elkonduzáló oratorpénna rédipattiről tulajdon"
+    },
+    {
+      "reference": "புதிய நீதிமன்றங்கள் கட்டப்படும்",
+      "prediction": "पुदिया नीदिमंडरगढ़ कटपड़ू"
+    },
+    {
+      "reference": "சினிமா நடிகையாவேன் என்று கனவிலும் நான் நினைக்கவில்லை",
+      "prediction": "sinema negeri yang awan indrek kana vilum non nina kebeli"
+    },
+    {
+      "reference": "ஆயிரம் அடியில்",
+      "prediction": "आई रमादिल"
+    },
+    {
+      "reference": "சிலருக்கு வாழ்க்கையே சின்னாபின்னமாகி விடுகிறது",
+      "prediction": "selekur warga yang sinabindamakipedia kereta"
+    },
+    {
+      "reference": "அமெரிக்காவைச் சார்ந்திருக்கும் நிலையை கைவிட சீனா புதிய செயற்கைக்கோளை ஏவியது",
+      "prediction": "amerikai csarnyírkemnyelek egyébra színez a pudiy sejtek oldaljai végére"
+    },
+    {
+      "reference": "வர்த்தகம் இன்று மாலை முடிந்துள்ளது",
+      "prediction": "वर्तकम इंद्रमाले मुड़ीं दूल्हे थे"
+    },
+    {
+      "reference": "பயணம் மேற்கொள்க",
+      "prediction": "पैनम मिरकल गए"
+    },
+    {
+      "reference": "குருபகவானின் வக்ர கால பயணம்",
+      "prediction": "guru bagawanin wakra kala payanam"
+    },
+    {
+      "reference": "தொடர்ந்து செல்போன் பயன்படுத்துபவர்க்கு ரிங்டோன் போபியா ஏற்படும்",
+      "prediction": "तुरंद्र सेलफोन पर तपवर के रिंगटोन फोबिया एर पड़ों"
+    },
+    {
+      "reference": "யாராவது தமிழில் பேசினால் ஓரளவு புரியும்",
+      "prediction": "yaravat tamilpesenál oralavú püryú"
+    },
+    {
+      "reference": "சமூகத்தில் பெரிய அந்தஸ்தில் இருப்பவர்களின் நட்பு கிடைக்கும்",
+      "prediction": "समूह तिल परिया अंदस्तिल इरपवरगली नटप किरकम"
+    },
+    {
+      "reference": "வெளிநாட்டுப் பணியாளர் எண்ணிக்கையைக் குறைக்க பிரித்தானியா முடிவு",
+      "prediction": "वेलिना तपनी आलर इनके यही कुरक्कर पीटानिया मुड़ी व"
+    },
+    {
+      "reference": "மூன்றாவதும் ஒரு நாயகி இருக்கிறார்",
+      "prediction": "moonraadumur naya giri kira"
+    },
+    {
+      "reference": "சத்யஜோதி ஃபிலிம்ஸ் தயாரிப்பில் நடிக்கும் அஜித்",
+      "prediction": "satyajodi films tayaripul nadiem ajit"
+    },
+    {
+      "reference": "பாகிஸ்தான் அணியில் அதிகபட்சமாக சோயிப் மாலிக் முப்பத்தி ஐந்து ரன்களும் முகமது ரிஷ்வான் முப்பத்தி மூன்று ரன்களும் எடுத்தனர்",
+      "prediction": "pakistan anil adikapat chamag soep malik mupati ayindrangum mugamadreshwan mupati munranganum et al"
+    },
+    {
+      "reference": "படம் நல்லவிதமாக திரைக்கு வந்து வெற்றிகரமாக ஓடினால் சில கோவில்களுக்கு வந்து வணங்கி விடுவதாக வேண்டிக்கொண்டிருந்தேன்",
+      "prediction": "पढ़म नल्ला विदा मांगा तिरेक वंद विट्री गरमांगा ओड़िनाल सिलकोबिल गड़क वंद वनंगी विदवादागा वेंडी कुंडरंदेन"
+    },
+    {
+      "reference": "முந்நூறு மீட்டரில்",
+      "prediction": "murni material"
+    },
+    {
+      "reference": "ஆஸ்த்திரேலியாவினுள் நுழைய முயன்ற இலங்கையர்கள் இந்தோனேசியாவில் கைது",
+      "prediction": "aztrélia vinul nyarmereménye illangai ergell indiánosia vilkaide"
+    },
+    {
+      "reference": "அவரது கதாபாத்திரம் கச்சிதமாக இருக்கும்",
+      "prediction": "a váradkodápatiram kicsidmága irkum"
+    },
+    {
+      "reference": "படத்தின் பாடல்களும் படமும் சிறப்பாக இருக்கும்",
+      "prediction": "padatin padal gandum padamun serap paga irkum"
+    },
+    {
+      "reference": "செ‌ன்னை அடு‌த்து‌ள்ள மகாப‌ல்லிபுர‌த்‌தி‌ல் உ‌ள்ள கட‌ற்கரை கோ‌விலையு‌ம் த‌ண்‌ணீ‌ர் ‌வி‌ட்டு வை‌க்க‌வி‌ல்லை",
+      "prediction": "chenny ada tulang maha bale buratil ulang kadarkah ekowel yang taniir witu wika villay"
+    },
+    {
+      "reference": "வலைத்தடக் கொள்ளைத் தடை சட்டமூலத்துக்கு எதிராக விக்கிப்பீடியா குரல்",
+      "prediction": "valaidekkel láy tadelzettemulattak egyiragá wikipédiakorál"
+    },
+    {
+      "reference": "அனைத்து இடங்களிலும் வரவேற்பு கிடைப்பது எப்படி",
+      "prediction": "annett ér engedellem valóvégül keresed egy padi"
+    },
+    {
+      "reference": "அது மீடியாக்களால் உருவாக்கப்பட்டது",
+      "prediction": "ad mediakalall urva kapottd"
+    },
+    {
+      "reference": "புதுவை மக்களுக்கு பொங்கல் பரிசு வழங்கப்படும் முதல்வர் ரெங்கசாமி அறிவிப்பு",
+      "prediction": "pudu ini makanlah ke punggal parasalang apadam mudalvar rangga sami arivipel"
+    },
+    {
+      "reference": "டூக்கான் பறவைக்கு ஏன் இவ்வளவு பெரிய அலகு",
+      "prediction": "डूकन पर विक्की ये इवड़ू परिया आला है"
+    },
+    {
+      "reference": "குரு தசை நடக்கும் மாணவன் தேர்வில் எழுதும் பதிலும் அருமையாக இருக்கும்",
+      "prediction": "गुरुदासे नड़कम मानवन तेरे लड़े तुम बदलम अरमयाग ये रकम"
+    },
+    {
+      "reference": "காற்றழுத்த தாழ்வுநிலை மேற்கு நோக்கி நகர்ந்து லட்சத்தீவு மற்றும் மாலத்தீவு பகுதிக்கு சென்றுள்ளது",
+      "prediction": "खाट्रत तथा वनेले में क्योंकि नौकी नगरण्ड लच्छतीव मट्रमालतीव पगड़ीकी संरूलद"
+    },
+    {
+      "reference": "விஜய் படத்தில் மிஷன் இம்பாஸிபிளில் பணியாற்றிய ஸ்டண்ட் கலைஞர்கள்",
+      "prediction": "विजय पड़तील मिशन इम्पॉसिबल पनियारी स्टंट कलेक्टर"
+    },
+    {
+      "reference": "பங்கு சந்தைகளில் திடீர் சரிவு",
+      "prediction": "pengsandakan liril harib"
+    },
+    {
+      "reference": "அருணாச்சலப் பிரதேசத்தில் கோரோ என்ற புதிய மொழி கண்டுபிடிக்கப்பட்டுள்ளது",
+      "prediction": "हरना चला प्रदेश तिल गोरो यंत्रपुड़िये मुरी कंडुपड़ी का पट्टुलद"
+    },
+    {
+      "reference": "சீன வானில் மூன்று சூரியன்கள்",
+      "prediction": "cina vanilla muntusurian gel"
+    },
+    {
+      "reference": "அம்மாவாக ராதிகா நடித்திருக்கிறார்",
+      "prediction": "ammawa ka radika nerita kira"
+    },
+    {
+      "reference": "பாதியில் உடைந்த பாலம் தண்ணீருக்குள் வாகனங்கள்",
+      "prediction": "पादिल उड़ाइंदा पालम तन्नी रुकल वागनंगल"
+    },
+    {
+      "reference": "நீங்கள் விரைவில் திருமணம் செய்யப் போவதாக பேச்சிருக்கிறதே",
+      "prediction": "nincs virálltiram nem saját pavadaga pécherekére"
+    },
+    {
+      "reference": "நான்காவது ஐ பி எல் துடுப்பாட்டப் போட்டிகள் ஆரம்பம்",
+      "prediction": "नांगावज ipl तुड़पाता पोटिंगल आरंभम"
+    },
+    {
+      "reference": "பயணங்களால் ஆதாயம் உண்டு",
+      "prediction": "payananggalal ada yang unde"
+    },
+    {
+      "reference": "சென்னை மெட்ரோரயில் மேம்பாலத்தில் தீ விபத்து",
+      "prediction": "chennai metro rail membalad til tipe betul"
+    },
+    {
+      "reference": "நடிகர் சங்கத்துக்கு சொந்தமான இடத்தின் தாய் பத்திரம் எங்களிடம்தான் இருக்கிறது",
+      "prediction": "nadigar sangeetka sundmana életin tajpattiram gyengül elmunda néri keredet"
+    },
+    {
+      "reference": "ஸ்கிரிப்டுக்காகத்தான் இந்தப் படத்தை தேர்வு செய்தீர்களா",
+      "prediction": "스크्रिप्ट का हत्यन इन द पड़ते तेरे से दिरहड़ा"
+    },
+    {
+      "reference": "இங்கிலாந்தில் இந்திய மாணவன் படுகொலை",
+      "prediction": "england दिल india मानवन परगोले"
+    },
+    {
+      "reference": "பங்கு சந்தை வர்த்தகத்தில் ஈடுபட தடை செபி",
+      "prediction": "पंग संदेही वर्तक तिल इडुपरा तड़े से बी"
+    },
+    {
+      "reference": "முக நூல் காதலால் விபரீதம்",
+      "prediction": "मुगनूल कादलल विवरितम"
+    },
+    {
+      "reference": "மலேசியாவில் கணித அறிவியல் பாடங்கள் மலே மொழியில் கற்பிக்கப்படும்",
+      "prediction": "malési ábel kanyira rivell párdangal malé molil karpikapodom"
+    },
+    {
+      "reference": "பாலஸ்தீனத்துக்கு யுனெஸ்கோ முழுமையான அங்கீகாரம்",
+      "prediction": "padást én tették unokához műlmejánan angyigaram"
+    },
+    {
+      "reference": "சிரியா மீது தாக்குதல் நடத்த மேற்கு நாடுகள் தயாராகின்றன",
+      "prediction": "सिरियमी दु ताकद लड़ता मैर कनाडगल तैयार आखिर रन है"
+    },
+    {
+      "reference": "துருக்கி விமானத் தாக்குதலில் முப்பத்தி ஐந்து குர்திய இனத்தவர்கள் உயிரிழப்பு",
+      "prediction": "túr ki vemanatak darál mupatti áind túr tiaen tavarl uirap"
+    },
+    {
+      "reference": "இந்திய விண்கலம் மங்கள்யான் செவ்வாயை நோக்கி ஏவப்பட்டது",
+      "prediction": "इंडिया में कलम मंगलयान सवाई नौकी एवं पटल"
+    },
+    {
+      "reference": "அம்மாவுக்கு இறுதிக் காலத்தில் உணவளிப்பதில் கணக்குப் பார்க்கும் மகன்களும் உள்ளனர்",
+      "prediction": "a ma végű írdi kalatil univali padil kanak pák magangalom ulaner"
+    },
+    {
+      "reference": "அமெரிக்க ஆரம்பப் பள்ளியில் துப்பாக்கிச் சூடு இருபது மாணவர்கள் உட்பட இருபத்தி ஏழு பேர் உயிரிழப்பு",
+      "prediction": "अमेरिका आरंभ पढ़ लिए दुपा के चुडू इरबत मानवरकल उपड़ा इरबती रेपेर वीररप"
+    },
+    {
+      "reference": "விகடன் டாக்கீஸ் தயா‌ரித்திருக்கும் இந்தப் படத்துக்கு இளைஞர்கள் மத்தியில் நல்ல வரவேற்பு",
+      "prediction": "विगेण टॉकिस तैयारित रुकम इन द पड़ते के इलेन्चरगल मदिल नल वारवेट पे"
+    },
+    {
+      "reference": "கோலிசோடா என்ற ஒரே படத்தில் ஓஹோவென்று வளர்ந்தவர் விஜய் மில்டன்",
+      "prediction": "गोले सोडा इन रवैये परतल उहो इन रवैयंदवर विचाइय मिलतन"
+    },
+    {
+      "reference": "அருவி பகுதிகளில் மொத்தம் ரூபாய் பத்து லட்சம் செலவில் பராமரிப்பு பணிகள் நடைபெற உள்ளது",
+      "prediction": "a ruháid pagonygalill mostam ruháid pattal csomószalvill pararmirippanegál nagyperőlde"
+    },
+    {
+      "reference": "எந்திரன் இரண்டுக்காக இந்திய சினிமா காத்திருக்கிறது",
+      "prediction": "किंद्रण एरंड का है इंदिया सिनेमा कार्यक्रांति"
+    },
+    {
+      "reference": "வீடு தேடி டெலிவரி செய்யும் அமேசானின் குட்டி விமானம்",
+      "prediction": "बीड़तरी डिलीवरी से यू मामे सानिन कुट्टी विमानम"
+    },
+    {
+      "reference": "இந்திய அணி நூற்று இருபத்தி நான்கு ரன்கள் எடுத்து அபார வெற்றி பெற்றுள்ளது",
+      "prediction": "indián egy notre irbattinang rangal edette abará vétvételre legyen"
+    },
+    {
+      "reference": "வளைவில் நான்காவது வெளிவழியே செல்க",
+      "prediction": "वाले विल नांगावद विलीवरिये सिलग"
+    },
+    {
+      "reference": "அதிகாலையில் ஓஸோன் வாயுக்கள் அதிகம் வெளியேறும்",
+      "prediction": "addig aláíl oson vágykal addig megválikünk"
+    },
+    {
+      "reference": "விண்மீனைச் சுற்றி கரிம விண்பந்துகள் கண்டுபிடிக்கப்பட்டன",
+      "prediction": "विनमिन एक छुट्टी कारिमा विन पंदिष्ठल कंडोबड़ी का पटाना"
+    },
+    {
+      "reference": "சூரிய ஆற்றலில் இருந்து இருபத்தி இரண்டு கிகாவாட்டு மின்திறன்",
+      "prediction": "sori által iránti irbatt iránt gigaávattam interran"
+    },
+    {
+      "reference": "அதுபோன்ற காலத்தில் சம்பந்தப்பட்டவர் தன்னை கட்டுப்படுத்துவதற்கான முயற்சிகளை எடுக்க வேண்டும்",
+      "prediction": "अद्भुत उनका लतिल समंद पटवर तन्ने कटपड़तुवत्र कानमूयची गलाई यदकवेडों"
+    },
+    {
+      "reference": "பக்தி இலக்கிய காலத்திலும் மையக் காலத்திலும் பெருமளவு வடமொழிச் சொற்கள் தமிழில் கலந்துவிட்டன",
+      "prediction": "भक्ति लेकिन कालित्यम माया कालित्यम परिमाण विवादमय चक्कल तमिल कलंद विटना"
+    },
+    {
+      "reference": "மே இருபத்தி ஒன்பது உலக தம்பதியர் தினம்",
+      "prediction": "mayer putih unbute bulat tambat yer dinam"
+    },
+    {
+      "reference": "எனக்கே அது அதிர்ச்சியாக இருந்தது",
+      "prediction": "यनहीं क्या आदर्श आगे यह नदः"
+    },
+    {
+      "reference": "ஜோதிட ரீதியாக இந்தக் கருத்தை எப்படிப் பார்க்கிறீர்கள்",
+      "prediction": "जो दिले रीढ़ आ गए इन द करते ये प्रिपार कर रीगल"
+    },
+    {
+      "reference": "விராட் பந்தைத் தடுத்தார்",
+      "prediction": "विराट पंद्र तड़तर"
+    },
+    {
+      "reference": "ஒவ்வொருமுறையும் வெற்றியின் சதவீதமும் எகிறுகிறது",
+      "prediction": "overumur yang vitri ini sangat beda mum eki geras"
+    },
+    {
+      "reference": "அமெரிக்காவின் மைக்கேல் பெல்ப்சு பதினெட்டாவது தங்கப்பதக்கம் பெற்று சாதனை படைத்தார்",
+      "prediction": "अमेरिका में माइकल बिल्सू प्रतिनिधित्व तंग पदक कम्पेट्री साधने पड़े तार"
+    },
+    {
+      "reference": "திருத்தந்தையின் வருகையை அடுத்து கியூபாவில் புனித வெள்ளி விடுதலை நாளாக அறிவிப்பு",
+      "prediction": "tírut tandáin vorgyéi adtuk ki bával punitelly virdelly nagaga arrépp"
+    },
+    {
+      "reference": "ஒரு கட்டத்தில் ஜிம்பாப்வே அணி அறுபத்தி எட்டு ரன்களுக்கு ஐந்து விக்கெட்டுகளை இழந்து தடுமாறியது",
+      "prediction": "وراکاتل زیبا به یعنی آرپتیا ترانگلک این دوکتگر هرند تدمای دید"
+    },
+    {
+      "reference": "பங்குசந்தை இன்று சரிவுடன் நிறைவடைந்தது",
+      "prediction": "पंग संदेह इंतजारियोंडा निराई वाले दगल"
+    },
+    {
+      "reference": "உங்களைப் பற்றி அடிக்கடி கிசுகிசுக்கள் வருகின்றனவே",
+      "prediction": "मगले पछे आड़ी कड़ी किसी के सकल वर्गन जनवे"
+    },
+    {
+      "reference": "முகத்தை மூடியபடி பர்தா அணிய பிரான்சில் தடை",
+      "prediction": "मुग्धते मूडिया परि पर्दा आनी है फ्रांसल ताड़े"
+    },
+    {
+      "reference": "கியூபாவில் அரசியல் சீர்திருத்தங்களை ராவுல் காஸ்ட்ரோ அறிவித்தார்",
+      "prediction": "kübbivel árszállsírított engelé raúl castro arrévittár"
+    },
+    {
+      "reference": "ஒப்பனைக்கு உலகின் சிறந்த நிறுவனங்களுள் ஒன்றான வீட்டாவுடன் ஒப்பந்தம் போடப்பட்டுள்ளது",
+      "prediction": "open ek udah ingin serentak neruman gadul wantra na vita udah open tempon pada patuladu"
+    },
+    {
+      "reference": "சோமாலியா உணவகத்தில் குண்டுவெடிப்பு பலர் உயிரிழந்தனர்",
+      "prediction": "सोमालिया उना वगतल गुण विधिप पलर उय रणदनर"
+    },
+    {
+      "reference": "வரும் வரன்கள் எல்லாம் தள்ளிப் போனது",
+      "prediction": "बरुम वरण का लेलम तली पोंड दे"
+    },
+    {
+      "reference": "ஒரு மைலில்",
+      "prediction": "oru mayil"
+    },
+    {
+      "reference": "முதல் இருபத்தி ஐந்து பந்துகளில் ஐந்து விக்கெட்டை ஆஸ்திரேலிய அணி இழந்தது குறிப்பிடத்தக்கது",
+      "prediction": "مدل ایرباتی این دو پندگرل این دو وکتای آسٹرالیا آنی راند داد کرپت ات تکت ده"
+    },
+    {
+      "reference": "தானியங்கி வாகனங்கள் தயாரிப்பில் இந்தியாவின் டெட்ராய்டு என்று அழைக்கப்படுகிறது",
+      "prediction": "tani yang diwakan oleh tayari pul indiavin tetradu yang ala kapal di gerud"
+    },
+    {
+      "reference": "குருபகவானின் ஆசி முழுமையாகக் கிட்டும்",
+      "prediction": "गुरु भगवान इन आसी मुरुमयाह कित्तम"
+    },
+    {
+      "reference": "அமெரிக்க சுதந்திரதேவி சிலையைப் போல் மதுரையில் தமிழ்த்தாய் சிலை ஜெயலலிதா அறிவிப்பு",
+      "prediction": "अमेरिकी सुदन्दिरा देवी सिलेयी पोल मधुरेल तमिल्टाई सिलेयल जयललिता अरिविप"
+    },
+    {
+      "reference": "புதிதாக உயர்த்தப்படும் மூலதனத்திற்கு உரிய பங்கை முன்னுரிமை அடிப்படையில் வெளியிடலாம்",
+      "prediction": "पुतिदागो यार तपड़ मूल तन्त्र को रिया पंगे मुन्नोरी में आड़ी पड़े लेवली डलाम"
+    },
+    {
+      "reference": "ஜூலை ஒன்று மருத்துவர் தினம்",
+      "prediction": "जुलाई उन र मरत्वर दिनाम"
+    },
+    {
+      "reference": "சிங்கப்பூரில் பன்றிக் காய்ச்சலுக்கு இந்தியப் பெண் இறப்பு",
+      "prediction": "सिंगaporeल पंडित काइचलक के इंदिया पेन इरप्प"
+    },
+    {
+      "reference": "மே மூன்று உலக சக்தி தினம்",
+      "prediction": "may moonre ulang sekti dinam"
+    },
+    {
+      "reference": "சுற்றுலா பயணிகளின் வருகை அதிகரித்துள்ளது",
+      "prediction": "sutra paling kelimpar kaya adik adik tulang"
+    },
+    {
+      "reference": "கடுமையான உடற்பயிற்சி பயணம் மேற்கொள்ளலாம்",
+      "prediction": "कड़मे यानो उड़ पर इच्छिपाए न मेरको डला"
+    },
+    {
+      "reference": "பிரபுதேவாவும் படத்தில் நடித்தவர்களும் இது எங்களுக்கு பார்ட்டி டைம் என்று பேட்டியளித்துள்ளனர்",
+      "prediction": "próbold vam padtil nagy törgalm egy engedett party time nyerre peti alatt orenar"
+    },
+    {
+      "reference": "பாலியல் வல்லுறவை போர் ஆயுதமாக வகைப்படுத்தி ஐநா தீர்மானம்",
+      "prediction": "पालियल वल्लभ रवि पूरा आयदा मांगा वगे पड़ते आयना तिरमन"
+    },
+    {
+      "reference": "செல்வராகவனும் நானும் விரைவில் மீண்டும் இணைவோம் யுவன் சங்கர் ராஜா",
+      "prediction": "silveráhonum nánom vérev mindum innévom ivan sankaraja"
+    },
+    {
+      "reference": "வயலுக்கு சென்ற பின்னர் அங்கிருந்த பனை மரத்தில் இருந்து நுங்கு பறிக்கலாம் என்று கூறினேன்",
+      "prediction": "véletlenszerűen rendel a panegymalatil eredőngug periklámrendre korigen"
+    },
+    {
+      "reference": "மதி இறுக்க நோயின் மரபணு மூளைத் தொடர்பு கண்டுபிடிப்பு",
+      "prediction": "mati rekannya mara bener mulai todar be kanda padip"
+    },
+    {
+      "reference": "பிரபுதேவாவும் படத்தில் நடித்தவர்களும் இது எங்களுக்கு பார்ட்டி டைம் என்று பேட்டியளித்துள்ளனர்",
+      "prediction": "प्रबुद्ध वाम परतल नरित्वर गलम इधिंगल कपार टीटाइम यंत्रपेटी अली तुलनर"
+    },
+    {
+      "reference": "பணப்புழக்கம் ஓரளவு அதிகரிக்கும்",
+      "prediction": "पाना पूरा कम और अलवा अधिगरिक्त"
+    },
+    {
+      "reference": "பாடலை கமல்ஹாசன் கேட்டுவிட்டு பாடலிலேயே நடிப்பு உணர்ச்சிகளை வெளிப்படுத்தி விட்டீர்கள்",
+      "prediction": "pada lagi kamilaga asan ketubette pada lihatnya nadi punar cikalah beli padi tibette rgal"
+    },
+    {
+      "reference": "அடுத்து முப்பத்தி மூன்று ரன்கள் சேர்ப்பதற்குள் ஏழு விக்கெட்டுகளை இழந்தது",
+      "prediction": "azt mppatimunról rangál szerepelt kul egy vikétig alá irandudu"
+    },
+    {
+      "reference": "பதினெட்டு பேருக்கு ஆயுள் தண்டனை",
+      "prediction": "पत्नी टेपर के आयल दंडने"
+    },
+    {
+      "reference": "கர்நாடகாவில் கடுமையான வறட்சி ஏற்பட்டுள்ளது",
+      "prediction": "कर्नाटकावल कादु में यहाँ वारचेर पटल लद"
+    },
+    {
+      "reference": "தமிழகம் குறித்தான இறுதிநிலை கணிப்புகள் வெளியாகியுள்ளன",
+      "prediction": "तमिल एक मकूरतानी इरती ने लड़कानी पकड़ बड़ी आँखी उड़लाना"
+    },
+    {
+      "reference": "பாலத்தைக் காதலித்து திருமணம் செய்த வினோதம்",
+      "prediction": "párlat egy kadalittről mondom szépen oda"
+    },
+    {
+      "reference": "நூற்றி ஐம்பது மீட்டரில்",
+      "prediction": "نُتري أم بدر مِتَرِيل"
+    },
+    {
+      "reference": "சென்னையில் மட்டும் எந்திரன் திரைப்படம் முப்பது திரையரங்குகளில் வெளியாகிறது",
+      "prediction": "चन्नईल मेंडूम इंदिरन तिराई पड़म मुप्पद तिराई रंग गड़ल विलिया गिरद"
+    },
+    {
+      "reference": "நாடகத்தில் இவருடைய பாட்டையும் நடனத்தையும் பார்த்த அனைவரும் இவரை வெகுவாகப் பாராட்டினார்கள்",
+      "prediction": "nagytelverődje partium nernitium partanium egy vagy más paratinrgel"
+    },
+    {
+      "reference": "சிரியாவின் இராணுவத் தளம் ஒன்று தாக்குதலுக்குள்ளானது",
+      "prediction": "seriában ránuval talam untr takodaluklalandó"
+    },
+    {
+      "reference": "சமிந்த வாஸ் டெஸ்ட் கிரிக்கெட்டில் இருந்து ஓய்வு பெறுவதாக அறிவிப்பு",
+      "prediction": "समिनदास टेस्ट क्रिकेट लिरंदू वह एरोविदागा रिविप"
+    },
+    {
+      "reference": "ஜிஆர் விருது ஜெயலலிதா விருது எனப் பல்வேறு விருதுகளை தமிழ் நாடு அரசு அவருக்கு வழங்கி கௌரவித்தது",
+      "prediction": "जी आर विरध जयललिता विरध यहाँ पलवेर विरध गले तमिनाड़ अरसे आवरक वारंगी गौरवित तद"
+    },
+    {
+      "reference": "தில்லியில் பத்தொன்பதுவது பொதுநலவாயப் போட்டிகள் கோலாகலமாக ஆரம்பம்",
+      "prediction": "dilly elpattombodávadu podon alapjáp pontikul kola halomaga haromban"
+    },
+    {
+      "reference": "எமி ஜாக்சன் காதலியாகவும் சமந்தா மனைவியாகவும் நடித்திருக்கிறார்கள்",
+      "prediction": "amy jackson kadli agam samantha manevi agam naritrik ragle"
+    },
+    {
+      "reference": "விக்கிலீக்ஸ் நிறுவனத்திற்கு எதிராக சர்வதேசப் பிடியாணை",
+      "prediction": "विकिलिक्स निर्वाण त्रिक एदरागा सर्वदेश सब पीड़ियां ने"
+    },
+    {
+      "reference": "பழைய கசப்பான சம்பவங்களை அசைப் போட்டு தூக்கத்தை கெடுத்துக் கொள்ள வேண்டாம்",
+      "prediction": "पर यह कसपाना संभव गलई असाइपोट दुकाते कृत्य कोल्ला वेंडाम"
+    },
+    {
+      "reference": "கீரனூரில் தமிழ்க்கணினி விக்கிப்பீடியா பயிலரங்கம்",
+      "prediction": "khiran orl tamilkan ini wikipedia paling umum"
+    },
+    {
+      "reference": "வெள்ளை அறிக்கை வெளியிடத் தயாரா தமிழக அரசுக்கு ராமதாஸ் சவால்",
+      "prediction": "वैल्यूरी की वैली डर तैयारा तमिलगार सिख रामदा सवाल"
+    },
+    {
+      "reference": "கிளைமாக்ஸ் சண்டைக் காட்சியை பார்த்து ரசிகர்கள் மிரளணும் என்பது தெறி படக்குழுவின் டார்கெட்",
+      "prediction": "climax sunday काट चाहिए पार्ट रसिगर्गर मिरानुम यन्त्र तेरी पड़ाकुरुविन target"
+    },
+    {
+      "reference": "அமெரிக்க மத்திய வங்கி வட்டி விகிதத்தை புள்ளி ஐந்து சதவீதம் உயர்த்த முடிவு செய்திருப்பதாக அறிவிப்பு",
+      "prediction": "amerika madiah warty wikitet tay pulih ayunt sadwedam ujar tamudu sehidup pada hari pipa"
+    },
+    {
+      "reference": "ரஷ்யாவின் தற்பாலின தடைச் சட்டத்தைக் கண்டித்த கூகிள் முகப்புப் படம்",
+      "prediction": "rásszavin tarpálna tereczett egy kandidta google munkapudam"
+    },
+    {
+      "reference": "சக்சஸ் மீட்டிலும் நயன்தாரா கலந்து கொள்ளவில்லை",
+      "prediction": "saksamitilung 9 tara kalando kuala bellay"
+    },
+    {
+      "reference": "கருவில் இருக்கும் குழந்தையைப் பார்க்கிறார்கள்",
+      "prediction": "कारोविलीरकुम कुरंदई पार्की रागल"
+    },
+    {
+      "reference": "படம் குறித்து சொல்ல விஜய் சேதுபதியிடம் நெறைய இருக்கிறது",
+      "prediction": "padam kuritusullah biji seduh pada edam nareyir kereta"
+    },
+    {
+      "reference": "நெ‌ல்லை‌யி‌ல் க‌ல்லூ‌ரிகளு‌க்கான செம‌ஸ்ட‌ர் தே‌ர்வு ‌தி‌ட்ட‌மி‌‌ட்டபடி நடைபெறு‌ம் எ‌ன்று அ‌றிவிக்க‌ப்ப‌ட்டு‌ள்ளது",
+      "prediction": "नेल ले यह कलूरी गड़काना सेमेस्टर तेरवी तित्ता मिट्टी बड़ी नारे परम यंद्रा आर्यविक पट्टों लदे"
+    },
+    {
+      "reference": "முதிய வயதில் புதன் தசை நடந்தால் புத்தகங்கள் எழுதிக் குவிப்பார்கள்",
+      "prediction": "modi awak dirbudan disini nakandal putar engsel di kopi parhel"
+    },
+    {
+      "reference": "ஆறு வாரங்கள் முடிவில் கணிசமான கோடிகளுடன் ஐந்தாவது இடத்தில் வேதாளம் உள்ளது",
+      "prediction": "haru harangal mudil kini zaman kodi kalundan hinda wadai datil vedalam ulad"
+    },
+    {
+      "reference": "அசாமில் பயணிகள் படகு மூழ்கியதில் நூற்றுக்கணக்கானோர் உயிரிழப்பு",
+      "prediction": "asam mil paling mil padang mul kecil nutrokan akan awal wiradap"
+    },
+    {
+      "reference": "நெல்சன் மண்டேலா விடுதலையின் இருபது ஆண்டு நிறைவு கொண்டாடப்பட்டது",
+      "prediction": "नेल्सन मंडेला विदलयन इरुपदारण निराये कुंडाडा पट्टा द"
+    },
+    {
+      "reference": "காலிறுதிப் போட்டியில் உருகுவே அணி கானாவை வென்றது",
+      "prediction": "कालीरिती पोटिल उर्गुवे यानी गाना वाई वंडरद"
+    },
+    {
+      "reference": "உலகக்கிண்ணப் போட்டிகளை அடுத்து இலங்கை துடுப்பாட்ட வீரர்களுக்கு சம்பள நிலுவை",
+      "prediction": "ulanga kinnap puti kalay adat yang gay turpata virar kalak sambaran ilwi"
+    },
+    {
+      "reference": "நியூசிலாந்து தொடக்க ஜோடிகளே இருநூற்று முப்பத்தி ஆறு ரன்கள் குவித்து அபார வெற்றி",
+      "prediction": "नियोसलांद तो लक्का जोड़ी के लिए ये रनोट्री मपत्ती और अंगल को वित्त अबारा वेट्री"
+    },
+    {
+      "reference": "வர்த்தகம் இன்று மாலை முடிந்துள்ளது",
+      "prediction": "पर तक हम इंद्रमाले मुड़ने दूँगे"
+    },
+    {
+      "reference": "செப்டம்பர் இருபத்தி ஏழு உலக சுற்றுலா தினம்",
+      "prediction": "september irtibat ierleu ulang satu ladanam"
+    },
+    {
+      "reference": "முந்நூறு கெஜத்தில்",
+      "prediction": "मनुर गजतिल"
+    },
+    {
+      "reference": "ஐ பி எல் கிரிக்கெட் போட்டியில் சூதாட்டம் நடந்ததாக குற்றச்சாட்டுகள் எழுந்தது",
+      "prediction": "ipl क्रिकेट पोटिल सुधार तम नारंदादागा कुटचाटगल इलंदल"
+    },
+    {
+      "reference": "நிலத்தை மீட்டால் அடுத்த உடனடி சவால் கட்டிடம் கட்டுவது",
+      "prediction": "निलते मिटाल अर्थ उड़ने दी सवाल कटिडम कटवे"
+    },
+    {
+      "reference": "இலங்கையில் மக்களைக் காப்பதில் ஐநா பெருந்தோல்வி உள்ளக அறிக்கை",
+      "prediction": "ilangayl macskalekpadl a nyarindolói oraharikai"
+    },
+    {
+      "reference": "ஐக்கிய நாடுகள் பாதுகாப்பு அவைக்கு ருவாண்டா தெரிவு",
+      "prediction": "आइकी नाड़ी का पादगाप अविक रुबांडा तरीव"
+    },
+    {
+      "reference": "ருசியாக சாப்பிடுவதை இவர்கள் விரும்புவர்",
+      "prediction": "रूसी आगर साहिपित्वादी ये वर्गल विरुम्बुवर"
+    },
+    {
+      "reference": "லெபனானில் இசுலாமியப் போராளிகளின் தாக்குதலில் பதினாறு படையினர் கொல்லப்பட்டனர்",
+      "prediction": "lebanonil islamiai pora lichelin tagdaliul padina rupada inar colla patena r"
+    },
+    {
+      "reference": "பாம்பன் ரெயில் பாலத்துக்கு வெடிகுண்டு மிரட்டல்",
+      "prediction": "paman real palut ke vedigu mera tal"
+    },
+    {
+      "reference": "ஊர் திருவிழாவை முன்னின்று நடத்துவீர்கள்",
+      "prediction": "उर तिरुवियावी मुनिन्द्र नर्तव्य गल"
+    },
+    {
+      "reference": "பழம்பெரும் திரைப்பட இசையமைப்பாளர் டி கே இராமமூர்த்தி காலமானார்",
+      "prediction": "पारम्परित रही पड़ा ऐसे में पाला टी के रामबूती काल माना"
+    },
+    {
+      "reference": "ஐநூறு ஆண்டுகள் பழமையான திரு காளகஸ்தி சிவன் கோயில் இராசகோபுரம் இடிந்து விழுந்தது",
+      "prediction": "elnöröndig elparmán törkálagásti szívengyel rászegőborm idindvénztel"
+    },
+    {
+      "reference": "பிள்ளையார்பட்டிக் குடைவரை மிகவும் பழமையானது",
+      "prediction": "पिल्ला यार पट्टी कुड़े वाले मिगवूम पढ़ में याना द"
+    },
+    {
+      "reference": "பாக்தாத் தொடர்குண்டு வெடிப்பில் நூற்றி இருபத்தி ஆறு பேர் பலி",
+      "prediction": "baktat töröggundévéd pill nuccy irupti arubér bali"
+    },
+    {
+      "reference": "சோமாலியக் கடற்கொள்ளையர் இருபத்தி ஒன்று இந்திய மாலுமிகளையும் விடுவித்தனர்",
+      "prediction": "soma légy kár kollegy irumbitony indíe malmim helyem vidvitnar"
+    },
+    {
+      "reference": "சரிவுப் பாதையில் தொடர்ந்து செல்லவும்",
+      "prediction": "sári vippadáil tornyod szellem"
+    },
+    {
+      "reference": "அதேபோன்ற ரோல் கிடைத்தால் மீண்டும் செய்ய ஆவலாக இருக்கிறாராம்",
+      "prediction": "अदेश पूरा रोल किरदार में डूब से या आवाल आगे रिक्करारम"
+    },
+    {
+      "reference": "அதற்கு ஜாதகத்தை புரட்டுகிறோம்",
+      "prediction": "अधर्क ज्यादगत ही पुरटगिरों"
+    },
+    {
+      "reference": "நிர்ணயிக்கப்பட்ட இருபது ஓவரில் ஏழு விக்கெட் இழப்பிற்கு நூற்று இருபத்தி ஒன்று ரன்கள் மட்டுமே எடுத்தது",
+      "prediction": "nérna egy kapatta irumbodó varil érdyvickadt érperké nőtrirumbotti vondorangalmat mehetet"
+    },
+    {
+      "reference": "டாஸ் வென்ற நியூசிலாந்து கேப்டன் ஃபிரெண்டன் மெக்கல்லம் பேட்டிங் செய்ய தீர்மானித்தார்",
+      "prediction": "tasman news on the captain brendan mccullum batting सही तिरणितर"
+    },
+    {
+      "reference": "போரூர் ஏரியில் குதித்த நபரை காப்பாற்றிய காவல்துறை துணை ஆய்வாளர்",
+      "prediction": "poro régiáluk dítana baráka pártja kavalsorai tunayvalar"
+    },
+    {
+      "reference": "நடிகை ரோஜா சஸ்பெண்ட் ரத்து செய்யக்கோரி ஜனாதிபதியிடம் மனு",
+      "prediction": "नदी के रोजा स्पिन रत्त से यकूरी जिनादी बद्रीदम मनु"
+    },
+    {
+      "reference": "மாலைதீவில் கடலுக்கடியில் அமைச்சரவைக் கூட்டம்",
+      "prediction": "mallay tivel kadal kádil amegt rajtai kutam"
+    },
+    {
+      "reference": "செவ்வாய் நீச்சம் வக்கிரம் பெற்றிருந்தால் என்ன பரிகாரம் செய்யலாம்",
+      "prediction": "चव्य निचम वकीरम पेट्रेंदाल यन्न परिगारम से यलाम"
+    },
+    {
+      "reference": "மண் சரிவு ஏற்பட்ட சாலை பாதிக்கப்பட்ட இடங்களில் சாலையை வலுப்படுத்தும் பணியில் ஈடுபட்டனர்",
+      "prediction": "मंचरी वे यह पट्टा साला है बादिका पट्टा इड़ंगलल साला है वड़पड़तम पनील इड़ पट्टनर"
+    },
+    {
+      "reference": "சிவசங்கரும் அரிதாசும் நண்பர்கள்",
+      "prediction": "sivasangarum aridasonanberhal"
+    },
+    {
+      "reference": "செப்டம்பர் பதினான்கு இந்திய மொழிகள் தினம்",
+      "prediction": "september pada nungu india muligal denim"
+    },
+    {
+      "reference": "ஏப்ரல் இருபத்தி இரண்டு உலக பூமி தினம்",
+      "prediction": "अप्रैल ईर्बत्ती इरंडे उड़ाका भूमि देनम"
+    },
+    {
+      "reference": "ஐவரி கோஸ்டில் ரசாயனக் கழிவால் பாதிக்கப்பட்டவர்களுக்கு நட்ட ஈடு",
+      "prediction": "ईवरी कोस्टल राशायना करिवाल बादी के पाटवर घर के नाट्य इधर"
+    },
+    {
+      "reference": "ஆனால் ஜாதகப் பொருத்தம் என்பது அவர்களுடைய உறவுகள் நிலை பற்றி உரைக்கக் கூடியது",
+      "prediction": "angan jadak pertemuan pada overload yaurakal nilai peti orang kekurang"
+    },
+    {
+      "reference": "புதிய மசோதா அமலுக்கு வந்தால் இவைகளுக்கு ஆபத்து வரும்",
+      "prediction": "pedia masa da amal kebundal iway gula kabut warum"
+    },
+    {
+      "reference": "சென்னை மாநகரம் தென்னிந்திய நகரங்களில் முக்கிய வர்த்தக மையாமாக விளங்கி வருகிறது",
+      "prediction": "सन्नाई मान अगरम तन्निंदिये नगरंगलेल मुकीय वर्तग मय मागे वड़ंगी वरगीरद"
+    },
+    {
+      "reference": "வின் சர்வதேச வானிலை மாற்றக் குழு எச்சரிக்கை விடுத்துள்ளது",
+      "prediction": "विन सर्वदेश सवानी ले मात्र कुरू यचरी कई विद्युत लदे"
+    },
+    {
+      "reference": "ஒவ்வொரு கிரகத்திற்கும் தனி காரகத்துவம் உள்ளது",
+      "prediction": "bober agak tirkum tani khara kat tuang mulat"
+    },
+    {
+      "reference": "நடிகை ரோஜா சஸ்பெண்ட் ரத்து செய்யக்கோரி ஜனாதிபதியிடம் மனு",
+      "prediction": "नदी ही रोजा सस्पेंड रत्त से यकूरी जनादेवदियों मनु"
+    },
+    {
+      "reference": "மேற்கு நோக்கி",
+      "prediction": "मेरे को की"
+    },
+    {
+      "reference": "கொஞ்ச நாள்களாக உங்களை படங்களில் பார்க்க முடியவில்லையே",
+      "prediction": "könnyelgel a láka ungalai párrangráil parkam ülve legyél"
+    },
+    {
+      "reference": "லோதா தலைமையில் மற்றொரு குழு அமைக்கப்பட்டது",
+      "prediction": "लोदा तलमेल मच्छर कुरूण आमिका पटता"
+    },
+    {
+      "reference": "நேற்றிரவு ஒசூரில் இருந்து அரசுப் பேருந்து ஒன்று மதுரை ஆரப்பாளையம் பேருந்து நிலையத்திற்கு வந்தது",
+      "prediction": "ne trérből szűri lerende arra szürenden hogy madurai árapalym szerinten létezik van del"
+    },
+    {
+      "reference": "ஆர்யாவுடன் இது உங்களுக்கு இரண்டாவது படம்",
+      "prediction": "aria után időonglak irándvod padom"
+    },
+    {
+      "reference": "தான் இளமை மீண்ட ரகசியத்தையும் எதிர்கால அரசியல் ஆசையையும் பேட்டியின் போது நமிதா பகிர்ந்து கொண்டார்",
+      "prediction": "tanila meminta ragasiat yang edar kala arasi lasa yang petin bodi namita pagund kuntar"
+    },
+    {
+      "reference": "கௌரவப் பதவிகள் தேடி வரும்",
+      "prediction": "गौरव पदवीगर तेदिवरूम"
+    },
+    {
+      "reference": "நாநூறு கெஜத்தில்",
+      "prediction": "nanur gajettil"
+    },
+    {
+      "reference": "லிபிய நிறுவனங்கள் மீது அமெரிக்கா பொருளாதாரத் தடை",
+      "prediction": "libya merupakan negara amerika pada daratan"
+    },
+    {
+      "reference": "வாடிக்கையாளர்களுக்கு சிறப்பான சேவையை அளிப்பதற்காகவே புதிய சின்னம் அறிமுகம் செய்யப்படுகிறது",
+      "prediction": "bodi keajaal yang licik serapan sebagai alipadakagawe padiya cinnam aremogam seya padagirdah"
+    },
+    {
+      "reference": "வானியல் ஆராய்ச்சியில் சூரிய மண்டலம் மற்றும் சனிமண்டலம் குறித்த அதிசயங்கள் கண்டறியப்படும்",
+      "prediction": "वानेल आरा छिल सूर्य मंडलम मटरम सनी मंडलम कोरिता आदि से एंगल कंडरीय पड़ु"
+    },
+    {
+      "reference": "அமெரிக்கா மத்திய ஆப்பிரிய குடியரசுக்கான தனது தூதரகத்தை மூடியது",
+      "prediction": "अमेरिका मध्यांप्रिय कुरीयर संकारण तनाव दूर रगते मूर्य द"
+    },
+    {
+      "reference": "டிசம்பர் இருபத்தி ஆறு சுனாமி தினம்",
+      "prediction": "डिस्प्लेर इरवती आर सुना में दिलम"
+    },
+    {
+      "reference": "வாய்ப்பு கிடைத்தால் நிச்சயம் நடிப்பேன்",
+      "prediction": "वाइप करें तार नीचे की नदी पेन"
+    },
+    {
+      "reference": "இந்தோனேஷியக் காட்டுத்தீயால் சிங்கப்பூர் புகை மூட்டத்தில் மூழ்கியது",
+      "prediction": "indonesia katedral singapura gaya modern lebih gaya"
+    },
+    {
+      "reference": "குடியிருப்பு பகுதிகளில் வெள்ளம் சூழ்ந்துள்ளதால் அங்கிருந்து மக்களை பாதுகாப்பான இடங்களுக்கு காவல்துறையினர் அனுப்பி வருகின்றனர்",
+      "prediction": "kody irp vagy degel wellem szundulladal angyrend magkali padga panen galekkel kavlt orainer anupi varigingeren"
+    },
+    {
+      "reference": "மென்மையான ஓசையுடைய எழுத்துக்கள் மெல்லினம்",
+      "prediction": "menunya naosyuri retikal melinam"
+    },
+    {
+      "reference": "புதிய பாதை திரைப்படத்திற்காக சிறந்த துணை நடிகைக்கான தேசிய விருது பெற்றார்",
+      "prediction": "पुण्य पादे तरह पड़तर कागा सिरंदा तूने नड़ी है कान देसे वरद पेट्यार"
+    },
+    {
+      "reference": "தார்பூர் பிராந்திய ஆணையம் அமைக்க சூடான் முடிவு",
+      "prediction": "तारपुर प्रांदिया ने मेकसूडान मॉडिवे"
+    },
+    {
+      "reference": "ஜோதிட ரீதியாக பரிகாரம் இல்லாத விஷயம் என்று எதுவுமில்லை",
+      "prediction": "जोधिदरी दिया है परिकार मिला देवेशे मिल गये दो वो मिल ले"
+    },
+    {
+      "reference": "நான் ரஜினியின் தீவிர ரசிகன் தனுஷ் பேட்டி",
+      "prediction": "नान राजनीतिक रसिगन दानुष पेटी"
+    },
+    {
+      "reference": "பெங்களூருவில் காக்கா முட்டை திரைப்பட பாணியைப் போன்று சிறுவர்கள் இருவர்கள் சைக்கிள் திருடிய சம்பவம் பரபரப்பை ஏற்படுத்தி உள்ளது",
+      "prediction": "बंगलूर्विल काका मुट्ठी तैर पड़ा बानिया पंड्र सिर्वर कल इरवर कल साइकिल तिरिए संभव हों पर पर पे यह पड़ती होला द"
+    },
+    {
+      "reference": "நெல்சன் மண்டேலா விடுதலையின் இருபது ஆண்டு நிறைவு கொண்டாடப்பட்டது",
+      "prediction": "nelson monday alá védeléin irbod annyire vondatta pattad"
+    },
+    {
+      "reference": "பசங்க ரெண்டு படத்தை தயாரிக்க என்ன காரணம்",
+      "prediction": "पसंग रंड पड़ते ही तैयारी के अन्न करना"
+    },
+    {
+      "reference": "விரைவில் வெளியாகும்",
+      "prediction": "variable video"
+    },
+    {
+      "reference": "ராமின் உதவி இயக்குனர் ரஞ்சித் ஜெயக்கொடி படத்தை இயக்குகிறார்",
+      "prediction": "ramin udevi egyenlő rendet jégykori padt egy gyerel"
+    },
+    {
+      "reference": "வார இறுதி வசூல் இருபத்தைந்து லட்சங்கள்",
+      "prediction": "बारे यूरिदी वसूल इरबत तांद लखंगड"
+    },
+    {
+      "reference": "விஜய்யை கடலில் தள்ளிய எஸ்ஏ",
+      "prediction": "विजय कड़ालील तली है ये से"
+    },
+    {
+      "reference": "தனது கொள்கையில் எப்போதும் தவறுவதில்லை என்ற முடிவு நித்யா மேனனின் பேச்சில் வெளிப்படுகிறது",
+      "prediction": "तनदे कोल्गाइल यह पौध़ मंतवर वदिल लाई इन रमुड़ी व नित्यामेनन इन पेट चल बड़ी पड़ी गिर द"
+    },
+    {
+      "reference": "பேராசிரியர் பெரியார்தாசன் இஸ்லாம் மதத்தைத் தழுவினார்",
+      "prediction": "پیراسیار پیرادسان اسلام مدتی تاریونار"
+    },
+    {
+      "reference": "இந்தியாவின் முக்கிய கலாச்சார மையங்களில் ஒன்றாக சென்னை விளங்கி வருகிறது",
+      "prediction": "इंडिया विनम्क्यूए कलाचार में यंगले वन राखे चन्ने भलंगी वरीर थे"
+    },
+    {
+      "reference": "ரசிகர்களின் கைதட்டலுக்கு விலை நிர்ணயிக்க முடியாது",
+      "prediction": "रसीकरण कई तरल के विलायन निर्णय का मुद्दा"
+    },
+    {
+      "reference": "மின் இணைப்பு துண்டிக்கப்பட்டது",
+      "prediction": "main inap pun tidak pernah tada"
+    },
+    {
+      "reference": "பாலத்தைக் காதலித்து திருமணம் செய்த வினோதம்",
+      "prediction": "pala tay kadal itu terumam seida binodam"
+    },
+    {
+      "reference": "உங்கள் இலக்கு இடப்பக்கமிருக்கும்",
+      "prediction": "unggali lek tidak pernah merukum"
+    },
+    {
+      "reference": "பழைய வீட்டை சீர் செய்வீர்கள்",
+      "prediction": "परायवीत ही सिर सही विरल"
+    },
+    {
+      "reference": "சில பங்குகள் அதிக எண்ணிக்கையில் வர்த்தகம் ஆனதாகவும் தெரிவித்துள்ளனர்",
+      "prediction": "सिलापंग खल आधीख इन्नी कैल वर्तक माना दागवुम तेरी वितुलनर"
+    },
+    {
+      "reference": "உலகில் முதல் முறையாக பிரிட்டிஷ் ஏர்வேஸ் விமானங்களில் வைஃபை சேவை அறிமுகம்",
+      "prediction": "vallag el model morályak a british airways vimaginál wifi sevey ariumgam"
+    },
+    {
+      "reference": "கதை கேட்பது மற்றும் சினிமா தயாரிப்பிற்கான பணிக்கான கேயாருக்கு தனி அலுவலகம் வழங்கப்பட்டது",
+      "prediction": "कड़े कैट पे द मत्तम सिनेमा तैयारी पर काना पनीया गया कोई तनी आलोग लगम अलग अपटरे"
+    },
+    {
+      "reference": "ஜல்லிக்கட்டு நடத்துவது குறித்த சட்ட திருத்தம் விஜயகாந்த் பிரதமர் மோடிக்கு கடிதம்",
+      "prediction": "जलिकट्टी नारतों द्वारा कूटा सट्टा दृतम विजयिकांत प्रदमर मोड़ी के करिदम"
+    },
+    {
+      "reference": "அன்னை தெரசாவுக்கு புனிதர் பட்டம் ஜிகே",
+      "prediction": "आने तेरे से वक्त पुनीतर पटम जी के"
+    },
+    {
+      "reference": "பங்குசந்தை தற்போது ஏற்றத்துடன் காணப்படுகிறது",
+      "prediction": "पंग संदेही तर्पोद यच्चतुरन कान पड़ी रहते"
+    },
+    {
+      "reference": "குடும்பத்தில் மகிழ்ச்சி உண்டாகும்",
+      "prediction": "कुड़मबत्तल महिला छींड़ा हुम"
+    },
+    {
+      "reference": "ஜனவரி இருபத்தி நான்கு தேசிய பெண் குழந்தைகள் தினம்",
+      "prediction": "जनवरी ईरवती नांगे देशी अपन को लंदे कल देना"
+    },
+    {
+      "reference": "கந்துவட்டி காப்பாற்றும்படி கமிஷ்னரை நாடிய கோச்சடையான் தயாரிப்பாளர்",
+      "prediction": "कंडुवर्टी कापाट्रम बड़ी कमिश्नरी नाडिया कोचड़यां तैयारी पालर"
+    },
+    {
+      "reference": "எதற்கும் தடை போடக்கூடாது",
+      "prediction": "यदर कुम तड़े पोड़ा कूड़ाद"
+    },
+    {
+      "reference": "இந்தோனேசியாவில் ஒன்பது நூற்றாண்டு பழமையான இந்துக் கோவில் கண்டுபிடிக்கப்பட்டது",
+      "prediction": "indonesia awal onbud neutron pada maya na hindu koval kandar berikapatad"
+    },
+    {
+      "reference": "மே மூன்று பத்திரிக்கை சுதந்திர தினம்",
+      "prediction": "में मुंड़े पत्री गयी सुधन दिरे दिनम"
+    },
+    {
+      "reference": "பயணம் மேற்கொள்க",
+      "prediction": "पैनम मेर कोल्गा"
+    },
+    {
+      "reference": "மனோரமாவிற்கு பூபதி என்ற மகன் உள்ளார்",
+      "prediction": "manorama virke budapesten remegen olar"
+    },
+    {
+      "reference": "பழம்பெரும் பாடகர் பி பி ஸ்ரீநிவாஸ் காலமானார்",
+      "prediction": "परंपरम पारगर पीपी श्रीनिवास कालामानर"
+    },
+    {
+      "reference": "ஏப்ரல் ஐந்து உலக கடல் தினம்",
+      "prediction": "ia perlahan digulang kadal dinam"
+    },
+    {
+      "reference": "அவரது கதாபாத்திரம் கச்சிதமாக இருக்கும்",
+      "prediction": "ardakada patiram kacida mahir kaum"
+    },
+    {
+      "reference": "நியண்டர்தால் மனிதனின் அழிவு குறித்து அறிவியலாளர்கள் விளக்கம்",
+      "prediction": "नियंत्रण दाल मनिदन ने अरिव कुरिते अरिबियलाल अर्गल विलक्कम"
+    },
+    {
+      "reference": "விசாரித்ததில் மகள்களுக்கு வரும் வரன் எல்லாம் வாசல் வரை வந்துவிட்டு சென்று விடுகின்றனர் என்றார்",
+      "prediction": "sári tádil makhálgalak varánnyel lángvasalvári vendégete szentrévődik intanár enrár"
+    },
+    {
+      "reference": "இஞ்சி இடுப்பழகியில் நடித்தது எப்படியிருந்தது",
+      "prediction": "inji edipal agil naditadhi apdiri rendah"
+    },
+    {
+      "reference": "சாலை பிரியும் இடத்தில் இடதுபக்கம் திரும்பவும்",
+      "prediction": "sahelai periode medatil ida dipakam terumbuum"
+    },
+    {
+      "reference": "படம் வெளியான அன்றே தரமான தெளிவான திருட்டு டிவிடிகள் விற்பனைக்கு வந்துவிட்டன",
+      "prediction": "पड़म वैलियन अंडे तारमान तेलिवान त्रिटी दिव्य डिगल विपने के वंदे वित्तने"
+    },
+    {
+      "reference": "கம்போடியாவின் அங்கூர் வாட் கோயில் புனரமைப்பு நிறைவு",
+      "prediction": "cambodia vin ankor volt koil purnaramipuniravu"
+    },
+    {
+      "reference": "குழந்தைகளும் பெற்றோரும் பார்க்கும் படமாக தயாராகி உள்ளது",
+      "prediction": "kurang dikalung petrol parkir padamah tayar aye ulad"
+    },
+    {
+      "reference": "இந்திய பாராளுமன்றம் இரு சட்ட அவைகளைக் கொண்டு உள்ளது",
+      "prediction": "इंडिया पारालु मंडरम ईरू सर्टा वेगलाई कॉन्डू उल्लंद"
+    },
+    {
+      "reference": "ரசிகர்கள் விரும்பும் எந்த வேடத்திலும் நடிப்பேன்",
+      "prediction": "rassigergal virumbum minden veled tlimnadi pen"
+    },
+    {
+      "reference": "நான் வேறொருவருடன் இணைந்து நடிக்க யோசிப்பதில்லை",
+      "prediction": "난 외로우러는 인디네시아에서 일해"
+    },
+    {
+      "reference": "போரூர் ஏரியில் குதித்த நபரை காப்பாற்றிய காவல்துறை துணை ஆய்வாளர்",
+      "prediction": "पेरूर एरियल गुदित नबरे कापाट्रीय कावल तरे तुने आईवालर"
+    },
+    {
+      "reference": "தமிழ் திராவிட மொழிக் குடும்பத்தின் துணைப் பிரிவுகளுள் ஒன்றாகும்",
+      "prediction": "तमर द्रविड़ा मुरी कुरुम बत्तीन तूना ही पीरवीगलील वंदरागुम"
+    },
+    {
+      "reference": "நடிகை ரோஜாவிற்கு சட்டசபையில் பங்கேற்க ஓராண்டு தடை",
+      "prediction": "नदी के रोजावर के सट्टा सभी इलपंगेर के वो रांड तड़ाई"
+    },
+    {
+      "reference": "என்னடா இது நம்ம டைம் சரி இல்லையேன்னு நினைச்சேன்",
+      "prediction": "यह नदा इतना मटाई सरील नहीं नहीं चेन"
+    },
+    {
+      "reference": "டிசம்பர் ஏழு கொடி தினம்",
+      "prediction": "disember year cody dinam"
+    },
+    {
+      "reference": "உலகத் தமிழ் செம்மொழி மாநாடு நிறைவடைந்தது",
+      "prediction": "올 aggregate memory manager 내에 완전히"
+    },
+    {
+      "reference": "அடுத்து முப்பத்தி மூன்று ரன்கள் சேர்ப்பதற்குள் ஏழு விக்கெட்டுகளை இழந்தது",
+      "prediction": "अद्भुत मुपत्ती मून रंगल से पदरकल ये विकेट गले रंडद"
+    },
+    {
+      "reference": "கோலிசோடா என்ற ஒரே படத்தில் ஓஹோவென்று வளர்ந்தவர் விஜய் மில்டன்",
+      "prediction": "गोली सोडा इंड्रो उरे पड़तल ओहो वंट्रो वालंदवर विजय मिल्टन"
+    },
+    {
+      "reference": "இவரும் இவருடைய தாயாரும் இராமநாதபுரம் மாவட்டம் காரைக்குடிக்கு அருகிலுள்ள பளத்தூர் என்ற இடத்தில் குடிபெயர்ந்தனர்",
+      "prediction": "ivaram ivara yang tayarum ramadan pura maafatm karikurikari lunda padaturian reedat til kudipayar danner"
+    },
+    {
+      "reference": "ஒரு கட்டத்தில் ஜிம்பாப்வே அணி அறுபத்தி எட்டு ரன்களுக்கு ஐந்து விக்கெட்டுகளை இழந்து தடுமாறியது",
+      "prediction": "वरकट्टा तिल जिंबा बयानी अरबती एटरनगलके आइंद विकटगले यूरन्ड तड़मारियत"
+    },
+    {
+      "reference": "பதினைந்தாம் தேதி புதன்கிழமை முழு சந்திர கிரகணம்",
+      "prediction": "पदनी इंदाम तेदी बुद्धन गलमई मुलु चंद्र गरगन"
+    },
+    {
+      "reference": "சுமார் ஐயாயிரத்திற்கும் மேற்பட்ட நாடகங்களிலும் ஆயிரத்து ஐநூறுக்கும் மேற்பட்ட பல திரைப்படங்களிலும் நடித்ததால் சாதனை",
+      "prediction": "semua ayat ayat rukum merupakan adang lelum ayat ayat nurukum merupakan para teriadang lelum naditadal sahada nih"
+    },
+    {
+      "reference": "மறைந்த ஆப்பிள் நிறுவனர் ஸ்டீவ் ஜாப்சுக்கு கிராமி விருது",
+      "prediction": "maraindah apple nirvana steve jobs ke gramivirte"
+    },
+    {
+      "reference": "தினப் பொருத்தம் என்பது என்ன",
+      "prediction": "dinopotum ini badinah"
+    },
+    {
+      "reference": "நீதிபதி அவரை பதினைந்து நாள் காவலில் வைக்க உத்தரவிட்டார்",
+      "prediction": "नीदिपति अवैध पदनाइदनाल कावलील वाइका उत्तर वित्तार"
+    },
+    {
+      "reference": "விமான சேவையை பயன்படுத்துவோரின் எண்ணிக்கைக் கூடும்",
+      "prediction": "vimana szévai pénpertől orin anyikgyom"
+    },
+    {
+      "reference": "இஸ்லாம் மதத்திற்கு மாறினார் இசையமைப்பாளர் யுவன் சங்கர் ராஜா",
+      "prediction": "इस्लामातर्क मारिना रे से में पालर युवन शंकर राजा"
+    },
+    {
+      "reference": "ஆத்திரேலிய இளைஞருக்கு பதிமூன்று ஆண்டுகள் சிறை",
+      "prediction": "आतरे ले ये लेंगे रुक परिमुन राणगल सिरे"
+    },
+    {
+      "reference": "அம்பாந்தோட்டை மகிந்த ராஜபக்‌ஷே துறைமுகத்தில் தடையாகவிருந்த கற்பாறை அகற்றப்பட்டது",
+      "prediction": "अंबान्दोटे मगिंदर राजा पक्षी तुर्य मुगतिल तड़याग विरंध कर पारे अहट्र पट्टद"
+    },
+    {
+      "reference": "இலங்கையில் சீதைக்குக் கோயில் இந்தியா அறிவிப்பு",
+      "prediction": "ilangail cikil koil india republic"
+    },
+    {
+      "reference": "சென்னை அணியின் கேப்டன் கைது கோவா காவல் துறை அதிரடி",
+      "prediction": "chennai yang captain kai goa kawal toreh adradi"
+    },
+    {
+      "reference": "பூமிக்கு அடியில் உள்ள குழாய் மாற்றி அமைக்கப்பட வேண்டி உள்ளது",
+      "prediction": "भूमि के आड़ीयलूला कुराई मात्रिया में कपड़ा वेंडी उल्लद"
+    },
+    {
+      "reference": "உங்கள் இலக்கு வலப்பக்கமிருக்கும்",
+      "prediction": "mengalir ke walaupakai rum"
+    },
+    {
+      "reference": "பிப்ரவரி பதினான்கு காதலர் தினம்",
+      "prediction": "február 19ig kadalarrdénünk"
+    },
+    {
+      "reference": "அக்டோபர் இருபத்தி இரண்டாம் தேதி வியாழக் கிழமை விஜயதசமி",
+      "prediction": "अक्टूबर इरबती रंगम तेदिवारा कलमें विजेता समेत"
+    },
+    {
+      "reference": "ஐரோப்பாவின் மிக உயரமான வானளாவி லண்டனில் திறந்து வைக்கப்பட்டது",
+      "prediction": "आयोपाव इन मिगवीरा माना वारनलावी लंदन इल तिरंदू विकप पट्ट्ट्ट"
+    },
+    {
+      "reference": "யாழ்ப்பாணத்து புலவர் பத்திரிகையாளர் ம பார்வதிநாதசிவம் காலமானார்",
+      "prediction": "यार पानत्त फुलवर पत्तिर के अलर मां पारवदिनाद सिवंग कालमानार"
+    },
+    {
+      "reference": "நாலு பேருக்கு முகம் தெரிந்திருந்தால் உங்களையும் ஹீரோவாக்க கோடம்பாக்கம் தயார்",
+      "prediction": "nal perik mukam terindrandal ungal im hero waka kodam bakam tayar"
+    },
+    {
+      "reference": "ஒரு படகில் இரு ச‌க்கர வாகன‌ம் உ‌ள்பட பதின்மூன்று பே‌ர் பயணம் செய்து கொண்டிருந்தபோது திடீரென பலமான காற்று வீசியது",
+      "prediction": "और पढ़ाहिल इरसककर वाहन मोटपड़ा पद्मों रपेयर पायनम सैद्धांतिक रंधपोद दिड़ी रन बड़माहक कार्यविस्तृत"
+    },
+    {
+      "reference": "அஜித்தின் கதாபாத்திரம் என்ன",
+      "prediction": "अजित तीन कदापत्रमय ने"
+    },
+    {
+      "reference": "தாமதத்திற்கான காரணத்தைக் கண்டறிந்து அதன் அடிப்படையில் அதற்கு காரணமானவர்கள் மீது நடவடிக்கை எடுக்க நெடுஞ்சாலை ஆணையத்திற்கு உத்தரவிடப்பட்டுள்ளது",
+      "prediction": "támdattrkarna karantet kandarindu adani padel adak karantamana vargalmi dinada vadi ke edek nedenzale annettrk uttra veda pattolad"
+    },
+    {
+      "reference": "முதலில் உங்கள் வசமுள்ள கோயில் சொத்தை நிர்வாகத்திடம் சேர்த்து விடுங்கள்",
+      "prediction": "modellilongal vasalmalak koils ottani vágatiram szeretetengal"
+    },
+    {
+      "reference": "சுருக்கமாகச் சொன்னால் அந்த நிலம் தனியாருக்கே சொந்தம்",
+      "prediction": "sorok maga csornal andenél aptaniára késem"
+    },
+    {
+      "reference": "நான் குண்டாகவும் குள்ளமாகவும் இருப்பதாகக் கூறுகிறார்கள்",
+      "prediction": "nan gunda gomb kollam gomb irpudag egy kurgi ragol"
+    },
+    {
+      "reference": "அமெரிக்கத் தலைவர் ஒபாமாவின் வரலாற்றுப் புகழ் மிக்க பர்மியப் பயணம்",
+      "prediction": "amerika telah berupama bin varal trupohal muka permia payanam"
+    },
+    {
+      "reference": "பன்னாட்டுப் போட்டிகளில் நூறாவது சதமடித்து சாதனை படைத்தார் சச்சின் டெண்டுல்கர்",
+      "prediction": "पन्नाटु पोटिगली नूरावद सदा मध्यत्त सदा नहीं पड़ेता सचिन टेंडल कर"
+    },
+    {
+      "reference": "உருகுவே கஞ்சா போதைப்பொருள் உற்பத்தியை சட்டபூர்வமாக்கிய முதலாவது நாடானது",
+      "prediction": "उर्वेकन्जा बौद्धी पुरलूपति ये सट्टा पुरुमा की मुद्दलावद नाड़ा नदे"
+    },
+    {
+      "reference": "முதலாளித்துவக் கொள்கையை அனுமதிக்க முடியாது கேஸ்ட்ரோ அறிவிப்பு",
+      "prediction": "मुद्रालित तू व कोलकायी आनुमदिका मुड़ियांदे कैस्ट्रो आरिविप"
+    },
+    {
+      "reference": "திருமணம் மூலம் நல்ல பலனை அவர்கள் பெறுவதற்காகவே குரு பலன் இருக்கும் போது திருமணம் முடிக்கிறார்கள்",
+      "prediction": "त्रमण मूलम नल पलने आवरगाई पर्वतर कागवे गुरु पलन इरुकुम बोध त्रमण मुड़ी किरागड"
+    },
+    {
+      "reference": "குருபகவான் கும்பராசியை பார்ப்தால் நாடெங்கும் வெளிநாட்டு நிறுவனங்கள் அதிக அளவில் முதலீடு செய்து புதிய தொழிற்சாலைகளை அமைக்கும்",
+      "prediction": "gurupagawan kumbara asiá partpadal nagymérgű vilnát területen alagállapuló matérius egyetlő pudié töri szállal egy amikum"
+    },
+    {
+      "reference": "முதல் ஓவரிலேயே அவுட்டானது அதிர்ச்சிகரமாக அமைந்தது",
+      "prediction": "model overlay yang out anda adri caramaga amain anda"
+    },
+    {
+      "reference": "இந்தியப் பெருங்கடலின் கீழ் பண்டைய கண்டம் ஒன்றின் சிதறல்கள் இருப்பதாக ஆய்வுகள் தெரிவிப்பு",
+      "prediction": "इंडिया परिणगदल इनके पंडिया गणमणुर्न सिदरलगल इरुपदाह आयुगल तरिविप"
+    },
+    {
+      "reference": "போப்பாண்டவர் ஐக்கிய இராச்சியம் செல்கிறார்",
+      "prediction": "पोप पांडवर आई के राज्यम सलगरा"
+    },
+    {
+      "reference": "சிறிது நேரத்தில் சிவசங்கர் கரை ஒதுங்கினான்",
+      "prediction": "szerinte nére talcsi vesznek kerélyod ingyén"
+    },
+    {
+      "reference": "மே பதினாறு உலக தொலைக்காட்சி தினம்",
+      "prediction": "में पदिनार वलक तले काटी दिनम"
+    },
+    {
+      "reference": "ஒரு மைலில்",
+      "prediction": "worimayil"
+    },
+    {
+      "reference": "தமிழ் தெலுங்கு மலையாளம் கன்னடம் இந்தி சிங்களம் என ஆறு மொழிகளிலும் சிறந்த குணச்சித்திர நடிகையாவார்",
+      "prediction": "tamil telung malayalam kannada hindi singgalaan yang ada ar molegalium seranda guna citerai nadegaya awar"
+    },
+    {
+      "reference": "அடுத்த பந்திலேயே போல்ட் ஆகி வெளியேறினார்",
+      "prediction": "अर्थ पंडिल ये बोल रही वैली एरिनार"
+    },
+    {
+      "reference": "சென்னை அணியின் கேப்டன் கைது கோவா காவல் துறை அதிரடி",
+      "prediction": "सैन्य अनीय कैप्टन कई घोवा कावल तैयार अजिरा डी"
+    },
+    {
+      "reference": "விளை நிலங்கள் பாழாகும்",
+      "prediction": "विड़ाई निलंगल पारागुम"
+    },
+    {
+      "reference": "பன்னாட்டுக் காற்பந்தாட்டக் கழகங்களின் கூட்டமைப்பின் தலைவராக பிளாட்டர் மீண்டும் தேர்வு",
+      "prediction": "pannat carpendata karangalincut amely pentalvára a platter mindum terve"
+    },
+    {
+      "reference": "மலேசிய அரசிடம் இருந்து டத்தோ சாமுவேல் சரித்திர நாயகி விருது",
+      "prediction": "मलेशिया अरसीडम मिरंदे डटो सामोवेल सरित्रा नायगी विरदे"
+    },
+    {
+      "reference": "வேற்று மதத்தினர் அயல்நாட்டில் வசிப்பர்களை ஆதிக்கம் செய்யும் கிரகங்களாக சனி ராகு கருதப்படுகிறது",
+      "prediction": "वेट्र मद्तिनर आयलनाटल वसीपरगले आदिकम से युग रहंगलागा सनी राहु कर्ता पड़ी रद"
+    },
+    {
+      "reference": "கொஞ்ச நாளாக உங்கள் படங்களில் பார்க்க முடியவில்லையே",
+      "prediction": "कंजनल अगर उंगल पड़ंगलील पार्क मुड़िए विल ले"
+    },
+    {
+      "reference": "கருணாஸ் முக்கிய வேடத்தில் நடித்திருக்கிறார்",
+      "prediction": "karna smuknya beda til nad tirikirar"
+    },
+    {
+      "reference": "பாறை எரிவளித் திட்டத்தை தமிழகத்தில் செயல்படுத்தக்கூடாது என்று எதிர்ப்பு தெரிவிக்க வேண்டும்",
+      "prediction": "párizi egyvállalatított egy támogatállal padtakodási engedélyedről türelvékkel vendőm"
+    },
+    {
+      "reference": "அமெரிக்காவில் மருத்துவமனைக்குள் நடந்த துப்பாக்கிச்சூட்டில் மூன்று பேர் உயிரிழப்பு",
+      "prediction": "amerika vilá martov manikólaladat szopáki ciotil mondóber olyrlop"
+    },
+    {
+      "reference": "நரேந்திர மோடிக்கு நன்றி தெரிவித்த தேமுதிக தலைவர் விஜயகாந்த்",
+      "prediction": "nárendő módic k nánterületet temutika találva jegykant"
+    },
+    {
+      "reference": "இவர்கள்தான் ஐ படத்தின் மேக்கப்பையும் கவனித்துக் கொண்டார்கள்",
+      "prediction": "evargaldan aiparatin mekkor éppyöm gondított kondargal"
+    },
+    {
+      "reference": "பல இடங்களில் குண்டு வெடிக்கும் என மிரட்டிய வாலிபர் கைது",
+      "prediction": "pala érdeggel gondolvadikunk mert a mi rétegálibor kaid"
+    },
+    {
+      "reference": "பாதியில் உடைந்த பாலம் தண்ணீருக்குள் வாகனங்கள்",
+      "prediction": "padil udándalom tani rúcul vágangál"
+    },
+    {
+      "reference": "சிறப்பாக ஆடிய எல்லியாட் ஐம்பத்தி ஓரு பந்துகளில் ஐம்பது ரன்கள் எடுத்தார்",
+      "prediction": "सिरपाहा अरिया इलियट आइम्बितियोर पंडित गले आइम्बिद रंगले डिड्टार"
+    },
+    {
+      "reference": "சீனாவில் புதிய இனம் ஒன்றின் மனித எச்சங்கள் கண்டுபிடிப்பு",
+      "prediction": "cina vil pudi egy nem mondunk mind egy csengel kandépedpul"
+    },
+    {
+      "reference": "தண்ணீரில் நின்று போராட்டம் நடத்திய திருநின்றவூர் பொது மக்கள்",
+      "prediction": "taniril nincs poratomnál tihe törén nincs vörpodumakkal"
+    },
+    {
+      "reference": "புலி ட்ரெய்லர் அறுபது லட்சம் ஹிட்ஸ்களை தாண்டியது",
+      "prediction": "पुली ट्रेलर आरुपदलचम हिट सकले तांडिये द"
+    },
+    {
+      "reference": "புதன் நன்றாக இருந்தால் அவர்கள் ஆய்வுப் படிப்புகள் மேற்கொள்வார்கள்",
+      "prediction": "बुदन नंद्रा है यंदाल आवरहल आयु परिपुकल मैरकोल वारहल"
+    },
+    {
+      "reference": "பிரபல ஓவியர் எம்எப்ஹுசைன் லண்டனில் காலமானார்",
+      "prediction": "प्रबल ओवियर यूम फ़ हुसेन लंडन इल कालमानार"
+    },
+    {
+      "reference": "சிலியில் பெரும் நிலநடுக்கம்",
+      "prediction": "सिलियल पेयूम नीला नढ़क़म"
+    },
+    {
+      "reference": "புதிய நீதிபதிகளும் நியமிக்கப்படுவார்கள்",
+      "prediction": "pedia nih di badi galong niya micka padua gal"
+    },
+    {
+      "reference": "அணு உலைகளை முற்றாக மூடிவிட ஜெர்மனி முடிவு",
+      "prediction": "ano ublai kalau mutra ka moodi pada jermani moodi bu"
+    },
+    {
+      "reference": "பீகாரில் எக்ஸ்பிரஸ் ரயில் தடம் புரண்டது ஏழு பெட்டிகள் கவிழ்ந்தன",
+      "prediction": "भारील एक्सप्रेस रेल तड़म पुरंडे ये रुपेटिकल कविंदने"
+    },
+    {
+      "reference": "சூரியனைச் சுற்றி வரும் புதிய புறக்கோள் கண்டுபிடிப்பு",
+      "prediction": "suri ini cuci barang pedia perokol kandar prip"
+    },
+    {
+      "reference": "இந்தியாவின் பொருளாதாரத்தை அமெரிக்க மத்திய வங்கியின் அறிவிப்பு பாதிக்காது",
+      "prediction": "इंडिया विन पुरला दार्थे अमेरिके मदिये वंगीन आरिविपु बादिका द"
+    },
+    {
+      "reference": "சத்யஜோதி ஃபிலிம்ஸ் தயாரிப்பில் நடிக்கும் அஜித்",
+      "prediction": "सतयुद्दीप्त फिल्म स्टायरपल नडिकम अजित"
+    },
+    {
+      "reference": "காலிறுதியில் ஆத்திரேலியா வெளியேறியது",
+      "prediction": "کالر دیل اتریلیا ویلیارد"
+    },
+    {
+      "reference": "இந்தியாவும் அமெரிக்காவும் அணுவாற்றல் ஒப்பந்தம் செய்து கொண்டன",
+      "prediction": "इंडियावम अमेरिकावम अनुवाटरल वपन्दम सहित गंडन है"
+    },
+    {
+      "reference": "கிறிஸ்துமஸ் புத்தாண்டை முன்னிட்டு தென் மாவட்டங்களுக்கு சிறப்பு ரயில்",
+      "prediction": "क्रिसमस पुतांडे मून निट्टे तन मावट टंगलकल सिरप परायल"
+    },
+    {
+      "reference": "காஞ்சிபுரம் பட்டுப்புடவைக்கு காப்புரிமம் பெறப்பட்டது",
+      "prediction": "खान जिब्रम पट्टू पड़वे के कापू रिमम पैर पट्टा दे"
+    },
+    {
+      "reference": "ஹரப்பா சிந்து வெளி பகுதியில் அமைந்திருந்த பண்டைய நகரங்களில் ஒன்று",
+      "prediction": "harapás indvelli pakhádil aminden a pandey a nákrangádil onre"
+    },
+    {
+      "reference": "தெலுங்கு மொழி மிகவும் இனிமையான மொழியாகப் பலரால் கருதப்படுகிறது",
+      "prediction": "तेलंगमोली में हम इनमें याना मोली यहाँ पराल करद पड़ी खरादी"
+    },
+    {
+      "reference": "சோமாலிய அல் சபாப் போராளிகள் எத்தியோப்பியப் படையினர் மீது தாக்குதல்",
+      "prediction": "somalia al szabad póláligal etiópia párny narmid tákodal"
+    },
+    {
+      "reference": "சிரியாவின் இராணுவத் தளம் ஒன்று தாக்குதலுக்குள்ளானது",
+      "prediction": "siri akan ramat tala monre takdulah kulanan itu"
+    },
+    {
+      "reference": "கவலை அளிக்கும் கன்னட விக்கிப்பீடியாவின் மெதுவான வளர்ச்சி",
+      "prediction": "कवला यादिक्यूम कन्नड़ा विकिपीडिया विन मेदुवाना वालाची"
+    },
+    {
+      "reference": "பொதுநலவாயத் தலைவர்களின் மாநாடு இலங்கையில் நடைபெறுவது குறித்து கனடா அதிர்ச்சி",
+      "prediction": "पोदुनालवा यह तालिबारगढ़ी माना गया इलांगाइल नदी पर वध करते कनाडा आदर्शी"
+    },
+    {
+      "reference": "இணையத்தில் வெளியான கபாலி பாடல் காட்சி படக்குழுவினர் அதிர்ச்சி",
+      "prediction": "ini adalah wilayah nakabali padal kaki padak kuliner adatji"
+    },
+    {
+      "reference": "குறுக்குமாற்றத்தில் செல்க",
+      "prediction": "गुरु की मात्रा तिल सिलगय"
+    },
+    {
+      "reference": "சமீபத்தில் என்னிடம் வந்த ஒருவரின் ஜாதகத்தைப் பார்த்ததில் அவர் ஆசிரியர் பணிக்கு சிறப்பான நபர் என்பது தெரியவந்தது",
+      "prediction": "समीपति लेने द मंदोर वर्ष जादगती पार्टी दिल वराशर पर पनीर की सिरपान नंबर इनबद्ध तृणावंदते"
+    },
+    {
+      "reference": "வெளிநாட்டுப் பயணிகளை கவரும் வண்ணம் புதிய விமானங்கள் இயக்கப்படும்",
+      "prediction": "vednért a pályán egy köröm van nem pudi egy vimagol egy kapdöm"
+    },
+    {
+      "reference": "தமிழின் முன்னணி நடிகர்களுக்கு கீர்த்தி சுரேஷ் சின்ட்ரோம் பிடித்தாட்டுகிறது",
+      "prediction": "tamilin münnyani nadihre legkériti szüres sintrom pilli tartékerez"
+    },
+    {
+      "reference": "குரு தசையின் பலன்கள் என்ன",
+      "prediction": "guru dasar yang paling kalian"
+    },
+    {
+      "reference": "பிரகாஷ் தயாரிக்கும் படம் பழைய வண்ணாரப்பேட்டை",
+      "prediction": "prakash tayarikumpadam pada wana rapeti"
+    },
+    {
+      "reference": "சூடானில் கடத்தப்பட்ட இரு பன்னாட்டு தொண்டு நிறுவனப் பணியாளர்கள் விடுதலை",
+      "prediction": "सूड आने लगाता पट्टा इर पन्ना टंट निर्वाण पनियालरगल विद दले"
+    },
+    {
+      "reference": "வெற்றிக்காக தினம் தினம் பாடுபட்டுக் கொண்டிருக்கிறேன்",
+      "prediction": "वैट्रिक का दिन दिन बारबार टक्कूंट दे रहे हैं"
+    },
+    {
+      "reference": "கினி அரசுத்தலைவர் தேர்தல் ஒத்திவைப்பு",
+      "prediction": "किनी 120 तालवर तेर्दल वोटी वाइप"
+    },
+    {
+      "reference": "காவல்துறை அதிகாரிகள் அப்பகுதியில் பாதுகாப்பு பணியில் ஈடுபட்டுள்ளனர்",
+      "prediction": "कावल तो रही अधिकारी गर अपगुदील पादगप पनील ईड पट्टू लनर"
+    },
+    {
+      "reference": "சினிமாவில் உங்கள் சம்பாத்தியம் என்னவென்று நினைக்கிறீர்கள்",
+      "prediction": "सिनेमा विल उंगल संबंधियों यह नवंबर ने निकरिये घर"
+    },
+    {
+      "reference": "கருபகவானின் வக்ர கால பயணம்",
+      "prediction": "करुप पगानिन वक्र काल परिणम"
+    },
+    {
+      "reference": "தகாத நட்புகளையும் தவிர்ப்பது நல்லது",
+      "prediction": "takad a natúgalym tervpadon állt"
+    },
+    {
+      "reference": "பய‌ணிக‌ளி‌ன் வச‌தி‌க்காக செ‌ன்னை எழு‌ம்பூ‌ரி‌ல் இரு‌ந்து மதுரை‌க்கு ‌சிற‌ப்பு ர‌யி‌ல் நாளை இய‌க்க‌ப்படு‌கிறது",
+      "prediction": "पायनी के लिए नौसेना दिखाई सन्नाई एरिम्बुरल गणराज्य मधुर एकीकरण को रैल नालाई यंगा पड़ी गया थे"
+    },
+    {
+      "reference": "ஐந்து கோடிக்கு ஏலம் எடுத்துள்ளது",
+      "prediction": "aind kodi kegyelmem egyetladdet"
+    },
+    {
+      "reference": "ஒரு ரசிகனாக என்னுடைய வாழ்த்துக்களை கூறி விட்டேன்",
+      "prediction": "वो रसिक नागा इन्होंने यावल तक ले कूरी वितेन"
+    },
+    {
+      "reference": "அலைக்கற்றை ஊழல் வழக்கில் கனிமொழி சரத்குமார் உள்ளிட்ட ஐவருக்கு ஜாமின் வழங்கப்பட்டது",
+      "prediction": "a legkattai uralvarakil kanimori saradkumar olyat a aivarak jamin varangapatat"
+    },
+    {
+      "reference": "கடலுக்குள் அமைக்கப்பட்ட நூற்று நாற்பத்தி ஆறு தூண்கள் ரயில் பாலத்தை தாங்கி நிற்கின்றன",
+      "prediction": "कड़लकुल अमेरिका पट्टा नूट्रारपत्ती आर्थोनगल रेल पालते तांगी निर्किंद्रन"
+    },
+    {
+      "reference": "மக்களின் பொது அறிவுத்திறன் கூடும்",
+      "prediction": "makkadin podoárvetern kódum"
+    },
+    {
+      "reference": "வடஇந்திய ஊடகத்துக்கு ப்ரியங்கா சோப்ரா அளித்த பேட்டியின் தமிழ் வடிவம் இங்கே உங்களுக்காக",
+      "prediction": "वड़ाइंदीय वृक्ष तक प्रियंगा चौपरा अली तफटी इन तमल वड़ीवम इंगे उंगल काक है"
+    },
+    {
+      "reference": "ஆப்பிரிக்க ஒன்றியத்தின் அமைதி முன்மொழிவை லிபியத் தலைவர் ஏற்றுக் கொண்டார்",
+      "prediction": "a príqo untriyétén amelyi munkorival libyi találványt kundar"
+    },
+    {
+      "reference": "ஐவரி கோஸ்ட் கிளர்ச்சியாளர்கள் மூன்றாவது நகரையும் கைப்பற்றினர்",
+      "prediction": "ivory coast क्लर्चिया डरगल मुनरावदना क्रयम कई पटरियां"
+    },
+    {
+      "reference": "அண்ணா பல்கலைக்கழக தேர்வுகள் மீண்டும் ஒத்திவைப்பு",
+      "prediction": "अन्ना पलकले करगत तेर वगल मेंदू मूति वाइपल"
+    },
+    {
+      "reference": "இஸ்லாமியருக்கு எதிரான திரைப்படம் தயாரித்தவர் அமெரிக்காவில் கைது",
+      "prediction": "islam यह रक्त यदि राण त्रिपदम तैयारितवर अमेरिकाविल कैद"
+    },
+    {
+      "reference": "டிசம்பர் ஏழு கொடி தினம்",
+      "prediction": "desember 2020"
+    },
+    {
+      "reference": "புகைப்படத்தில் பனிமலைக்கு முன்பாக ஒரு பெரிய ஏரி உருவாகியுள்ளது",
+      "prediction": "फूंगे पड़ते तल पनी मले कम उन्नभाग हो रहे परियेरी उरवागी उल्लाद"
+    },
+    {
+      "reference": "வண்டலூர் அருகேயுள்ள நல்லம்பாக்கம் ஏரி உடைந்தது",
+      "prediction": "wandalu argya ulah nalamba kamiiri urendeh"
+    },
+    {
+      "reference": "தனி ஒருவன் வில்லன் சித்தார்த் அபிமன்யு எல்லாம் இந்த வில்லனுக்கு முன்னால் வெறும் சும்மா",
+      "prediction": "tanyurvan villan szidat abymanyo ellám innen villan kumonal verum chumma"
+    }
+  ]
+}

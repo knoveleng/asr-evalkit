@@ -1,0 +1,1734 @@
+{
+  "evaluator": "qwen_omni",
+  "num_samples": 429,
+  "language": null,
+  "normalized": true,
+  "timestamp": "2026-03-11T02:41:54.695147",
+  "inference_time_seconds": 842.4224867899902,
+  "wer": 465.58303886925796,
+  "cer": 290.92147435897436,
+  "model_id": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "main",
+  "dataset_id": "../dataset/knoveleng__slr65-tamil/test/knoveleng_slr65_tamil_test_asr.json",
+  "dataset_config": null,
+  "dataset_split": "test",
+  "dataset_source": "nemo",
+  "predictions": [
+    {
+      "reference": "நீண்ட நாளாக செல்ல வேண்டுமென்று நினைத்திருந்த சுற்றுலா தலங்களுக்குச் சென்று வருவீர்கள்",
+      "prediction": "嗯你这话说得有点奇怪呢你是想问关于某个事情的解决方案吗还是有其他的意思你可以再解释清楚一点哦"
+    },
+    {
+      "reference": "ஆயிரத்து அறுநூற்று முப்பத்தி ஒன்றாம் ஆண்டு ஆகஸ்ட் மாதம் இருபத்தி இரண்டாம் தேதி இந்நகரம் உருவானது",
+      "prediction": "i dont know im not sure what youre asking can you please clarify"
+    },
+    {
+      "reference": "விராட் கோலியின் அபார சதத்தால் இந்திய அணி முப்பத்தி ஐந்து ரன்கள் வித்தியாசத்தில் தென் ஆப்பிரிக்காவை தோற்கடித்துள்ளது",
+      "prediction": "virendra sehwag is a former indian cricketer who played for the indian national cricket team he was a right handed batsman and right arm medium pace bowler he played for the indian cricket team from 1993 to 2007 he was a key player for india in the 2003 world cup he was also a part of the indian team that won the 2007 world cup he has a batting average of 4566 in the world cup he was a very popular player in india and was known for his aggressive batting style he retired from international cricket in 2007 he has a batting average of 4566 in the world cup he was a very popular player in india and was known for his aggressive batting style he retired from international cricket in 2007"
+    },
+    {
+      "reference": "விக்கிலீக்ஸ் நிறுவனர் அசான்ச்சிற்கு ஈக்குவடோர் அரசு புகலிடம் அளித்தது",
+      "prediction": "vikileaks nirvana assange ke ecuador aressipugaliramalitad"
+    },
+    {
+      "reference": "நாநூறு கெஜத்தில்",
+      "prediction": "im not sure what you mean by nanor gadget could you please clarify or provide more context im here to help so let me know if theres anything else you need"
+    },
+    {
+      "reference": "குவாண்டானாமோ விரிகுடாவில் உள்ள அமெரிக்கத் தடுப்பு முகாமுக்கு பத்து ஆண்டுகள் நிறைவு",
+      "prediction": "im not sure what youre trying to say could you please rephrase it or clarify what you mean im here to help so let me know how i can assist you better"
+    },
+    {
+      "reference": "இந்தியக் காஷ்மீர் குண்டுவெடிப்பில் மதத்தலைவர் உயிரிழப்பு",
+      "prediction": "india kashmir gun to very pill mother deliver we repair"
+    },
+    {
+      "reference": "வைகை ஆற்றின் கரையோற மக்களுக்கு இரண்டாம் கட்ட வெள்ள அபாய எச்சரிக்கை",
+      "prediction": "im not sure what youre asking about could you please clarify"
+    },
+    {
+      "reference": "சோவியத் காலத்து புகழ் பெற்ற சிலை மீண்டும் மாஸ்கோ வந்தது",
+      "prediction": "im not sure what you mean by soviet kolatipugal petrasilai mindenomaskovandethin it doesnt seem to be a coherent phrase in any language i know could you please clarify or provide more context im here to help if you can rephrase or explain what youre trying to say"
+    },
+    {
+      "reference": "ஏப்ரல் ஒன்று முட்டாள்கள் தினம்",
+      "prediction": "april 1st is april fools day its a day when people play pranks on each other you know like telling someone their birthday is wrong or making them believe something thats not true its a fun day so what do you usually do on april fools day"
+    },
+    {
+      "reference": "ஒருவருக்கு குறிப்பிட்ட தசாபுக்தி நடக்கும் போது அவர் எந்த நாட்டிற்கு சென்றால் முன்னேற்றம் பெறலாம் என்பதையும் கூறுகிறோம்",
+      "prediction": "the transcription of the audio is ourok kuru pitat tasabuk tinarakum bozu awr en da nartik kichin dral moonan tremperlam in badey bukura hero"
+    },
+    {
+      "reference": "சென்னை நகரம் மக்கள் தொகை அடர்த்தியான நகரங்களில் மூன்றாவது இடத்தைப் பிடித்துள்ளது",
+      "prediction": "chennai nagaram maccaletu gaayad arteyana nagaram aal moonraadiyad artey pildituladu"
+    },
+    {
+      "reference": "நரேந்திர மோடிக்கு நன்றி தெரிவித்த தேமுதிக தலைவர் விஜய்காந்த்",
+      "prediction": "narendra modi ne nandri terivita te mutika talavva vijaykant"
+    },
+    {
+      "reference": "என்னடா இது நம்ம டைம் சரியே இல்லையேன்னு நினைச்சேன்",
+      "prediction": "im not sure what you mean by id number time series could you please clarify maybe youre asking about a specific type of time series data related to an id number if so could you give me more details"
+    },
+    {
+      "reference": "நான் எப்படி இருக்க வேண்டும் என்று எனக்கு பிடிக்கிறதோ அப்படி இருப்பேன்",
+      "prediction": "i dont know how to recover from a mental breakdown its a really tough situation you should talk to a professional like a psychologist or psychiatrist they can give you some advice and help you get through it why dont you tell me more about what happened"
+    },
+    {
+      "reference": "ஸ்பெயின் ஜெர்மனியை வென்று இறுதிப் போட்டிக்குத் தேர்வானது",
+      "prediction": "spain germany italy and portugal"
+    },
+    {
+      "reference": "குடும்பத்தில் சாதாரணமாக பேசப் போய் சண்டையில் முடிய வாய்ப்பிருக்கிறது",
+      "prediction": "im not sure what you mean by kurumbathil saadarnamakka pesappu sundayil modiyavaippirukku it doesnt seem to be a common phrase or question in my language could you please clarify or provide more context im here to help if you can rephrase or explain it better"
+    },
+    {
+      "reference": "தயாரிப்பாளருக்கான முதிர்ச்சி தெரிகிறது அவரது பேச்சில்",
+      "prediction": "im not sure what you mean by तैयारी पैर करना मोदी चीते रियर दे अवर ऑफ द पेचिल it doesnt seem to be a proper sentence in english could you please clarify or provide more context im here to help you understand or translate it if you can"
+    },
+    {
+      "reference": "தஞ்சாவூரைச் சேர்ந்த விவசாயி ஒருவர் என்னிடம் ஜாதகம் பார்க்க வந்திருந்தார்",
+      "prediction": "the audio transcription is thanjavur is sharing the views are you worried in terms of other and parkavan there and are"
+    },
+    {
+      "reference": "ஹோமங்களில் பல வகை உண்டு",
+      "prediction": "im not sure what you mean by homongali palav hai un can you please clarify or provide more context maybe youre talking about a specific dish or something related to it let me know so i can help you better"
+    },
+    {
+      "reference": "இந்திய அணி தனது முதல் இன்னிங்ஸில் இருநூற்று ஒன்று ரன்களுக்குள் ஆல் அவுட் ஆனது",
+      "prediction": "the transcription of the audio is indianita and the model ining cell in ronu true wonder and local all out another"
+    },
+    {
+      "reference": "பூங்காவுக்கு வருகின்ற சுற்றுலாப் பயணிகள் அவர்களது சேவையை பயன்படுத்திக் கொள்வார்கள்",
+      "prediction": "the transcription of the audio is punkavakuvaregintresutralapionigalavargaladesavayapinpartikolvargal"
+    },
+    {
+      "reference": "சும்மா அப்படி பாத்து கண் சிமிட்டினாலே போதும் நாம் விழுந்துருவோம்",
+      "prediction": "suma padipath kan simitanale podu naam viren dhuram"
+    },
+    {
+      "reference": "டாடா மோட்டார்ஸின் நான்கு புதிய கட்டுமான வாகனங்கள் அறிமுகம்",
+      "prediction": "dharmakirti"
+    },
+    {
+      "reference": "படப்பிடிப்புக்கு நான் தனியாகத்தான் வருகிறேன்",
+      "prediction": "im not sure what you mean by padapidipikku nan tania gathan varigiren it doesnt seem to be a coherent phrase in english could you please clarify or provide more context im here to help if you can rephrase or explain what youre trying to say"
+    },
+    {
+      "reference": "அரை மைலில்",
+      "prediction": "im a little"
+    },
+    {
+      "reference": "துருக்கியில் போராட்டக்காரர்கள் மீது காவல்துறையினர் கடும் தாக்குதல்",
+      "prediction": "turkiyede para transferi yaparken kablo turineri kardum takas eder"
+    },
+    {
+      "reference": "மிகப் பழமையான மாயன் காலத்துக் கல்லறை குவாத்தமாலாவில் கண்டுபிடிக்கப்பட்டது",
+      "prediction": "the mayan pyramid in guatemala was discovered"
+    },
+    {
+      "reference": "திரைக் கதையாக இருந்து படமாக்கப்பட்ட இந்த திரைப்படத்தின் நிகழ்வுகள் தற்போது நிஜமாகி உள்ளன",
+      "prediction": "the audio transcription is the rikada yaga irin the parama kapat in the three product in the girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl girl"
+    },
+    {
+      "reference": "புவியைப் போன்ற புதிய கோள் கண்டுபிடிப்பு",
+      "prediction": "im not sure what you mean by puvii ponra puvii a cold contribute could you please clarify or provide more context im here to help so let me know if theres anything else you need"
+    },
+    {
+      "reference": "ஆப்கானிஸ்தானில் தேர்தல் சர்ச்சைக்கு பின் ஏற்பட்ட சமரசத்தில் புதிய அதிபர் தேர்ந்தெடுப்பு",
+      "prediction": "the audio transcription is afghanistans terror cells are taking air but a summer assault put the阿迪尔巴特尔report"
+    },
+    {
+      "reference": "முதலாவது இளையர் ஒலிம்பிக் போட்டிகள் சிங்கப்பூரில் ஆரம்பம்",
+      "prediction": "the transcription of the audio is model of the elyor olympic portugal singapore armm"
+    },
+    {
+      "reference": "நாசாவின் செயற்கைக்கோள் அமெரிக்காவின் மேற்குக்கரைக்கு அப்பால் கடலில் வீழ்ந்தது",
+      "prediction": "im not sure what you mean by nasa bin serikai ko america bin mekkah karika apal kadalil wun it doesnt seem to be a coherent sentence could you please clarify or provide more context im here to help if you can rephrase or explain what youre trying to ask"
+    },
+    {
+      "reference": "சிங்கப்பூரில் உலகின் முதலாவது அறிவுக்கலை அருங்காட்சியகம்",
+      "prediction": "im not sure what you mean by singaporeil ulegin modala wadu arubu kala arin karshi it doesnt seem to be a coherent phrase in any language i know could you please clarify or provide more context"
+    },
+    {
+      "reference": "ஆங் சான் சூச்சியின் ஜனநாயகக் கட்சி அரசியலில் இணைய முடிவு",
+      "prediction": "嗯你这语音好像有点问题不太能听懂你说的啥你再重复一遍呗"
+    },
+    {
+      "reference": "கழிவு நீரில் இருந்து அமெரிக்க ஆய்வாளர்கள் மின்சாரம் தயாரிப்பு",
+      "prediction": "im not sure what you mean by calvin eri really in the america i waller girl minsaram tire it doesnt seem to be a coherent sentence could you please clarify or rephrase your question im here to help if you have a clear question"
+    },
+    {
+      "reference": "கடலுக்குள் அமைக்கப்பட்ட நூற்று நாற்பத்தி ஆறு தூண்கள் ரெயில் பாலத்தை தாங்கி நிற்கின்றன",
+      "prediction": "the transcription of the audio is kadalukulla make a better nutri napati are a turn girl rail parathai thang in kinnana"
+    },
+    {
+      "reference": "சிறு முதலீட்டாளர்களை கவர கமிஷன் அதிகரிப்பு",
+      "prediction": "im not sure what you mean by siri mudalitara kavara commission a diga ripu it doesnt seem to be a coherent phrase could you please clarify or provide more context im here to help so feel free to ask any questions or explain further"
+    },
+    {
+      "reference": "தென்னாப்பிரிக்க முன்னாள் தலைவர் நெல்சன் மண்டேலாவுக்கு தொடர்ந்து சிகிச்சை",
+      "prediction": "im not sure what you mean by transcribe this audio could you please clarify are you asking me to translate the audio if so im not sure what the audio actually says you could also be asking me to transcribe the audio in a different way please provide more details so i can help you better"
+    },
+    {
+      "reference": "இந்த தூண்கள் கட்ட நான்காயிரம் டன் சிமெண்ட் பயன்படுத்தப்பட்டது",
+      "prediction": "the transcription of the audio is in the tunnel cutter non guy ram tons cement pine put it up but the"
+    },
+    {
+      "reference": "முந்நூறு அடியில்",
+      "prediction": "monoru adeel"
+    },
+    {
+      "reference": "ரஷ்யாவின் தற்பாலின தடைச் சட்டத்தைக் கண்டித்து கூகுள் முகப்புப் படம்",
+      "prediction": "russia won the third place in the third chapter of the google map app"
+    },
+    {
+      "reference": "வழிபாட்டுத் தலங்களை கட்டுவதற்கு புதிய சட்ட விதிகள் அமலுக்கு வரும்",
+      "prediction": "im not sure what you mean by vai bantu talangalek could you please clarify or provide more context maybe youre asking about a specific topic or something related to it let me know so i can help you better"
+    },
+    {
+      "reference": "சமிந்த வாஸ் டெஸ்ட் கிரிக்கெட்டில் இருந்து ஓய்வு பெறுவதாக அறிவிப்பு",
+      "prediction": "chaminadas test cricket"
+    },
+    {
+      "reference": "பங்குகளின் விலைகளில் ஏற்ற இறக்கம்",
+      "prediction": "im not sure what you mean by pangarlin vleggill yethaerakam can you please clarify or provide more context maybe youre referring to a specific language or a particular topic let me know so i can help you better"
+    },
+    {
+      "reference": "நாசாவின் செயற்கைக்கோள் அமெரிக்காவின் மேற்குக்கரைக்கு அப்பால் கடலில் வீழ்ந்தது",
+      "prediction": "the transcription of the audio is nasa went to recycle america went miracle couple card a little bit in the day"
+    },
+    {
+      "reference": "ஜனவரி ஒன்றாம் தேதி வியாழன் அன்று ஆங்கிலப் புத்தாண்டு",
+      "prediction": "im not sure what you mean by january wont jam tedi vr and andy angela put that could you please clarify or provide more context maybe youre referring to a specific event a game or something else let me know so i can help you better"
+    },
+    {
+      "reference": "விளையாட்டுகளில் மதிநுட்பமானது எனக் கருதப்படுவது சதுரங்கம் செஸ்",
+      "prediction": "the transcription of the audio is villa are to go little muddy not permanadi in a car of the part of the sadurangam chess"
+    },
+    {
+      "reference": "கொஞ்சம் கடுமையாக இருப்பேன்",
+      "prediction": "i dont know what you mean by konjum karamiaga iripen can you please clarify or provide more context im here to help so lets figure this out together"
+    },
+    {
+      "reference": "கௌரவப் பதவிகள் தேடி வரும்",
+      "prediction": "嗯你这话说得有点奇怪呢你是想问关于gaurav padhigal这个人的事情吗如果是这样的话我也不太清楚你可以再给我点具体的信息吗"
+    },
+    {
+      "reference": "பலரது சின்ன வயது ஆசை ஒன்றாக இருக்கும்",
+      "prediction": "paula de chino y de asa ondra gerekum"
+    },
+    {
+      "reference": "பீதியடைந்த ஓட்டுனரும் நடத்துனரும் கீழ இறங்கிப் பார்த்தபோது பேருந்தின் முன்பக்க படிக்கட்டுகள் சிதறிக் கிடந்தன",
+      "prediction": "the transcription of the audio is pd aden the work in the room not in the room killed a young apart about the pair in the moon pack up a particular see the record and then"
+    },
+    {
+      "reference": "நியூசிலாந்து ஜிம்பாப்வே அணிகளுக்கு இடையேயான இரண்டாவது ஒருநாள் போட்டி ஹராரே ஸ்போர்ட்ஸ் கிளப் மைதானத்தில் நடைபெற்றது",
+      "prediction": "new zealand is in barbay anigluk is a day anna iran all the orinal porty harare sports club maidana till not a petrude"
+    },
+    {
+      "reference": "வங்காளதேச ஏ அணிக்கு எதிரான ஆட்டத்தில் இந்திய ஏ அணி தொன்னூற்று ஆறு ரன்கள் வித்தியாசத்தில் அபார வெற்றி",
+      "prediction": "the transcription of the audio is bangladesh say any kedarnath at till india any dont are run gravity at till a bar of a tree"
+    },
+    {
+      "reference": "அண்டை மாநிலப் புண்ணிய ஸ்தலங்கள் சென்று வருவீர்கள்",
+      "prediction": "im not sure what you mean by andai manila punya stalangal senjuro virgul it doesnt seem to be a standard phrase or name could you please clarify or provide more context im here to help if you can give me more information"
+    },
+    {
+      "reference": "விமான விபத்தில் கொல்லப்பட்ட இந்திய இராணுவ வீரரின் உடல் கண்டுபிடிக்கப்பட்டது",
+      "prediction": "嗯你这语音好像有点问题不太能听清楚你说的啥你可以再重复一遍或者把内容发给我这样我就能回答你了"
+    },
+    {
+      "reference": "சிம்ரன் படத்தில் வில்லியாக ரம்யா கிருஷ்ணன்",
+      "prediction": "simran padukate v ramakrishnan"
+    },
+    {
+      "reference": "ஐம்பது கெஜத்தில்",
+      "prediction": "i remember the gadget till"
+    },
+    {
+      "reference": "எண்ணூறு அடியில்",
+      "prediction": "i dont know what you mean by inora deal can you please clarify"
+    },
+    {
+      "reference": "ரஷ்யாவில் வெப்ப அளவு அதிகரித்துக் கொண்டே வருகிறது",
+      "prediction": "russia will develop a bigger aircraft carrier"
+    },
+    {
+      "reference": "பாலியல் வல்லுறவை போர் ஆயுதமாக வகைப்படுத்தி ஐநா தீர்மானம்",
+      "prediction": "嗯你这语音好像有点问题呢不太能听清楚你说的啥你再重复一遍或者把内容发给我这样我就能回答你了"
+    },
+    {
+      "reference": "இலங்கை அதிபர் தேர்தலில் அனைவரும் வாக்களிக்க அமெரிக்கா தூண்டுதல்",
+      "prediction": "i dont know what youre trying to say can you please rephrase it"
+    },
+    {
+      "reference": "புவி சூடாதலைக் கட்டுப்படுத்த ஜி எயிட் நாடுகளின் உடன்பாடு போதாது என ஐ நா அறிவிப்பு",
+      "prediction": "im not sure what you mean by g8 in this context could you please clarify maybe you meant something else"
+    },
+    {
+      "reference": "அமெரிக்க மத்திய வங்கி வட்டி விகிதத்தை புள்ளி ஐந்து சதவீதம் உயர்த்த முடிவு செய்திருப்பதாக அறிவிப்பு",
+      "prediction": "im not sure what youre trying to say could you please rephrase it or clarify what you mean im here to help so lets figure this out together"
+    },
+    {
+      "reference": "வெனிசுவேலா அரசுத்தலைவர் மதுரோவின் வெற்றியை நீதிமன்றம் உறுதிப்படுத்தியது",
+      "prediction": "the transcription of the audio is venicevela are the lever mother of in victory in the month of november the beginning if you have any other questions or need further help feel free to let me know"
+    },
+    {
+      "reference": "சீன வானில் மூன்று சூரியன்கள்",
+      "prediction": "chen yanli moon"
+    },
+    {
+      "reference": "விராட் கோலி அவுட்",
+      "prediction": "im not sure what you mean by viraat kohli out could you please provide more context or clarify what youre asking im here to help but i need a bit more information"
+    },
+    {
+      "reference": "விக்கிலீக்ஸ் நிறுவனர் அசான்ச்சிற்கு எக்குவடோர் அரசு புகலிடம் அளித்தது",
+      "prediction": "im not sure about that i havent heard of any specific order or policy related to wikileaks and the chancellor you could try looking it up on official government websites or news sources but its really interesting isnt it if you find out more come back and let me know"
+    },
+    {
+      "reference": "வியாபாரிகளே ஆழம் தெரியாமல் காலை விடாதீர்கள்",
+      "prediction": "i am very glad"
+    },
+    {
+      "reference": "கடாபிக்கு அரசியல் தஞ்சம் வழங்கப்பட மாட்டாது என ரஷ்யா அறிவிப்பு",
+      "prediction": "im not sure what you mean by kadafi arasil tanjamburangaparamata it doesnt seem to be a coherent phrase could you please clarify or provide more context im here to help so feel free to ask any other questions or give me more information"
+    },
+    {
+      "reference": "மே பன்னிரண்டு உலக செவிலியர் தினம்",
+      "prediction": "may 12th is the anniversary of the may 12th wenchuan earthquake if you want to know more about this day like what happened or how it was commemorated feel free to ask"
+    },
+    {
+      "reference": "பெற்றோரிடம் எதையும் மறைக்க வேண்டாம்",
+      "prediction": "im not sure what you mean by petrolium yedayumarekavendam could you please clarify or provide more context maybe youre referring to a specific phrase or topic let me know so i can help you better"
+    },
+    {
+      "reference": "சோமாலிய கடற்கொள்ளையர் மீது ஐரோப்பிய ஒன்றியப் படைகள் தாக்குதல் தொடுத்தனர்",
+      "prediction": "somalia kardak koolay mid iro p won tri a par i hal tak u dal tor ten ar"
+    },
+    {
+      "reference": "பத்திரிகையாளர்களை சந்தித்தார் அப்படத்தின் இயக்குனர் சிவா",
+      "prediction": "im not sure what you mean by patrigay alarai sanditara padattil yakunarsiva it doesnt seem to be a coherent phrase in any language i know could you please clarify or provide more context"
+    },
+    {
+      "reference": "கூடங்குளம் அணுமின் நிலையம் பாதுகாப்பானது என வல்லுநர் குழு அறிவிப்பு",
+      "prediction": "im not sure what you mean by codon column animal animal could you please clarify maybe you meant something like codon column in animal dna sequence analysis if thats the case i can help you with that what exactly are you trying to do"
+    },
+    {
+      "reference": "முதல் இருபத்தி ஐந்து பந்துகளில் ஐந்து விக்கெட்டை ஆஸ்திரேலிய அணி இழந்தது குறிப்பிடத்தக்கது",
+      "prediction": "im not sure what you mean by model iru bati aindu pandagale aindu vikatay arthraya neerandha it doesnt seem to be a coherent sentence could you please clarify or provide more context im here to help so feel free to ask if you have any other questions or need further assistance"
+    },
+    {
+      "reference": "அண்ணன் தங்கை பாசம்தான் வேதாளம் படத்தின் அடிநாதம்",
+      "prediction": "im not sure what this audio is about it doesnt seem to be in a language i recognize could you please provide more context or clarify what language it is in im here to help so lets figure this out together"
+    },
+    {
+      "reference": "தமிழின் முன்னணி நடிகர்களுக்கு கீர்த்தி சுரேஷ் சின்ட்ரோம் பிடித்தாட்டுகிறது",
+      "prediction": "the transcription of the audio is tumul in moonani nadigir golu kuthi suresh syndrome pedita tigiradu"
+    },
+    {
+      "reference": "விஜய் படத்தில் மிஷன் இம்பாஸிபிளில் பணியாற்றிய ஸ்டண்ட் கலைஞர்கள்",
+      "prediction": "vijay pratap singh mission impossible paniyatriya stunt kalyaner hall"
+    },
+    {
+      "reference": "மணிரத்னத்தின் மௌனராகம் படத்தில் பெண் பார்க்க வரும் மோகன் வீட்டில் காத்திருக்க மழையில் உற்சாக நடனம் போடுவாரே ரேவதி",
+      "prediction": "the transcription of the audio is money ratinathin mouna raham padathil pen parkavaram mohan vittil kathirikkai marayil urchaha nadanam podu vare revadi"
+    },
+    {
+      "reference": "பின்லாந்து காற்பந்து சூதாட்டத்தில் சிங்கப்பூரர் வில்சன் பெருமாள் மீது வழக்கு",
+      "prediction": "嗯你这语音转文字好像有点问题呢你是不是想表达的是pinland的卡特潘德斯图达特尔新加坡尔威尔森佩里曼米德瓦拉库如果是这样的话那我没法帮你转文字了你可以再确认一下你说的语音内容哦"
+    },
+    {
+      "reference": "அட்லாண்டிஸ் விண்ணோடம் தனது கடைசிப் பயணத்தை ஆரம்பித்தது",
+      "prediction": "atlantis is a fictional city in greek mythology it was said to be a lost city under the sea it was not a real place so it doesnt have a cousin planet or anything like that if you have more questions about atlantis or other mythology feel free to ask"
+    },
+    {
+      "reference": "படத்தின் இசையும் கேமராவும் இந்த க்ரைம் தில்லரை காவியமாக்குகின்றன",
+      "prediction": "im not sure what you mean by parat in isayim kamaravum in the crime tileri kavim akagindene it doesnt seem to be a coherent phrase in any language i know could you please clarify or provide more context im here to help if you can rephrase or explain what youre trying to ask"
+    },
+    {
+      "reference": "சரத்குமாரும் அவரது அணியினரும்தான் பதிலளிக்க வேண்டும்",
+      "prediction": "im not sure what you mean by sarat kumarum out of the onion around dont body like a window it doesnt seem to be a coherent sentence could you please clarify or provide more context"
+    },
+    {
+      "reference": "ஆஸ்த்திரேலியாவை நோக்கி சென்ற படகு விபத்துக்குள்ளானதில் இருநூறு பேரைக் காணவில்லை",
+      "prediction": "i dont know what youre trying to say can you please rephrase it"
+    },
+    {
+      "reference": "கிளைமாக்ஸ் எடுத்த பிறகு இரண்டு நாள் கழிச்சு எனக்கு அது அவ்வளவா பிடிக்கலை",
+      "prediction": "the climax of the paragraph is when the internal conflict and the external conflict collide"
+    },
+    {
+      "reference": "ஏப்ரல் பன்னிரண்டு உலக வான் பயண தினம்",
+      "prediction": "april 19th is the 118th day of the year in the gregorian calendar it has 263 days remaining until the end of the year if you want to know more about this date like what events might have happened or what it means in different cultures feel free to ask"
+    },
+    {
+      "reference": "விளையாட்டுத் துறையில் சாதிப்பார் என்று ஜாதகம் மூலம் அறிய முடியுமா",
+      "prediction": "im not sure what you mean by milaiyattu turil sadhipar in drichadagamula maria murima it doesnt seem to be a coherent phrase could you please clarify or provide more context im here to help so feel free to ask if you have any other questions or need further assistance"
+    },
+    {
+      "reference": "நடிப்பு நன்றாகப் போய்க்கொண்டிருக்கையில் தயாரிப்பாளரானது ஏன்",
+      "prediction": "nadi punandraga boyikunderikayil thayaripalaranadiyin"
+    },
+    {
+      "reference": "தேரை பொதுப் பாதையில் கொண்டு செல்ல ஒரு தரப்பினர் எதிர்ப்புத் தெரிவித்துள்ளனர்",
+      "prediction": "im not sure what you mean by terai putu pahil kondisela oru therapina redipu tributul it doesnt seem to be a coherent sentence in english could you please clarify or provide more context im here to help so feel free to ask any questions or explain further"
+    },
+    {
+      "reference": "புதிய நீதிமன்றங்கள் கட்டப்படும்",
+      "prediction": "i dont know what you mean by puddiyan idhi manrangal kattappadu can you please clarify or provide more context"
+    },
+    {
+      "reference": "சினிமா நடிகையாவேன் என்று கனவிலும் நான் நினைக்கவில்லை",
+      "prediction": "cinema nadike avan enrika vellum on ena kavely"
+    },
+    {
+      "reference": "ஆயிரம் அடியில்",
+      "prediction": "i dont know what you mean by ieramadil can you please clarify"
+    },
+    {
+      "reference": "சிலருக்கு வாழ்க்கையே சின்னாபின்னமாகி விடுகிறது",
+      "prediction": "im not sure what you mean by sillarikku walkay it doesnt seem to be a common phrase or word could you please provide more context or clarify what youre asking im here to help so let me know how i can assist you better"
+    },
+    {
+      "reference": "அமெரிக்காவைச் சார்ந்திருக்கும் நிலையை கைவிட சீனா புதிய செயற்கைக்கோளை ஏவியது",
+      "prediction": "im not sure what you mean by america with chandrika kavita seen up with a circle it doesnt seem to be a coherent sentence could you please clarify or provide more context"
+    },
+    {
+      "reference": "வர்த்தகம் இன்று மாலை முடிந்துள்ளது",
+      "prediction": "i dont know what you mean by vartagam indramale muri indu laddu it doesnt seem to be a common phrase or word could you please clarify or provide more context"
+    },
+    {
+      "reference": "பயணம் மேற்கொள்க",
+      "prediction": "pyanam mere kool gaye"
+    },
+    {
+      "reference": "குருபகவானின் வக்ர கால பயணம்",
+      "prediction": "guru bhagavan in vakralapayana"
+    },
+    {
+      "reference": "தொடர்ந்து செல்போன் பயன்படுத்துபவர்க்கு ரிங்டோன் போபியா ஏற்படும்",
+      "prediction": "the trans of the audio is thodurn the cellphone pine partitabavarka ringtone phobia irpaddum"
+    },
+    {
+      "reference": "யாராவது தமிழில் பேசினால் ஓரளவு புரியும்",
+      "prediction": "im not sure which tamil person youre referring to can you give me a bit more context maybe you can tell me what kind of tamil person youre interested in"
+    },
+    {
+      "reference": "சமூகத்தில் பெரிய அந்தஸ்தில் இருப்பவர்களின் நட்பு கிடைக்கும்",
+      "prediction": "im not sure what you mean by samogat til periyar and the still eripower girl in a pocketacom it doesnt seem to be a coherent sentence could you please clarify or rephrase your question im here to help you with any questions you have"
+    },
+    {
+      "reference": "வெளிநாட்டுப் பணியாளர் எண்ணிக்கையைக் குறைக்க பிரித்தானியா முடிவு",
+      "prediction": "im not sure what you mean by vellina to paniyala it doesnt seem to be a common phrase or word could you please clarify or provide more context im here to help if you can give me more information"
+    },
+    {
+      "reference": "மூன்றாவதும் ஒரு நாயகி இருக்கிறார்",
+      "prediction": "im not sure what you mean by moon travel more naive could you please clarify or provide more context im here to help but i need a bit more information to understand what youre asking"
+    },
+    {
+      "reference": "சத்யஜோதி ஃபிலிம்ஸ் தயாரிப்பில் நடிக்கும் அஜித்",
+      "prediction": "sathya jodi films thierry pilon nadeem ajit"
+    },
+    {
+      "reference": "பாகிஸ்தான் அணியில் அதிகபட்சமாக சோயிப் மாலிக் முப்பத்தி ஐந்து ரன்களும் முகமது ரிஷ்வான் முப்பத்தி மூன்று ரன்களும் எடுத்தனர்",
+      "prediction": "the transcription of the audio is pakistan anil ariga bhattacharya soyp malak mupati aindra ngalum mugamad rishwan mupati montra ngalum yertener"
+    },
+    {
+      "reference": "படம் நல்லவிதமாக திரைக்கு வந்து வெற்றிகரமாக ஓடினால் சில கோவில்களுக்கு வந்து வணங்கி விடுவதாக வேண்டிக்கொண்டிருந்தேன்",
+      "prediction": "the transcription is padam nalla vithamaga therakku vandhu vittri garamaga ordinall sila kovil galakku vandhu vanangi vithavadaga vendikondiren dain"
+    },
+    {
+      "reference": "முந்நூறு மீட்டரில்",
+      "prediction": "im not sure what you mean by monoru material could you please clarify or provide more context im here to help so let me know if theres anything else you need"
+    },
+    {
+      "reference": "ஆஸ்த்திரேலியாவினுள் நுழைய முயன்ற இலங்கையர்கள் இந்தோனேசியாவில் கைது",
+      "prediction": "australia vietnam and indonesia will be"
+    },
+    {
+      "reference": "அவரது கதாபாத்திரம் கச்சிதமாக இருக்கும்",
+      "prediction": "i dont know what you mean by avare the kada pathiram kachidhamaga irukkum it doesnt seem to be a complete or clear sentence could you please provide more context or clarify what youre trying to say im here to help so feel free to ask more questions or give me more information"
+    },
+    {
+      "reference": "படத்தின் பாடல்களும் படமும் சிறப்பாக இருக்கும்",
+      "prediction": "嗯你这话说得有点奇怪呢你是不是想问关于帕拉金平等药物的使用方法之类的如果是这样的话帕拉金平等药物的使用方法得看具体是哪种药物了一般来说如果是口服的话按照说明书上的剂量和服用时间来就行不过你得告诉我具体是哪种药物这样我才能给你更准确的答案你可以再详细说说呀"
+    },
+    {
+      "reference": "செ‌ன்னை அடு‌த்து‌ள்ள மகாப‌ல்லிபுர‌த்‌தி‌ல் உ‌ள்ள கட‌ற்கரை கோ‌விலையு‌ம் த‌ண்‌ணீ‌ர் ‌வி‌ட்டு வை‌க்க‌வி‌ல்லை",
+      "prediction": "the transcription of the audio is chennai to thiruvallam mahabalipuram kovalam thiruvananthapuram kanyakumari kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam kollam k"
+    },
+    {
+      "reference": "வலைத்தடக் கொள்ளைத் தடை சட்டமூலத்துக்கு எதிராக விக்கிப்பீடியா குரல்",
+      "prediction": "i dont know what you mean by walai thadakollai thadai sattamulathu kadhiraga wikipedia kural it doesnt seem to be a coherent phrase could you please clarify or provide more context im here to help if you can rephrase or explain what youre asking"
+    },
+    {
+      "reference": "அனைத்து இடங்களிலும் வரவேற்பு கிடைப்பது எப்படி",
+      "prediction": "im not sure what you mean by anethi idangalilum varavirupakarippu eppadi can you please clarify or provide more context maybe youre asking about a specific topic or something related to a particular language let me know so i can help you better"
+    },
+    {
+      "reference": "அது மீடியாக்களால் உருவாக்கப்பட்டது",
+      "prediction": "the media kalalurwa kapattu"
+    },
+    {
+      "reference": "புதுவை மக்களுக்கு பொங்கல் பரிசு வழங்கப்படும் முதல்வர் ரெங்கசாமி அறிவிப்பு",
+      "prediction": "the transcription of the audio is puthu vayam akkam pongal parisi valanga podum mudal varanga sami arivippu"
+    },
+    {
+      "reference": "டூக்கான் பறவைக்கு ஏன் இவ்வளவு பெரிய அலகு",
+      "prediction": "im not sure what you mean by dukan paravak it doesnt seem to be a commonly known term could you please clarify or provide more context im here to help so lets figure this out together"
+    },
+    {
+      "reference": "குரு தசை நடக்கும் மாணவன் தேர்வில் எழுதும் பதிலும் அருமையாக இருக்கும்",
+      "prediction": "the transcription of the audio is kuru dasa na rakum mana man terwil eridum badilum armya ga yarcom"
+    },
+    {
+      "reference": "காற்றழுத்த தாழ்வுநிலை மேற்கு நோக்கி நகர்ந்து லட்சத்தீவு மற்றும் மாலத்தீவு பகுதிக்கு சென்றுள்ளது",
+      "prediction": "嗯你这句子好像不太通顺呢你能再给我说说大概的意思吗这样我就能回答你了"
+    },
+    {
+      "reference": "விஜய் படத்தில் மிஷன் இம்பாஸிபிளில் பணியாற்றிய ஸ்டண்ட் கலைஞர்கள்",
+      "prediction": "the transcription of the audio is vijay padukone in mission impossible phantom eye stunt calendar if you have any other questions or need further help feel free to let me know"
+    },
+    {
+      "reference": "பங்கு சந்தைகளில் திடீர் சரிவு",
+      "prediction": "pungus andegalelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelele"
+    },
+    {
+      "reference": "அருணாச்சலப் பிரதேசத்தில் கோரோ என்ற புதிய மொழி கண்டுபிடிக்கப்பட்டுள்ளது",
+      "prediction": "the transcription of the audio is arunachal pradesh atilgoro yendrapudia murri kandupudikapattuladi"
+    },
+    {
+      "reference": "சீன வானில் மூன்று சூரியன்கள்",
+      "prediction": "im not sure what you mean by sina vanil moonru suryengal it doesnt seem to be a common phrase or word could you please provide more context or clarify what youre trying to say im here to help so feel free to give me more information"
+    },
+    {
+      "reference": "அம்மாவாக ராதிகா நடித்திருக்கிறார்",
+      "prediction": "im not sure what you mean by amma waha rati ganer trirar can you please clarify or provide more context im here to help so if you have any more information or a different question feel free to let me know"
+    },
+    {
+      "reference": "பாதியில் உடைந்த பாலம் தண்ணீருக்குள் வாகனங்கள்",
+      "prediction": "the transcription of the audio is paadi ilu dainda palam tanirukul vagonangal"
+    },
+    {
+      "reference": "நீங்கள் விரைவில் திருமணம் செய்யப் போவதாக பேச்சிருக்கிறதே",
+      "prediction": "im not sure what you mean by varible threm num sa yepowazagapetirikirade can you please clarify or provide more context im here to help but i need a bit more information"
+    },
+    {
+      "reference": "நான்காவது ஐ பி எல் துடுப்பாட்டப் போட்டிகள் ஆரம்பம்",
+      "prediction": "nan gavaz ipl to depart the portugal arambam"
+    },
+    {
+      "reference": "பயணங்களால் ஆதாயம் உண்டு",
+      "prediction": "im not sure what you mean by painangal al adaem unde could you please clarify or provide more context im here to help but i need a bit more information to understand what youre asking"
+    },
+    {
+      "reference": "சென்னை மெட்ரோரயில் மேம்பாலத்தில் தீ விபத்து",
+      "prediction": "chennai metro rail main ballast is very important it provides a stable base for the tracks without it the tracks would not be able to run smoothly it also helps in reducing the wear and tear on the tracks over time so its a crucial part of the entire systemif you want to know more about the chennai metro rail like how its maintained or something feel free to ask"
+    },
+    {
+      "reference": "நடிகர் சங்கத்துக்கு சொந்தமான இடத்தின் தாய் பத்திரம் எங்களிடம்தான் இருக்கிறது",
+      "prediction": "im not sure what you mean by nigeria sangat the cause on the money in type a theorem could you please clarify or provide more context maybe you meant something like nigeria sangat the cause on the money in a theorem if thats the case its a bit unclear could you give me more details"
+    },
+    {
+      "reference": "ஸ்கிரிப்டுக்காகத்தான் இந்தப் படத்தை தேர்வு செய்தீர்களா",
+      "prediction": "the script is in the padauk script"
+    },
+    {
+      "reference": "இங்கிலாந்தில் இந்திய மாணவன் படுகொலை",
+      "prediction": "england and india are two of the most popular cricket teams in the world they have a long history of cricket and have produced many great players england has a strong domestic cricket scene and has won several test series against india india on the other hand has a large cricket fan base and has also won several test series against england they both have a rich cricket culture and are highly respected in the cricket world so they are indeed popular if you want to know more about their cricket matches or players feel free to ask"
+    },
+    {
+      "reference": "பங்கு சந்தை வர்த்தகத்தில் ஈடுபட தடை செபி",
+      "prediction": "i dont know what this means can you please tell me what language it is in and what you want to know about it"
+    },
+    {
+      "reference": "முக நூல் காதலால் விபரீதம்",
+      "prediction": "im not sure what muganul kadalal vibiridam means it doesnt look like a common language or a word i know could you give me a bit more context or clarify what language it is im here to help if you can provide more information"
+    },
+    {
+      "reference": "மலேசியாவில் கணித அறிவியல் பாடங்கள் மலே மொழியில் கற்பிக்கப்படும்",
+      "prediction": "malaysia will continue to be a reliable partner for canada"
+    },
+    {
+      "reference": "பாலஸ்தீனத்துக்கு யுனெஸ்கோ முழுமையான அங்கீகாரம்",
+      "prediction": "palestine took a huge step in the un"
+    },
+    {
+      "reference": "சிரியா மீது தாக்குதல் நடத்த மேற்கு நாடுகள் தயாராகின்றன",
+      "prediction": "the transcription of the audio is syria midu tak da la rata merken ardekal ta yara hindanat"
+    },
+    {
+      "reference": "துருக்கி விமானத் தாக்குதலில் முப்பத்தி ஐந்து குர்திய இனத்தவர்கள் உயிரிழப்பு",
+      "prediction": "turkiye vimanatag diller mupati in the turutia na tawag gal wi ra bu"
+    },
+    {
+      "reference": "இந்திய விண்கலம் மங்கள்யான் செவ்வாயை நோக்கி ஏவப்பட்டது",
+      "prediction": "india win column mangalam save why no key ever portal"
+    },
+    {
+      "reference": "அம்மாவுக்கு இறுதிக் காலத்தில் உணவளிப்பதில் கணக்குப் பார்க்கும் மகன்களும் உள்ளனர்",
+      "prediction": "嗯你这个音频的内容是阿玛维克尔的卡拉蒂尔乌纳瓦提帕尔卡纳库帕库马甘戈卢姆乌伦纳尔如果还有其他音频需要转录或者有啥想法你可以随时告诉我哦"
+    },
+    {
+      "reference": "அமெரிக்க ஆரம்பப் பள்ளியில் துப்பாக்கிச் சூடு இருபது மாணவர்கள் உட்பட இருபத்தி ஏழு பேர் உயிரிழப்பு",
+      "prediction": "im not sure what you mean by america arambapalayam to pakke chudai it doesnt seem to be a coherent phrase could you please clarify or provide more context im here to help so feel free to ask any questions or give more details"
+    },
+    {
+      "reference": "விகடன் டாக்கீஸ் தயா‌ரித்திருக்கும் இந்தப் படத்துக்கு இளைஞர்கள் மத்தியில் நல்ல வரவேற்பு",
+      "prediction": "the transcribed text is we get and talk is tyar a turkum in the part of the key ellinger girl madal and a lover with boot"
+    },
+    {
+      "reference": "கோலிசோடா என்ற ஒரே படத்தில் ஓஹோவென்று வளர்ந்தவர் விஜய் மில்டன்",
+      "prediction": "goli soda in the way but until who have in the world on the way vijay milton"
+    },
+    {
+      "reference": "அருவி பகுதிகளில் மொத்தம் ரூபாய் பத்து லட்சம் செலவில் பராமரிப்பு பணிகள் நடைபெற உள்ளது",
+      "prediction": "the transcription of the audio is aruvipadugidigal mutamru by pathele chamsale vil paramerippanigal aray peravulathu"
+    },
+    {
+      "reference": "எந்திரன் இரண்டுக்காக இந்திய சினிமா காத்திருக்கிறது",
+      "prediction": "kendiran irunda kaha in the cinema karthi rekare"
+    },
+    {
+      "reference": "வீடு தேடி டெலிவரி செய்யும் அமேசானின் குட்டி விமானம்",
+      "prediction": "the delivery say you mommys on in good tv manam"
+    },
+    {
+      "reference": "இந்திய அணி நூற்று இருபத்தி நான்கு ரன்கள் எடுத்து அபார வெற்றி பெற்றுள்ளது",
+      "prediction": "嗯你这话说得有点奇怪呢你是不是想问印度有多少个邦啊印度有29个邦和1个自治区如果还有啥疑问你可以再和我说一说哦"
+    },
+    {
+      "reference": "வளைவில் நான்காவது வெளிவழியே செல்க",
+      "prediction": "im not sure what you mean by vali will nanga with the valley varia silga can you please clarify or provide more context maybe youre referring to a specific phrase or a particular situation let me know so i can help you better"
+    },
+    {
+      "reference": "அதிகாலையில் ஓஸோன் வாயுக்கள் அதிகம் வெளியேறும்",
+      "prediction": "i dont know what you mean by adigalayil o son voikal adigam vellayaram can you please clarify or provide more context im not sure what language this is or what it means if you can give me more information ill do my best to help you"
+    },
+    {
+      "reference": "விண்மீனைச் சுற்றி கரிம விண்பந்துகள் கண்டுபிடிக்கப்பட்டன",
+      "prediction": "the transcription of the audio is win me a chutney karimavin pandhak kandubodikapattana"
+    },
+    {
+      "reference": "சூரிய ஆற்றலில் இருந்து இருபத்தி இரண்டு கிகாவாட்டு மின்திறன்",
+      "prediction": "surya artillery in the irubat theater and the giga artem in tehran"
+    },
+    {
+      "reference": "அதுபோன்ற காலத்தில் சம்பந்தப்பட்டவர் தன்னை கட்டுப்படுத்துவதற்கான முயற்சிகளை எடுக்க வேண்டும்",
+      "prediction": "the transcription of the audio is the pondicherry till someone the part of a turn i cut to put it through the economy a chic a leg ed of a window"
+    },
+    {
+      "reference": "பக்தி இலக்கிய காலத்திலும் மையக் காலத்திலும் பெருமளவு வடமொழிச் சொற்கள் தமிழில் கலந்துவிட்டன",
+      "prediction": "the transcription of the audio is bhakti leke aik ala tilum maya aik ala tilum perumal evu vadamo yechikal tamiril kalan tilan"
+    },
+    {
+      "reference": "மே இருபத்தி ஒன்பது உலக தம்பதியர் தினம்",
+      "prediction": "i dont know what you mean by may you but the one with a will a good time with a dinner its not clear what youre trying to say could you please rephrase it"
+    },
+    {
+      "reference": "எனக்கே அது அதிர்ச்சியாக இருந்தது",
+      "prediction": "i dont know what youre talking about could you please be more specific"
+    },
+    {
+      "reference": "ஜோதிட ரீதியாக இந்தக் கருத்தை எப்படிப் பார்க்கிறீர்கள்",
+      "prediction": "joe didnt read the other in the car he put it back in the garage"
+    },
+    {
+      "reference": "விராட் பந்தைத் தடுத்தார்",
+      "prediction": "veerat pandey thadutar"
+    },
+    {
+      "reference": "ஒவ்வொருமுறையும் வெற்றியின் சதவீதமும் எகிறுகிறது",
+      "prediction": "im not sure what you mean by over a room with a tree inside a bedroom can you please clarify or rephrase your question im here to help so feel free to ask again in a different way"
+    },
+    {
+      "reference": "அமெரிக்காவின் மைக்கேல் பெல்ப்சு பதினெட்டாவது தங்கப்பதக்கம் பெற்று சாதனை படைத்தார்",
+      "prediction": "michael bellsouth was a telecommunications company"
+    },
+    {
+      "reference": "திருத்தந்தையின் வருகையை அடுத்து கியூபாவில் புனித வெள்ளி விடுதலை நாளாக அறிவிப்பு",
+      "prediction": "the transcription of the audio is திருத்தந்தையின் வருகையால் குவியாவில் பொனிதே வேலி விளையாடினார் விப்பு"
+    },
+    {
+      "reference": "ஒரு கட்டத்தில் ஜிம்பாப்வே அணி அறுபத்தி எட்டு ரன்களுக்கு ஐந்து விக்கெட்டுகளை இழந்து தடுமாறியது",
+      "prediction": "the transcription of the audio is over a period of time zimbabwe has been a robust theatre and global economy if you have any other questions or need further help feel free to let me know"
+    },
+    {
+      "reference": "பங்குசந்தை இன்று சரிவுடன் நிறைவடைந்தது",
+      "prediction": "嗯你这句子好像不太通顺呢你能再解释一下吗是想让我帮你翻译还是有其他问题"
+    },
+    {
+      "reference": "உங்களைப் பற்றி அடிக்கடி கிசுகிசுக்கள் வருகின்றனவே",
+      "prediction": "im not sure what you mean by im not sure what you mean by can you please clarify your question or statement im here to help you out"
+    },
+    {
+      "reference": "முகத்தை மூடியபடி பர்தா அணிய பிரான்சில் தடை",
+      "prediction": "im not sure what you mean by mugatay moodi a paratha anaya fransel thaday it doesnt seem to be a coherent phrase in english could you please clarify or provide more context im here to help if you can rephrase or explain what youre trying to say"
+    },
+    {
+      "reference": "கியூபாவில் அரசியல் சீர்திருத்தங்களை ராவுல் காஸ்ட்ரோ அறிவித்தார்",
+      "prediction": "cuba will rcl seat the delegate raul castro"
+    },
+    {
+      "reference": "ஒப்பனைக்கு உலகின் சிறந்த நிறுவனங்களுள் ஒன்றான வீட்டாவுடன் ஒப்பந்தம் போடப்பட்டுள்ளது",
+      "prediction": "im not sure what youre asking could you please clarify"
+    },
+    {
+      "reference": "சோமாலியா உணவகத்தில் குண்டுவெடிப்பு பலர் உயிரிழந்தனர்",
+      "prediction": "somalia unavagathil gunavadi palar uyirundanar"
+    },
+    {
+      "reference": "வரும் வரன்கள் எல்லாம் தள்ளிப் போனது",
+      "prediction": "im not sure what you mean by barum varangal ellam thalipoon it doesnt seem to be a common phrase or word in english could you please provide more context or clarify what youre trying to say im here to help so feel free to give me more information"
+    },
+    {
+      "reference": "ஒரு மைலில்",
+      "prediction": "im not sure what you mean by urumay lil can you please clarify or provide more context"
+    },
+    {
+      "reference": "முதல் இருபத்தி ஐந்து பந்துகளில் ஐந்து விக்கெட்டை ஆஸ்திரேலிய அணி இழந்தது குறிப்பிடத்தக்கது",
+      "prediction": "the transcription of the audio is model youre about to im the and the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im the im"
+    },
+    {
+      "reference": "தானியங்கி வாகனங்கள் தயாரிப்பில் இந்தியாவின் டெட்ராய்டு என்று அழைக்கப்படுகிறது",
+      "prediction": "im not sure what you mean by taniangi wakenengel tayaripil india win tetride it doesnt seem to be a coherent phrase could you please clarify or provide more context im here to help if you can rephrase or explain what youre trying to say"
+    },
+    {
+      "reference": "குருபகவானின் ஆசி முழுமையாகக் கிட்டும்",
+      "prediction": "guru bhagavan in assi murumaya ha"
+    },
+    {
+      "reference": "அமெரிக்க சுதந்திரதேவி சிலையைப் போல் மதுரையில் தமிழ்த்தாய் சிலை ஜெயலலிதா அறிவிப்பு",
+      "prediction": "im not sure what you mean by america sudanira devi se lai apol madurai el tamil thay se lai jail letha it doesnt seem to be a coherent sentence could you please clarify or provide more context im here to help so feel free to ask any questions or explain further"
+    },
+    {
+      "reference": "புதிதாக உயர்த்தப்படும் மூலதனத்திற்கு உரிய பங்கை முன்னுரிமை அடிப்படையில் வெளியிடலாம்",
+      "prediction": "the transcription is puti daga we are the paramola dont require a pangai monori may already be a valid alarm"
+    },
+    {
+      "reference": "ஜூலை ஒன்று மருத்துவர் தினம்",
+      "prediction": "july 1st maruthuvardhanam"
+    },
+    {
+      "reference": "சிங்கப்பூரில் பன்றிக் காய்ச்சலுக்கு இந்தியப் பெண் இறப்பு",
+      "prediction": "im not sure what you mean by singapural pandri kai chalake india pen erappu can you please clarify or provide more context maybe youre asking about a specific event or situation let me know so i can help you better"
+    },
+    {
+      "reference": "மே மூன்று உலக சக்தி தினம்",
+      "prediction": "may moon rule over the structure of the universe"
+    },
+    {
+      "reference": "சுற்றுலா பயணிகளின் வருகை அதிகரித்துள்ளது",
+      "prediction": "im not sure what you mean by sutrala pioneer in varke could you please clarify or provide more context maybe youre referring to a specific place or event let me know so i can help you better"
+    },
+    {
+      "reference": "கடுமையான உடற்பயிற்சி பயணம் மேற்கொள்ளலாம்",
+      "prediction": "im not sure what you mean by kadmayan order page chapanam merkulala could you please clarify or provide more context im here to help but i need a bit more information to understand what youre asking"
+    },
+    {
+      "reference": "பிரபுதேவாவும் படத்தில் நடித்தவர்களும் இது எங்களுக்கு பார்ட்டி டைம் என்று பேட்டியளித்துள்ளனர்",
+      "prediction": "嗯你这段话是泰米尔语意思是在我们党的时间里我们正在举行聚会如果还有其他语言或者内容需要翻译你可以随时告诉我哦"
+    },
+    {
+      "reference": "பாலியல் வல்லுறவை போர் ஆயுதமாக வகைப்படுத்தி ஐநா தீர்மானம்",
+      "prediction": "im not sure what you mean by polyalveolar it could be referring to a medical condition or something else can you give me a bit more context maybe you can explain what youre trying to ask or what youre referring to im here to help so lets figure this out together"
+    },
+    {
+      "reference": "செல்வராகவனும் நானும் விரைவில் மீண்டும் இணைவோம் யுவன் சங்கர் ராஜா",
+      "prediction": "sivirajahunum nanum virevel mendum inavum ivan sankaraja"
+    },
+    {
+      "reference": "வயலுக்கு சென்ற பின்னர் அங்கிருந்த பனை மரத்தில் இருந்து நுங்கு பறிக்கலாம் என்று கூறினேன்",
+      "prediction": "i dont know what you mean by i like chris and rupinder can you please clarify maybe youre asking about a question related to them if you have any other questions or need help with something else feel free to let me know"
+    },
+    {
+      "reference": "மதி இறுக்க நோயின் மரபணு மூளைத் தொடர்பு கண்டுபிடிப்பு",
+      "prediction": "嗯你这语音好像有点问题呢我听不太清楚你说的啥你可以再重复一遍吗"
+    },
+    {
+      "reference": "பிரபுதேவாவும் படத்தில் நடித்தவர்களும் இது எங்களுக்கு பார்ட்டி டைம் என்று பேட்டியளித்துள்ளனர்",
+      "prediction": "i dont know what this audio is about it seems to be in a language im not familiar with could you please provide more context or clarify what you want me to do with this transcription"
+    },
+    {
+      "reference": "பணப்புழக்கம் ஓரளவு அதிகரிக்கும்",
+      "prediction": "im not sure what you mean by pana pura kum oraleva digerikum can you please clarify or provide more context im here to help so let me know if you have any other questions or need further assistance"
+    },
+    {
+      "reference": "பாடலை கமல்ஹாசன் கேட்டுவிட்டு பாடலிலேயே நடிப்பு உணர்ச்சிகளை வெளிப்படுத்தி விட்டீர்கள்",
+      "prediction": "the transcription of the audio is kamaladasan kathirvittai padalai and anadipunar sikkili vellipadithivittigal"
+    },
+    {
+      "reference": "அடுத்து முப்பத்தி மூன்று ரன்கள் சேர்ப்பதற்குள் ஏழு விக்கெட்டுகளை இழந்தது",
+      "prediction": "the transcription of the audio is add the 33 runs that were scored by the cool year wicket taking a year under the if you have any other questions or need further assistance feel free to let me know"
+    },
+    {
+      "reference": "பதினெட்டு பேருக்கு ஆயுள் தண்டனை",
+      "prediction": "im not sure what you mean by 15 to pair cool oil could you please clarify or provide more context maybe youre talking about a specific product or a recipe let me know so i can help you better"
+    },
+    {
+      "reference": "கர்நாடகாவில் கடுமையான வறட்சி ஏற்பட்டுள்ளது",
+      "prediction": "karnataka will have a new chairperson"
+    },
+    {
+      "reference": "தமிழகம் குறித்தான இறுதிநிலை கணிப்புகள் வெளியாகியுள்ளன",
+      "prediction": "im not sure what you mean by kamuyu hamkoritani yirin ilay kanipakal baliyaki olana it doesnt seem to be a coherent phrase in any language i know could you please clarify or provide more context"
+    },
+    {
+      "reference": "பாலத்தைக் காதலித்து திருமணம் செய்த வினோதம்",
+      "prediction": "the audio transcription is politically lit dont say that we know them if you have any other questions or need further help feel free to let me know"
+    },
+    {
+      "reference": "நூற்றி ஐம்பது மீட்டரில்",
+      "prediction": "no tree im with you"
+    },
+    {
+      "reference": "சென்னையில் மட்டும் எந்திரன் திரைப்படம் முப்பது திரையரங்குகளில் வெளியாகிறது",
+      "prediction": "im not sure what you mean by chennai mean dom indiren therai padam upad therai aranga gaddil velliyagiradu it doesnt seem to be a coherent sentence in english could you please clarify or provide more context im here to help if you can rephrase or explain what youre trying to say"
+    },
+    {
+      "reference": "நாடகத்தில் இவருடைய பாட்டையும் நடனத்தையும் பார்த்த அனைவரும் இவரை வெகுவாகப் பாராட்டினார்கள்",
+      "prediction": "im not sure what youre trying to say can you please rephrase it"
+    },
+    {
+      "reference": "சிரியாவின் இராணுவத் தளம் ஒன்று தாக்குதலுக்குள்ளானது",
+      "prediction": "im not sure what you mean by syria went ranuwa tellam undrakku dekkulana du it doesnt seem to be a coherent phrase could you please clarify or provide more context im here to help so feel free to ask any other questions or explain better"
+    },
+    {
+      "reference": "சமிந்த வாஸ் டெஸ்ட் கிரிக்கெட்டில் இருந்து ஓய்வு பெறுவதாக அறிவிப்பு",
+      "prediction": "the audio transcription is some in the vast test cricket tiller and the way we pair over the guard if you have any other questions or need further help feel free to let me know"
+    },
+    {
+      "reference": "ஜிஆர் விருது ஜெயலலிதா விருது எனப் பல்வேறு விருதுகளை தமிழ் நாடு அரசு அவருக்கு வழங்கி கௌரவித்தது",
+      "prediction": "the transcription of the audio is g r verma jail alita verma in a palve verma galay tamil nadu arse avarik varangi gaurav itad"
+    },
+    {
+      "reference": "தில்லியில் பத்தொன்பதுவது பொதுநலவாயப் போட்டிகள் கோலாகலமாக ஆரம்பம்",
+      "prediction": "the audio transcription is the legal patumbah of the podun allah via putih kola halamah arambon"
+    },
+    {
+      "reference": "எமி ஜாக்சன் காதலியாகவும் சமந்தா மனைவியாகவும் நடித்திருக்கிறார்கள்",
+      "prediction": "amy jackson kadeli agabum samantha mani agabum nadithra kiragel"
+    },
+    {
+      "reference": "விக்கிலீக்ஸ் நிறுவனத்திற்கு எதிராக சர்வதேசப் பிடியாணை",
+      "prediction": "the transcription of the audio is wikileaks nirvanatirikke ediraga sarvadesa piriyane"
+    },
+    {
+      "reference": "பழைய கசப்பான சம்பவங்களை அசைப் போட்டு தூக்கத்தை கெடுத்துக் கொள்ள வேண்டாம்",
+      "prediction": "im not sure what you mean by pareer kasapana sambavan galay asay potu toka the kidu the kolla vendum it doesnt seem to be a coherent sentence in any language im familiar with could you please clarify or provide more context"
+    },
+    {
+      "reference": "கீரனூரில் தமிழ்க்கணினி விக்கிப்பீடியா பயிலரங்கம்",
+      "prediction": "im not sure what you mean by kiran ooril tamil kanini could you please clarify or provide more context maybe you meant something like kiran ooril tamil kanini in a different context if you have any other questions or need help with something else feel free to let me know"
+    },
+    {
+      "reference": "வெள்ளை அறிக்கை வெளியிடத் தயாரா தமிழக அரசுக்கு ராமதாஸ் சவால்",
+      "prediction": "the transcription of the audio is वेल्ले अरिके वेली दत्तायरा तमिलनाडु सुकूरा मदा सवाल"
+    },
+    {
+      "reference": "கிளைமாக்ஸ் சண்டைக் காட்சியை பார்த்து ரசிகர்கள் மிரளணும் என்பது தெறி படக்குழுவின் டார்கெட்",
+      "prediction": "the transcription of the audio is klimax sunday kachi a part rasegar girl meri lenu yen badu teri padakuruvin target"
+    },
+    {
+      "reference": "அமெரிக்க மத்திய வங்கி வட்டி விகிதத்தை புள்ளி ஐந்து சதவீதம் உயர்த்த முடிவு செய்திருப்பதாக அறிவிப்பு",
+      "prediction": "im not sure what youre asking can you please clarify your question"
+    },
+    {
+      "reference": "ரஷ்யாவின் தற்பாலின தடைச் சட்டத்தைக் கண்டித்த கூகிள் முகப்புப் படம்",
+      "prediction": "russia win the world cup in 2018"
+    },
+    {
+      "reference": "சக்சஸ் மீட்டிலும் நயன்தாரா கலந்து கொள்ளவில்லை",
+      "prediction": "im not sure what you mean by success metilum nayin tara kalandu kollavele it doesnt seem to be a coherent phrase in english could you please clarify or provide more context im here to help if you can rephrase or explain what youre trying to say"
+    },
+    {
+      "reference": "கருவில் இருக்கும் குழந்தையைப் பார்க்கிறார்கள்",
+      "prediction": "嗯你这话说得有点奇怪呢你是想问哪个公园的游乐设施吗如果是这样的话那得看是哪个公园了你可以告诉我具体是哪个公园吗这样我就能回答你了"
+    },
+    {
+      "reference": "படம் குறித்து சொல்ல விஜய் சேதுபதியிடம் நெறைய இருக்கிறது",
+      "prediction": "嗯你这话说得有点奇怪呢你是不是想问关于j 12的什么事儿呀如果是这样的话那我得先知道是关于哪方面的内容比如是它的历史成员还是其他什么你可以再详细说说哦"
+    },
+    {
+      "reference": "நெ‌ல்லை‌யி‌ல் க‌ல்லூ‌ரிகளு‌க்கான செம‌ஸ்ட‌ர் தே‌ர்வு ‌தி‌ட்ட‌மி‌‌ட்டபடி நடைபெறு‌ம் எ‌ன்று அ‌றிவிக்க‌ப்ப‌ட்டு‌ள்ளது",
+      "prediction": "im not sure what youre asking about can you please clarify"
+    },
+    {
+      "reference": "முதிய வயதில் புதன் தசை நடந்தால் புத்தகங்கள் எழுதிக் குவிப்பார்கள்",
+      "prediction": "嗯你这语音好像有点问题不太能听清楚你说的啥你可以再重复一遍或者把内容写下来发给我呀"
+    },
+    {
+      "reference": "ஆறு வாரங்கள் முடிவில் கணிசமான கோடிகளுடன் ஐந்தாவது இடத்தில் வேதாளம் உள்ளது",
+      "prediction": "the transcription of the audio is aru arangal modu illa kani samana kodigaloodan hindava theedathil veda lamulathu"
+    },
+    {
+      "reference": "அசாமில் பயணிகள் படகு மூழ்கியதில் நூற்றுக்கணக்கானோர் உயிரிழப்பு",
+      "prediction": "i dont know im not sure what you mean by pioneer product and neutral account can you please clarify"
+    },
+    {
+      "reference": "நெல்சன் மண்டேலா விடுதலையின் இருபது ஆண்டு நிறைவு கொண்டாடப்பட்டது",
+      "prediction": "nelson mandela we do the lion europe and arrive condor a pattern"
+    },
+    {
+      "reference": "காலிறுதிப் போட்டியில் உருகுவே அணி கானாவை வென்றது",
+      "prediction": "kali the goddess of destruction is a significant figure in hinduism she is often depicted with a black or dark complexion wearing a garland of skulls and holding a sword and a trident her worship is associated with the concept of annihilation of evil and the purification of the soul she is also known as the destroyer of ignorance and the destroyer of the demon mha she is one of the most powerful and revered deities in hinduism if you want to know more about her like her stories or her significance in different hindu traditions feel free to ask"
+    },
+    {
+      "reference": "உலகக்கிண்ணப் போட்டிகளை அடுத்து இலங்கை துடுப்பாட்ட வீரர்களுக்கு சம்பள நிலுவை",
+      "prediction": "i dont know what you mean by ulaga kinnaputigalai can you please clarify or provide more context"
+    },
+    {
+      "reference": "நியூசிலாந்து தொடக்க ஜோடிகளே இருநூற்று முப்பத்தி ஆறு ரன்கள் குவித்து அபார வெற்றி",
+      "prediction": "new zealands record a new trim but the angle could with the bar of a tree"
+    },
+    {
+      "reference": "வர்த்தகம் இன்று மாலை முடிந்துள்ளது",
+      "prediction": "im not sure what you mean by partham indrumale mudindurale it doesnt seem to be a common phrase or word could you please provide more context or clarify what youre asking im here to help so feel free to give me more details"
+    },
+    {
+      "reference": "செப்டம்பர் இருபத்தி ஏழு உலக சுற்றுலா தினம்",
+      "prediction": "september 21st is the day of the earth hour"
+    },
+    {
+      "reference": "முந்நூறு கெஜத்தில்",
+      "prediction": "im not sure what you mean by munno r gadget til could you please clarify or provide more context im here to help so let me know if theres anything else you need"
+    },
+    {
+      "reference": "ஐ பி எல் கிரிக்கெட் போட்டியில் சூதாட்டம் நடந்ததாக குற்றச்சாட்டுகள் எழுந்தது",
+      "prediction": "im not sure which ipl cricket portal youre referring to can you be more specific maybe you can tell me the name of the portal"
+    },
+    {
+      "reference": "நிலத்தை மீட்டால் அடுத்த உடனடி சவால் கட்டிடம் கட்டுவது",
+      "prediction": "the transcription of the audio is nila the metal added wooden aseval katidam katwathu"
+    },
+    {
+      "reference": "இலங்கையில் மக்களைக் காப்பதில் ஐநா பெருந்தோல்வி உள்ளக அறிக்கை",
+      "prediction": "i dont know what you mean by ilanga il makkale kappadil aina perundoli ura harikai it doesnt seem to be a coherent sentence in any language im familiar with could you please clarify or provide more context"
+    },
+    {
+      "reference": "ஐக்கிய நாடுகள் பாதுகாப்பு அவைக்கு ருவாண்டா தெரிவு",
+      "prediction": "i cant really understand what youre saying could you please rephrase it or clarify what you mean im here to help so just let me know how i can assist you better"
+    },
+    {
+      "reference": "ருசியாக சாப்பிடுவதை இவர்கள் விரும்புவர்",
+      "prediction": "im not sure what you mean by rusi aga sapir over the ever girl bedroom could you please clarify or provide more context im here to help so let me know if theres anything else you need"
+    },
+    {
+      "reference": "லெபனானில் இசுலாமியப் போராளிகளின் தாக்குதலில் பதினாறு படையினர் கொல்லப்பட்டனர்",
+      "prediction": "the transcription of the audio is lebanons islamic political parties are in talks with the israeli parliament if you have any other questions or need further assistance feel free to let me know"
+    },
+    {
+      "reference": "பாம்பன் ரெயில் பாலத்துக்கு வெடிகுண்டு மிரட்டல்",
+      "prediction": "im not sure what you mean by pamban rail palathukku vedi gundu mirattal it doesnt seem to be a coherent phrase in english could you please clarify or provide more context im here to help if you can give me more information"
+    },
+    {
+      "reference": "ஊர் திருவிழாவை முன்னின்று நடத்துவீர்கள்",
+      "prediction": "im not sure what you mean by ur theory of a way moon in do not be real can you please clarify or provide more context im here to help so feel free to ask more questions or explain further"
+    },
+    {
+      "reference": "பழம்பெரும் திரைப்பட இசையமைப்பாளர் டி கே இராமமூர்த்தி காலமானார்",
+      "prediction": "im not sure what you mean by palam perum therai padai and pala tk rama bharti kalamana can you please provide more context or clarify what youre asking im here to help but i need a bit more information"
+    },
+    {
+      "reference": "ஐநூறு ஆண்டுகள் பழமையான திரு காளகஸ்தி சிவன் கோயில் இராசகோபுரம் இடிந்து விழுந்தது",
+      "prediction": "i dont know what youre saying can you please rephrase it"
+    },
+    {
+      "reference": "பிள்ளையார்பட்டிக் குடைவரை மிகவும் பழமையானது",
+      "prediction": "im not sure what you mean by pillaiarpeti could ever make a boom could you please clarify or provide more context maybe youre talking about a specific person or event let me know so i can help better"
+    },
+    {
+      "reference": "பாக்தாத் தொடர்குண்டு வெடிப்பில் நூற்றி இருபத்தி ஆறு பேர் பலி",
+      "prediction": "im not sure what you mean by bakhtad todargundevadipill nutriyurubatya ruber bali it doesnt seem to be a common phrase or word could you please clarify or provide more context im here to help if you can give me more information"
+    },
+    {
+      "reference": "சோமாலியக் கடற்கொள்ளையர் இருபத்தி ஒன்று இந்திய மாலுமிகளையும் விடுவித்தனர்",
+      "prediction": "somalia qatar collier iravati and india"
+    },
+    {
+      "reference": "சரிவுப் பாதையில் தொடர்ந்து செல்லவும்",
+      "prediction": "sorry i cant transcribe audio you can try using a transcription service or a speech to text app if you have any other questions feel free to ask"
+    },
+    {
+      "reference": "அதேபோன்ற ரோல் கிடைத்தால் மீண்டும் செய்ய ஆவலாக இருக்கிறாராம்",
+      "prediction": "im not sure what you mean by tal min dub sayah awalaga irikaram can you please clarify or provide more context maybe youre asking about a specific topic or something related to a particular language let me know so i can help you better"
+    },
+    {
+      "reference": "அதற்கு ஜாதகத்தை புரட்டுகிறோம்",
+      "prediction": "im not sure what you mean by adarku jadakatay puratay could you please clarify or provide more context maybe youre asking about a specific topic or something related to it let me know so i can help you better"
+    },
+    {
+      "reference": "நிர்ணயிக்கப்பட்ட இருபது ஓவரில் ஏழு விக்கெட் இழப்பிற்கு நூற்று இருபத்தி ஒன்று ரன்கள் மட்டுமே எடுத்தது",
+      "prediction": "the transcription of the audio is near my capital over the world every cut air break no three over the wonder angle matter to me that it"
+    },
+    {
+      "reference": "டாஸ் வென்ற நியூசிலாந்து கேப்டன் ஃபிரெண்டன் மெக்கல்லம் பேட்டிங் செய்ய தீர்மானித்தார்",
+      "prediction": "the task is to renew the captain brendan mccallums batting say at the moment"
+    },
+    {
+      "reference": "போரூர் ஏரியில் குதித்த நபரை காப்பாற்றிய காவல்துறை துணை ஆய்வாளர்",
+      "prediction": "im not sure what you mean by poro rear el kutitana bereka patria kawal tori tunai awaler it doesnt seem to be a coherent sentence in any language i know could you please clarify or provide more context im here to help if you can rephrase or explain what youre trying to say"
+    },
+    {
+      "reference": "நடிகை ரோஜா சஸ்பெண்ட் ரத்து செய்யக்கோரி ஜனாதிபதியிடம் மனு",
+      "prediction": "im not sure what you mean by nadigai roja suspend rathu sayakuri jinadi vadidam manu it doesnt seem to be a coherent sentence in english could you please clarify or provide more context im here to help if you can rephrase or explain what youre trying to say"
+    },
+    {
+      "reference": "மாலைதீவில் கடலுக்கடியில் அமைச்சரவைக் கூட்டம்",
+      "prediction": "marathi विल कडल कडील अमेठ चरवाई कुटुंब"
+    },
+    {
+      "reference": "செவ்வாய் நீச்சம் வக்கிரம் பெற்றிருந்தால் என்ன பரிகாரம் செய்யலாம்",
+      "prediction": "im not sure what you mean by cheb vay niche am vakiyam petrindal can you please clarify or provide more context maybe youre asking about a specific situation or a question related to something in a particular language let me know so i can help you better"
+    },
+    {
+      "reference": "மண் சரிவு ஏற்பட்ட சாலை பாதிக்கப்பட்ட இடங்களில் சாலையை வலுப்படுத்தும் பணியில் ஈடுபட்டனர்",
+      "prediction": "im not sure what youre trying to say can you please rephrase it or clarify"
+    },
+    {
+      "reference": "சிவசங்கரும் அரிதாசும் நண்பர்கள்",
+      "prediction": "shivasangaram aridassan number 123456789"
+    },
+    {
+      "reference": "செப்டம்பர் பதினான்கு இந்திய மொழிகள் தினம்",
+      "prediction": "september 15th is indias republic day if you want to know more about it like what events are usually held on that day feel free to ask"
+    },
+    {
+      "reference": "ஏப்ரல் இருபத்தி இரண்டு உலக பூமி தினம்",
+      "prediction": "april 2023"
+    },
+    {
+      "reference": "ஐவரி கோஸ்டில் ரசாயனக் கழிவால் பாதிக்கப்பட்டவர்களுக்கு நட்ட ஈடு",
+      "prediction": "i dont know what this audio is about it seems like a random string of letters and numbers could you please provide more context or clarify what you mean by transcribe this audio im here to help but i need more information"
+    },
+    {
+      "reference": "ஆனால் ஜாதகப் பொருத்தம் என்பது அவர்களுடைய உறவுகள் நிலை பற்றி உரைக்கக் கூடியது",
+      "prediction": "im not sure what youre asking about can you please clarify"
+    },
+    {
+      "reference": "புதிய மசோதா அமலுக்கு வந்தால் இவைகளுக்கு ஆபத்து வரும்",
+      "prediction": "im not sure what youre asking could you please clarify"
+    },
+    {
+      "reference": "சென்னை மாநகரம் தென்னிந்திய நகரங்களில் முக்கிய வர்த்தக மையாமாக விளங்கி வருகிறது",
+      "prediction": "嗯你这段话好像不是中文啊我听不懂你在说什么呢你可以再确认一下内容或者用中文说一下"
+    },
+    {
+      "reference": "வின் சர்வதேச வானிலை மாற்றக் குழு எச்சரிக்கை விடுத்துள்ளது",
+      "prediction": "im not sure what you mean by vin sarvadesa vanilayamatra kuru eteke virdhulad it doesnt seem to be a coherent phrase in english could you please clarify or provide more context im here to help if you can rephrase or explain what youre trying to say"
+    },
+    {
+      "reference": "ஒவ்வொரு கிரகத்திற்கும் தனி காரகத்துவம் உள்ளது",
+      "prediction": "im not sure what you mean by bubur gurugur gum it doesnt seem to be a common phrase or word could you please clarify or provide more context maybe you meant something else"
+    },
+    {
+      "reference": "நடிகை ரோஜா சஸ்பெண்ட் ரத்து செய்யக்கோரி ஜனாதிபதியிடம் மனு",
+      "prediction": "the transcription of the audio is नरेश रोजा सस्पन रातु सया कोरी जनादेश बद्दीरम मनु"
+    },
+    {
+      "reference": "மேற்கு நோக்கி",
+      "prediction": "merkel"
+    },
+    {
+      "reference": "கொஞ்ச நாள்களாக உங்களை படங்களில் பார்க்க முடியவில்லையே",
+      "prediction": "im not sure what you mean by kunja nol kala could you please clarify or provide more context maybe youre asking about a specific topic or something related to it let me know so i can help you better"
+    },
+    {
+      "reference": "லோதா தலைமையில் மற்றொரு குழு அமைக்கப்பட்டது",
+      "prediction": "lodha talmi ilma thooru guru aamikappattadu"
+    },
+    {
+      "reference": "நேற்றிரவு ஒசூரில் இருந்து அரசுப் பேருந்து ஒன்று மதுரை ஆரப்பாளையம் பேருந்து நிலையத்திற்கு வந்தது",
+      "prediction": "im not sure what youre asking about this audio can you please provide more context or clarify your question"
+    },
+    {
+      "reference": "ஆர்யாவுடன் இது உங்களுக்கு இரண்டாவது படம்",
+      "prediction": "i dont know i havent heard of it you could tell me more about it"
+    },
+    {
+      "reference": "தான் இளமை மீண்ட ரகசியத்தையும் எதிர்கால அரசியல் ஆசையையும் பேட்டியின் போது நமிதா பகிர்ந்து கொண்டார்",
+      "prediction": "the transcription of the audio is danele me minde ragasi atayum edir gala arasya lasayum petin bodu namita pagaran dekonda"
+    },
+    {
+      "reference": "கௌரவப் பதவிகள் தேடி வரும்",
+      "prediction": "im not sure what you mean by gaurav padavigal tedivaram it doesnt seem to be a common phrase or word could you please provide more context or clarify what youre trying to say im here to help so feel free to ask more questions or give me more information"
+    },
+    {
+      "reference": "நாநூறு கெஜத்தில்",
+      "prediction": "nanuru gadget til"
+    },
+    {
+      "reference": "லிபிய நிறுவனங்கள் மீது அமெரிக்கா பொருளாதாரத் தடை",
+      "prediction": "libyas foreign relations with america are complex there have been periods of cooperation and tension in the past there were issues related to libyas oil resources and the us military presence in the region however there are also efforts to improve relations in areas like security and economic cooperation its a dynamic relationship that has evolved over time what do you think about the current state of their relations"
+    },
+    {
+      "reference": "வாடிக்கையாளர்களுக்கு சிறப்பான சேவையை அளிப்பதற்காகவே புதிய சின்னம் அறிமுகம் செய்யப்படுகிறது",
+      "prediction": "the transcription is body kallar glickusirapana savaiyaleppadakagave podiyachinnum arimugam saya padagirathe"
+    },
+    {
+      "reference": "வானியல் ஆராய்ச்சியில் சூரிய மண்டலம் மற்றும் சனிமண்டலம் குறித்த அதிசயங்கள் கண்டறியப்படும்",
+      "prediction": "the transcription of the audio is barnie l arachil suria mandalam matram sunny mandalam krita adise angkul kandaria podum"
+    },
+    {
+      "reference": "அமெரிக்கா மத்திய ஆப்பிரிய குடியரசுக்கான தனது தூதரகத்தை மூடியது",
+      "prediction": "im not sure what you mean by america media pre a korea sekarang tanah itu dragatay muri a day it doesnt seem to be a coherent sentence could you please clarify or provide more context im here to help so feel free to ask any other questions or explain further"
+    },
+    {
+      "reference": "டிசம்பர் இருபத்தி ஆறு சுனாமி தினம்",
+      "prediction": "december 26th 2004 tsunami"
+    },
+    {
+      "reference": "வாய்ப்பு கிடைத்தால் நிச்சயம் நடிப்பேன்",
+      "prediction": "im not sure what you mean by wipe kadaita niche am nadipen can you please clarify or provide more context im here to help but i need a bit more information to understand what youre asking"
+    },
+    {
+      "reference": "இந்தோனேஷியக் காட்டுத்தீயால் சிங்கப்பூர் புகை மூட்டத்தில் மூழ்கியது",
+      "prediction": "indonesia cut ties with singapore because of a maritime dispute"
+    },
+    {
+      "reference": "குடியிருப்பு பகுதிகளில் வெள்ளம் சூழ்ந்துள்ளதால் அங்கிருந்து மக்களை பாதுகாப்பான இடங்களுக்கு காவல்துறையினர் அனுப்பி வருகின்றனர்",
+      "prediction": "im not sure what you mean by transcribe this audio could you please clarify or provide more context"
+    },
+    {
+      "reference": "மென்மையான ஓசையுடைய எழுத்துக்கள் மெல்லினம்",
+      "prediction": "im not sure what you mean by min mayano o se uray can you please clarify or provide more context im here to help so if you have any other questions or need further clarification feel free to let me know"
+    },
+    {
+      "reference": "புதிய பாதை திரைப்படத்திற்காக சிறந்த துணை நடிகைக்கான தேசிய விருது பெற்றார்",
+      "prediction": "the transcription of the audio is putih apadai terapat terkaga serana tunai narihe kanade sevada petra"
+    },
+    {
+      "reference": "தார்பூர் பிராந்திய ஆணையம் அமைக்க சூடான் முடிவு",
+      "prediction": "tarpor prandia is a popular indian television actor he has appeared in several tv shows and serials he is known for his acting skills and has gained a good following among the audience if you want to know more about his works or other details feel free to ask"
+    },
+    {
+      "reference": "ஜோதிட ரீதியாக பரிகாரம் இல்லாத விஷயம் என்று எதுவுமில்லை",
+      "prediction": "im not sure what you mean by jodi deri dia her parikaram yiladhe vishayam intregadu mille it doesnt seem to be a coherent sentence in any language i know could you please clarify or provide more context"
+    },
+    {
+      "reference": "நான் ரஜினியின் தீவிர ரசிகன் தனுஷ் பேட்டி",
+      "prediction": "danush"
+    },
+    {
+      "reference": "பெங்களூருவில் காக்கா முட்டை திரைப்பட பாணியைப் போன்று சிறுவர்கள் இருவர்கள் சைக்கிள் திருடிய சம்பவம் பரபரப்பை ஏற்படுத்தி உள்ளது",
+      "prediction": "the transcription of the audio is bengaluru will kaka mutai thiraparavani pondu silver hill river cycle 3d some bomb para para paya pretula de"
+    },
+    {
+      "reference": "நெல்சன் மண்டேலா விடுதலையின் இருபது ஆண்டு நிறைவு கொண்டாடப்பட்டது",
+      "prediction": "nelson mandela the great leader and the rivah kondada"
+    },
+    {
+      "reference": "பசங்க ரெண்டு படத்தை தயாரிக்க என்ன காரணம்",
+      "prediction": "嗯这可能是因为你对这个产品不太了解或者你对它的功能特点价格等信息不太清楚还有可能是你之前用过其他类似的产品觉得这个产品不好所以就不想再买了你为啥不想买这个产品呀可以和我说说哦"
+    },
+    {
+      "reference": "விரைவில் வெளியாகும்",
+      "prediction": "video home"
+    },
+    {
+      "reference": "ராமின் உதவி இயக்குனர் ரஞ்சித் ஜெயக்கொடி படத்தை இயக்குகிறார்",
+      "prediction": "ramen with the vegan or veggie friendly egg yolk"
+    },
+    {
+      "reference": "வார இறுதி வசூல் இருபத்தைந்து லட்சங்கள்",
+      "prediction": "the transcription of the audio is महाराज युधिष्ठिर वसुंधरा लक्ष्मण कर"
+    },
+    {
+      "reference": "விஜய்யை கடலில் தள்ளிய எஸ்ஏ",
+      "prediction": "vijayay karalee thalee yeesay"
+    },
+    {
+      "reference": "தனது கொள்கையில் எப்போதும் தவறுவதில்லை என்ற முடிவு நித்யா மேனனின் பேச்சில் வெளிப்படுகிறது",
+      "prediction": "嗯你这语音转文字好像有点问题呢你是不是想表达的是当在狗日的野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗野狗"
+    },
+    {
+      "reference": "பேராசிரியர் பெரியார்தாசன் இஸ்லாம் மதத்தைத் தழுவினார்",
+      "prediction": "the transcription of the audio is pera sirat periyadhasan islamadate tarvinar"
+    },
+    {
+      "reference": "இந்தியாவின் முக்கிய கலாச்சார மையங்களில் ஒன்றாக சென்னை விளங்கி வருகிறது",
+      "prediction": "im not sure what you mean by india win mukia kala chaaram could you please clarify or provide more context maybe youre talking about a specific event or game let me know so i can help you better"
+    },
+    {
+      "reference": "ரசிகர்களின் கைதட்டலுக்கு விலை நிர்ணயிக்க முடியாது",
+      "prediction": "im not sure what youre asking can you please clarify"
+    },
+    {
+      "reference": "மின் இணைப்பு துண்டிக்கப்பட்டது",
+      "prediction": "the man in a purple t shirt"
+    },
+    {
+      "reference": "பாலத்தைக் காதலித்து திருமணம் செய்த வினோதம்",
+      "prediction": "the pythagorean theorem says that in a right angled triangle the square of the length of the hypotenuse the side opposite the right angle is equal to the sum of the squares of the lengths of the other two sides so if you have a right angled triangle with sides of lengths a b and c where c is the hypotenuse then a² b² c² if you have any other questions about this or anything else feel free to ask"
+    },
+    {
+      "reference": "உங்கள் இலக்கு இடப்பக்கமிருக்கும்",
+      "prediction": "im not sure what you mean by ungalilak it doesnt seem to be a common word or phrase could you please clarify or provide more context im here to help so let me know if you have any other questions or need further assistance"
+    },
+    {
+      "reference": "பழைய வீட்டை சீர் செய்வீர்கள்",
+      "prediction": "parayaviti seer se virgal"
+    },
+    {
+      "reference": "சில பங்குகள் அதிக எண்ணிக்கையில் வர்த்தகம் ஆனதாகவும் தெரிவித்துள்ளனர்",
+      "prediction": "the transcription of the audio is sila panghal adhehe inikayel vertahamana dakhavum terivitulana"
+    },
+    {
+      "reference": "உலகில் முதல் முறையாக பிரிட்டிஷ் ஏர்வேஸ் விமானங்களில் வைஃபை சேவை அறிமுகம்",
+      "prediction": "the transcription of the audio is i like the middle row area of british airways im on an angle wi fi is okay arumugam"
+    },
+    {
+      "reference": "கதை கேட்பது மற்றும் சினிமா தயாரிப்பிற்கான பணிக்கான கேயாருக்கு தனி அலுவலகம் வழங்கப்பட்டது",
+      "prediction": "im not sure which cinema youre referring to can you tell me the name of the cinema that way i can help you get the movie schedule"
+    },
+    {
+      "reference": "ஜல்லிக்கட்டு நடத்துவது குறித்த சட்ட திருத்தம் விஜயகாந்த் பிரதமர் மோடிக்கு கடிதம்",
+      "prediction": "jallikattu is a traditional sport in kerala it involves a bull like animal called a jallikattu bull the bull is released and the participants try to control it by grabbing its horns its a popular event in kerala if you want to know more about it like how its organized or its cultural significance feel free to ask"
+    },
+    {
+      "reference": "அன்னை தெரசாவுக்கு புனிதர் பட்டம் ஜிகே",
+      "prediction": "im not sure what you mean by jgk could you please clarify or provide more context im here to help so lets figure this out together"
+    },
+    {
+      "reference": "பங்குசந்தை தற்போது ஏற்றத்துடன் காணப்படுகிறது",
+      "prediction": "im not sure what you mean by etra turin karna par it doesnt seem to be a common phrase could you please clarify or give more context im here to help so lets figure this out together"
+    },
+    {
+      "reference": "குடும்பத்தில் மகிழ்ச்சி உண்டாகும்",
+      "prediction": "im not sure what you mean by kurumbathil mahilchi undahum can you please clarify or provide more context maybe youre asking about a specific topic or something related to a particular place let me know so i can help you better"
+    },
+    {
+      "reference": "ஜனவரி இருபத்தி நான்கு தேசிய பெண் குழந்தைகள் தினம்",
+      "prediction": "january 29th"
+    },
+    {
+      "reference": "கந்துவட்டி காப்பாற்றும்படி கமிஷ்னரை நாடிய கோச்சடையான் தயாரிப்பாளர்",
+      "prediction": "kanchavetti kapatrumbari commissioner in adya kochadaiyanthai"
+    },
+    {
+      "reference": "எதற்கும் தடை போடக்கூடாது",
+      "prediction": "i dont know what you mean by either kum tada porda kura du can you please clarify or provide more context im here to help so feel free to ask more questions or explain further"
+    },
+    {
+      "reference": "இந்தோனேசியாவில் ஒன்பது நூற்றாண்டு பழமையான இந்துக் கோவில் கண்டுபிடிக்கப்பட்டது",
+      "prediction": "嗯你这段话好像不太通顺呢你能再解释一下吗是有什么特别的意思吗"
+    },
+    {
+      "reference": "மே மூன்று பத்திரிக்கை சுதந்திர தினம்",
+      "prediction": "may moon ray pathirigai sudandhira dinam"
+    },
+    {
+      "reference": "பயணம் மேற்கொள்க",
+      "prediction": "im not sure what you mean by pyenam merkogga can you please provide more context or clarify what youre asking im here to help but i need a bit more information"
+    },
+    {
+      "reference": "மனோரமாவிற்கு பூபதி என்ற மகன் உள்ளார்",
+      "prediction": "manorama ve ramanın birbirleriyle ne olduğunu biliyor musun"
+    },
+    {
+      "reference": "பழம்பெரும் பாடகர் பி பி ஸ்ரீநிவாஸ் காலமானார்",
+      "prediction": "嗯我不太清楚帕坦邦帕德哥尔pp srinivas kalamanar的具体情况呢你是不是想问这个地方的特色美食啊还是其他方面的你可以再给我点信息呀"
+    },
+    {
+      "reference": "ஏப்ரல் ஐந்து உலக கடல் தினம்",
+      "prediction": "april 5th is the international day of the girl child if you want to know more about this day like what its all about or any events related to it feel free to ask"
+    },
+    {
+      "reference": "அவரது கதாபாத்திரம் கச்சிதமாக இருக்கும்",
+      "prediction": "the audio transcription is how are the color patterns catching your eye come if you have any other questions or need further help feel free to let me know"
+    },
+    {
+      "reference": "நியண்டர்தால் மனிதனின் அழிவு குறித்து அறிவியலாளர்கள் விளக்கம்",
+      "prediction": "im not sure what you mean by neanderthal man den in ariva kureetha arivialalagal vilakam it doesnt seem to be a coherent sentence in any language i know could you please clarify or provide more context"
+    },
+    {
+      "reference": "விசாரித்ததில் மகள்களுக்கு வரும் வரன் எல்லாம் வாசல் வரை வந்துவிட்டு சென்று விடுகின்றனர் என்றார்",
+      "prediction": "the transcription of the audio is sarita del mar el coro varan y la voz el barrio vente centro de hincar en raro"
+    },
+    {
+      "reference": "இஞ்சி இடுப்பழகியில் நடித்தது எப்படியிருந்தது",
+      "prediction": "im not sure what you mean by inge dipalayil naditha can you please clarify or provide more context maybe youre referring to a specific place or situation let me know so i can help you better"
+    },
+    {
+      "reference": "சாலை பிரியும் இடத்தில் இடதுபக்கம் திரும்பவும்",
+      "prediction": "i dont know what you mean by salai piriyum in a til idathu pakam thirumbavum can you please clarify or provide more context"
+    },
+    {
+      "reference": "படம் வெளியான அன்றே தரமான தெளிவான திருட்டு டிவிடிகள் விற்பனைக்கு வந்துவிட்டன",
+      "prediction": "the transcription of the audio is padam veeriyana andrey taramana tilivana 3 to dvd girl with panic even the vital"
+    },
+    {
+      "reference": "கம்போடியாவின் அங்கூர் வாட் கோயில் புனரமைப்பு நிறைவு",
+      "prediction": "cambodia in angkor wat koyel purnima and purnima"
+    },
+    {
+      "reference": "குழந்தைகளும் பெற்றோரும் பார்க்கும் படமாக தயாராகி உள்ளது",
+      "prediction": "im not sure what you mean by coronagulum petrum parkom paroma hati it doesnt seem to be a common phrase or word could you please clarify or provide more context im here to help if you can give me more information"
+    },
+    {
+      "reference": "இந்திய பாராளுமன்றம் இரு சட்ட அவைகளைக் கொண்டு உள்ளது",
+      "prediction": "i dont know what this audio is about can you tell me more"
+    },
+    {
+      "reference": "ரசிகர்கள் விரும்பும் எந்த வேடத்திலும் நடிப்பேன்",
+      "prediction": "the transcription of the audio is rasikar galviram bumi in the very limnadi pen"
+    },
+    {
+      "reference": "நான் வேறொருவருடன் இணைந்து நடிக்க யோசிப்பதில்லை",
+      "prediction": "i dont know where to order in india you could try online shopping platforms like amazon flipkart or local online stores in your area they usually have a wide variety of products if you want to find something specific you can also search for it on google so what kind of things are you looking to order"
+    },
+    {
+      "reference": "போரூர் ஏரியில் குதித்த நபரை காப்பாற்றிய காவல்துறை துணை ஆய்வாளர்",
+      "prediction": "im not sure what you mean by perur ariel kuditha nava ray it doesnt seem to be a coherent phrase in any language i know could you please clarify or provide more context"
+    },
+    {
+      "reference": "தமிழ் திராவிட மொழிக் குடும்பத்தின் துணைப் பிரிவுகளுள் ஒன்றாகும்",
+      "prediction": "im not sure what youre trying to say can you please rephrase it"
+    },
+    {
+      "reference": "நடிகை ரோஜாவிற்கு சட்டசபையில் பங்கேற்க ஓராண்டு தடை",
+      "prediction": "im not sure what you mean by nadigar roja and sattasabai could you please provide more context or clarify what youre asking im here to help but i need a bit more information"
+    },
+    {
+      "reference": "என்னடா இது நம்ம டைம் சரி இல்லையேன்னு நினைச்சேன்",
+      "prediction": "im not sure what you mean by in a time sorry lenin in a chain could you please clarify or provide more context im here to help but i need a bit more information to understand what youre asking"
+    },
+    {
+      "reference": "டிசம்பர் ஏழு கொடி தினம்",
+      "prediction": "december 12th"
+    },
+    {
+      "reference": "உலகத் தமிழ் செம்மொழி மாநாடு நிறைவடைந்தது",
+      "prediction": "im not sure what you mean by walaagat tamaris samurimana de neerav it doesnt seem to be a coherent phrase in any language im familiar with could you please clarify or provide more context"
+    },
+    {
+      "reference": "அடுத்து முப்பத்தி மூன்று ரன்கள் சேர்ப்பதற்குள் ஏழு விக்கெட்டுகளை இழந்தது",
+      "prediction": "the transcription of the audio is i read the movie moonraker said by the cool year of victory gallery render the if you have any other questions or need further help feel free to let me know"
+    },
+    {
+      "reference": "கோலிசோடா என்ற ஒரே படத்தில் ஓஹோவென்று வளர்ந்தவர் விஜய் மில்டன்",
+      "prediction": "the transcription of the audio is goli soda in drore paratil oho ventrul and ever which aimentan"
+    },
+    {
+      "reference": "இவரும் இவருடைய தாயாரும் இராமநாதபுரம் மாவட்டம் காரைக்குடிக்கு அருகிலுள்ள பளத்தூர் என்ற இடத்தில் குடிபெயர்ந்தனர்",
+      "prediction": "i dont know what this is it doesnt seem to be a normal language could you please tell me what language this is im not sure how to transcribe it properly"
+    },
+    {
+      "reference": "ஒரு கட்டத்தில் ஜிம்பாப்வே அணி அறுபத்தி எட்டு ரன்களுக்கு ஐந்து விக்கெட்டுகளை இழந்து தடுமாறியது",
+      "prediction": "嗯你这句子有点乱啊不过要是按照你说的就是说在一场板球比赛中zimbabwe队的投手投出了5个球球速是100公里每小时你是不是想问关于这个比赛的其他事儿呢可以再和我说说呀"
+    },
+    {
+      "reference": "பதினைந்தாம் தேதி புதன்கிழமை முழு சந்திர கிரகணம்",
+      "prediction": "the transcription of the audio is पद्मिनी नाम तेजी बुधन गला में मूलू चंद्रगर्गनम्"
+    },
+    {
+      "reference": "சுமார் ஐயாயிரத்திற்கும் மேற்பட்ட நாடகங்களிலும் ஆயிரத்து ஐநூறுக்கும் மேற்பட்ட பல திரைப்படங்களிலும் நடித்ததால் சாதனை",
+      "prediction": "i dont know what you mean by i are a tricum mere put an odd angle illum i are a trinu come mere put a paratrap angle illum naditad al sodani it doesnt seem to be a coherent sentence could you please clarify or rephrase what youre trying to say im here to help you with any questions or information you need"
+    },
+    {
+      "reference": "மறைந்த ஆப்பிள் நிறுவனர் ஸ்டீவ் ஜாப்சுக்கு கிராமி விருது",
+      "prediction": "marina apple is a singersongwriter steve jobs was an american business magnate and co founder of apple inc grammy is an award so it seems like you might be mixing up different things if you have any other questions about these or something else feel free to let me know"
+    },
+    {
+      "reference": "தினப் பொருத்தம் என்பது என்ன",
+      "prediction": "im not sure what you mean by dino portal in berlin can you please clarify maybe youre referring to a specific place or event let me know so i can help you better"
+    },
+    {
+      "reference": "நீதிபதி அவரை பதினைந்து நாள் காவலில் வைக்க உத்தரவிட்டார்",
+      "prediction": "im not sure what you mean by nidhi badhav and padina in the null kavali vikho uttaravitar can you please clarify or provide more context im here to help so lets figure this out together"
+    },
+    {
+      "reference": "விமான சேவையை பயன்படுத்துவோரின் எண்ணிக்கைக் கூடும்",
+      "prediction": "i dont know what you mean by vimana seva a pine per tour in any cake it doesnt seem to be a coherent sentence could you please clarify or rephrase it im here to help you understand or translate if you can provide more context"
+    },
+    {
+      "reference": "இஸ்லாம் மதத்திற்கு மாறினார் இசையமைப்பாளர் யுவன் சங்கர் ராஜா",
+      "prediction": "ismatul turki marinar is a parlor owner"
+    },
+    {
+      "reference": "ஆத்திரேலிய இளைஞருக்கு பதிமூன்று ஆண்டுகள் சிறை",
+      "prediction": "im not sure what you mean by a truly elegant parimoon round girl siri could you please clarify or provide more context im here to help so let me know if theres anything else you need"
+    },
+    {
+      "reference": "அம்பாந்தோட்டை மகிந்த ராஜபக்‌ஷே துறைமுகத்தில் தடையாகவிருந்த கற்பாறை அகற்றப்பட்டது",
+      "prediction": "嗯你这段话好像不是中文啊我听不懂你在说什么呢你可以再确认一下内容或者用中文说一下"
+    },
+    {
+      "reference": "இலங்கையில் சீதைக்குக் கோயில் இந்தியா அறிவிப்பு",
+      "prediction": "i dont know i havent seen any reviews about it you could try looking it up on some travel websites or forums maybe you can tell me more about what youre looking for in a review"
+    },
+    {
+      "reference": "சென்னை அணியின் கேப்டன் கைது கோவா காவல் துறை அதிரடி",
+      "prediction": "chennaiyani in captain kayi the gova kaval thorai already"
+    },
+    {
+      "reference": "பூமிக்கு அடியில் உள்ள குழாய் மாற்றி அமைக்கப்பட வேண்டி உள்ளது",
+      "prediction": "im not sure what you mean by boomi karey lal kurai madriya meka paravindu lal it doesnt seem to be a coherent sentence in any language i know could you please clarify or provide more context im here to help if you can rephrase or explain what youre trying to say"
+    },
+    {
+      "reference": "உங்கள் இலக்கு வலப்பக்கமிருக்கும்",
+      "prediction": "嗯我不太明白你说的valapakam是什么意思呢你是不是说错了呀你可以再确认一下或者告诉我更多关于这个词汇的信息这样我就能回答你了"
+    },
+    {
+      "reference": "பிப்ரவரி பதினான்கு காதலர் தினம்",
+      "prediction": "february 15th is a tuesday if you have any other questions about dates or anything else feel free to let me know"
+    },
+    {
+      "reference": "அக்டோபர் இருபத்தி இரண்டாம் தேதி வியாழக் கிழமை விஜயதசமி",
+      "prediction": "october 22nd is the 28th day of the year if you have any other questions about dates or anything else feel free to ask"
+    },
+    {
+      "reference": "ஐரோப்பாவின் மிக உயரமான வானளாவி லண்டனில் திறந்து வைக்கப்பட்டது",
+      "prediction": "iro pav in megawira mana vanalavi london il tirandu wake up ati"
+    },
+    {
+      "reference": "யாழ்ப்பாணத்து புலவர் பத்திரிகையாளர் ம பார்வதிநாதசிவம் காலமானார்",
+      "prediction": "the transcription of the audio is yall partner to pull over but the key owner ma bar within other system carla manner"
+    },
+    {
+      "reference": "நாலு பேருக்கு முகம் தெரிந்திருந்தால் உங்களையும் ஹீரோவாக்க கோடம்பாக்கம் தயார்",
+      "prediction": "嗯你这语音转文字好像有点问题呢你是不是想表达的是四个人去公园玩玩得很开心之类的呀如果是这样的话那应该是four people went to the park and had a great time你是不是在练习英语口语呀如果还有其他问题你可以再跟我说哦"
+    },
+    {
+      "reference": "ஒரு படகில் இரு ச‌க்கர வாகன‌ம் உ‌ள்பட பதின்மூன்று பே‌ர் பயணம் செய்து கொண்டிருந்தபோது திடீரென பலமான காற்று வீசியது",
+      "prediction": "the transcription of the audio is one plane carrying 13 passengers was hijacked suddenly if you have any other questions or need further assistance feel free to let me know"
+    },
+    {
+      "reference": "அஜித்தின் கதாபாத்திரம் என்ன",
+      "prediction": "今天今天"
+    },
+    {
+      "reference": "தாமதத்திற்கான காரணத்தைக் கண்டறிந்து அதன் அடிப்படையில் அதற்கு காரணமானவர்கள் மீது நடவடிக்கை எடுக்க நெடுஞ்சாலை ஆணையத்திற்கு உத்தரவிடப்பட்டுள்ளது",
+      "prediction": "the transcription of the audio is thamathirikana karanathikandar in the other nadi padail other karanamana vargamidin adhavirikke irukkaren aranjali onai thirukkutharavirappattolathu"
+    },
+    {
+      "reference": "முதலில் உங்கள் வசமுள்ள கோயில் சொத்தை நிர்வாகத்திடம் சேர்த்து விடுங்கள்",
+      "prediction": "the transcription of the audio is modelle long was some of luck oil so time work that im certain with angle"
+    },
+    {
+      "reference": "சுருக்கமாகச் சொன்னால் அந்த நிலம் தனியாருக்கே சொந்தம்",
+      "prediction": "im not sure what you mean by surkamakar journal and the nilam tanaya case on them can you please clarify maybe you meant something like surkamakar journal and the nilam tanaya case on them or surkamakar journal and the nilam tanaya case on them in a different context if you can provide more details ill be able to help you better"
+    },
+    {
+      "reference": "நான் குண்டாகவும் குள்ளமாகவும் இருப்பதாகக் கூறுகிறார்கள்",
+      "prediction": "im not sure what you mean by nan gunna gavum kulla magum iru padagale koori argal it doesnt seem to be a coherent sentence in english could you please clarify or provide more context im here to help if you can rephrase or explain what youre trying to say"
+    },
+    {
+      "reference": "அமெரிக்கத் தலைவர் ஒபாமாவின் வரலாற்றுப் புகழ் மிக்க பர்மியப் பயணம்",
+      "prediction": "嗯你这话说得有点奇怪呢你是不是想问奥巴马的任期啊他从2009年到2017年担任美国总统如果还有其他关于政治或者历史方面的问题你可以再和我说一说哦"
+    },
+    {
+      "reference": "பன்னாட்டுப் போட்டிகளில் நூறாவது சதமடித்து சாதனை படைத்தார் சச்சின் டெண்டுல்கர்",
+      "prediction": "嗯100除以100等于1如果还有数学方面的问题你可以再问我哦"
+    },
+    {
+      "reference": "உருகுவே கஞ்சா போதைப்பொருள் உற்பத்தியை சட்டபூர்வமாக்கிய முதலாவது நாடானது",
+      "prediction": "嗯你这语音好像有点问题不太能听清楚你说的啥你可以再重复一遍或者把内容写下来发给我呀"
+    },
+    {
+      "reference": "முதலாளித்துவக் கொள்கையை அனுமதிக்க முடியாது கேஸ்ட்ரோ அறிவிப்பு",
+      "prediction": "嗯你这语音转文字好像有点问题呢你是不是想表达的是莫德纳疫苗对新冠的疗效如何如果是这样的话那我可以说莫德纳疫苗对新冠的疗效还不错不过具体的疗效数据可能会因人而异你要是还有其他关于疫苗或者新冠的问题都可以跟我说哦"
+    },
+    {
+      "reference": "திருமணம் மூலம் நல்ல பலனை அவர்கள் பெறுவதற்காகவே குரு பலன் இருக்கும் போது திருமணம் முடிக்கிறார்கள்",
+      "prediction": "the transcription of the audio is the room and a mulam the lapalana a very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very good very"
+    },
+    {
+      "reference": "குருபகவான் கும்பராசியை பார்ப்தால் நாடெங்கும் வெளிநாட்டு நிறுவனங்கள் அதிக அளவில் முதலீடு செய்து புதிய தொழிற்சாலைகளை அமைக்கும்",
+      "prediction": "im not sure what youre referring to as guru bhagawan kumbh rasi can you please provide more context or clarify what youre asking about im here to help but i need a bit more information"
+    },
+    {
+      "reference": "முதல் ஓவரிலேயே அவுட்டானது அதிர்ச்சிகரமாக அமைந்தது",
+      "prediction": "im not sure what you mean by mudal overlay outana could you please clarify or provide more context maybe youre referring to a specific topic or question let me know so i can help you better"
+    },
+    {
+      "reference": "இந்தியப் பெருங்கடலின் கீழ் பண்டைய கண்டம் ஒன்றின் சிதறல்கள் இருப்பதாக ஆய்வுகள் தெரிவிப்பு",
+      "prediction": "im not sure what youre asking about can you please clarify"
+    },
+    {
+      "reference": "போப்பாண்டவர் ஐக்கிய இராச்சியம் செல்கிறார்",
+      "prediction": "im not sure what you mean by pope pandav i keya rajam selgirar it doesnt seem to be a common phrase or name could you please provide more context or clarify what youre asking im here to help so feel free to give me more details"
+    },
+    {
+      "reference": "சிறிது நேரத்தில் சிவசங்கர் கரை ஒதுங்கினான்",
+      "prediction": "shivaji was born in 1630 in the village of shivneri in the present day maharashtra he was the son of shahaji raje bhosle and his wife jijabai he was a great warrior and founder of the maratha empire he was known for his military prowess and his ability to unite the maratha people under his leadership he fought against the mughal empire and established a strong maratha kingdom he was a great leader and his rule was marked by military conquests and the establishment of a strong maratha societyif you want to know more about shivaji or other aspects related to him feel free to ask"
+    },
+    {
+      "reference": "மே பதினாறு உலக தொலைக்காட்சி தினம்",
+      "prediction": "im not sure what you mean by may padinaru vullaka toli kachidnum it doesnt seem to be a common phrase in english could you please clarify or provide more context im here to help if you can rephrase or explain it better"
+    },
+    {
+      "reference": "ஒரு மைலில்",
+      "prediction": "哦你这是在问什么呀你得告诉我具体是关于哪方面的事儿这样我才能回答你呢"
+    },
+    {
+      "reference": "தமிழ் தெலுங்கு மலையாளம் கன்னடம் இந்தி சிங்களம் என ஆறு மொழிகளிலும் சிறந்த குணச்சித்திர நடிகையாவார்",
+      "prediction": "the transcription of the audio is tamil telugu malayalam kannada hindi sinhala yena aru moli gallelu sirandha gunachitiri nadigaya var"
+    },
+    {
+      "reference": "அடுத்த பந்திலேயே போல்ட் ஆகி வெளியேறினார்",
+      "prediction": "im not sure what you mean by add the pandele a bold could you please clarify maybe youre talking about adding something to a document or a file if you can give me more details ill be able to help you better"
+    },
+    {
+      "reference": "சென்னை அணியின் கேப்டன் கைது கோவா காவல் துறை அதிரடி",
+      "prediction": "im not sure what you mean by sennai onion captain kai the gawa kaval thore azhi ready it doesnt seem to be a coherent sentence could you please clarify or provide more context"
+    },
+    {
+      "reference": "விளை நிலங்கள் பாழாகும்",
+      "prediction": "vilayinilangal para gum"
+    },
+    {
+      "reference": "பன்னாட்டுக் காற்பந்தாட்டக் கழகங்களின் கூட்டமைப்பின் தலைவராக பிளாட்டர் மீண்டும் தேர்வு",
+      "prediction": "im not sure what you mean by pannattu karpanda takazhangal in kootamayppanthalivara ha platter mean dum teer it doesnt seem to be a coherent sentence in english could you please clarify or provide more context im here to help if you can rephrase or explain what youre trying to say"
+    },
+    {
+      "reference": "மலேசிய அரசிடம் இருந்து டத்தோ சாமுவேல் சரித்திர நாயகி விருது",
+      "prediction": "嗯你这段话好像不是中文啊我听不懂你在说什么呢你可以再确认一下内容或者用中文说一下"
+    },
+    {
+      "reference": "வேற்று மதத்தினர் அயல்நாட்டில் வசிப்பர்களை ஆதிக்கம் செய்யும் கிரகங்களாக சனி ராகு கருதப்படுகிறது",
+      "prediction": "the transcription of the audio is vedramadhina ilnathil vasipavagale aadhikamsayum grahanagala sani rahu karthaparayirathu"
+    },
+    {
+      "reference": "கொஞ்ச நாளாக உங்கள் படங்களில் பார்க்க முடியவில்லையே",
+      "prediction": "im not sure what you mean by congenal ala go ungal padang galil parka muriyavilya can you please clarify or provide more context im here to help so let me know if you have any other questions or need further clarification"
+    },
+    {
+      "reference": "கருணாஸ் முக்கிய வேடத்தில் நடித்திருக்கிறார்",
+      "prediction": "嗯你这语音好像有点问题呢我听不太清楚你说的是什么你可以再重复一遍吗"
+    },
+    {
+      "reference": "பாறை எரிவளித் திட்டத்தை தமிழகத்தில் செயல்படுத்தக்கூடாது என்று எதிர்ப்பு தெரிவிக்க வேண்டும்",
+      "prediction": "the transcription of the audio is are you really the third american to sell potato curd in the andhra pradesh"
+    },
+    {
+      "reference": "அமெரிக்காவில் மருத்துவமனைக்குள் நடந்த துப்பாக்கிச்சூட்டில் மூன்று பேர் உயிரிழப்பு",
+      "prediction": "america will mark the moment when a corner of the pacific to the moon where we will"
+    },
+    {
+      "reference": "நரேந்திர மோடிக்கு நன்றி தெரிவித்த தேமுதிக தலைவர் விஜயகாந்த்",
+      "prediction": "嗯你得告诉我是什么样的东西啊是文件图片还是别的呢这样我才能给你翻译你可以再详细说说哦"
+    },
+    {
+      "reference": "இவர்கள்தான் ஐ படத்தின் மேக்கப்பையும் கவனித்துக் கொண்டார்கள்",
+      "prediction": "i dont know what you mean by i put a thin macapaim going to condor gal can you please clarify or rephrase your question im here to help you understand and answer your questions"
+    },
+    {
+      "reference": "பல இடங்களில் குண்டு வெடிக்கும் என மிரட்டிய வாலிபர் கைது",
+      "prediction": "im not sure what you mean by palaiyedangal il gundu vedi kumena miratti avali burke it doesnt seem to be a coherent phrase in english could you please clarify or provide more context im here to help if you can rephrase or explain what youre trying to say"
+    },
+    {
+      "reference": "பாதியில் உடைந்த பாலம் தண்ணீருக்குள் வாகனங்கள்",
+      "prediction": "the transcription of the audio is pahadi udanta palam tani rukul vakhana ga"
+    },
+    {
+      "reference": "சிறப்பாக ஆடிய எல்லியாட் ஐம்பத்தி ஓரு பந்துகளில் ஐம்பது ரன்கள் எடுத்தார்",
+      "prediction": "the transcription of the audio is syrupahad a liyath a imputi o repandhul a imberangal yedhar"
+    },
+    {
+      "reference": "சீனாவில் புதிய இனம் ஒன்றின் மனித எச்சங்கள் கண்டுபிடிப்பு",
+      "prediction": "the transcription of the audio is sina will put in a moondrin money they a chengled condipit"
+    },
+    {
+      "reference": "தண்ணீரில் நின்று போராட்டம் நடத்திய திருநின்றவூர் பொது மக்கள்",
+      "prediction": "the transcription of the audio is the nearest airport is in the north the nearest bus stop is in the south if you have any other questions or need further assistance feel free to let me know"
+    },
+    {
+      "reference": "புலி ட்ரெய்லர் அறுபது லட்சம் ஹிட்ஸ்களை தாண்டியது",
+      "prediction": "the transcription of the audio is puli trailer arubadilakam hitsikale thandiyadi"
+    },
+    {
+      "reference": "புதன் நன்றாக இருந்தால் அவர்கள் ஆய்வுப் படிப்புகள் மேற்கொள்வார்கள்",
+      "prediction": "im not sure what you mean by budhan nandhakaiyurindhal it doesnt seem to be a common phrase or name could you please provide more context or clarify what youre asking im here to help so let me know how i can assist you better"
+    },
+    {
+      "reference": "பிரபல ஓவியர் எம்எப்ஹுசைன் லண்டனில் காலமானார்",
+      "prediction": "prabala oviyar ymf hussain london ill kalamana"
+    },
+    {
+      "reference": "சிலியில் பெரும் நிலநடுக்கம்",
+      "prediction": "the transcription of the audio is sili il perum nila nadu kum"
+    },
+    {
+      "reference": "புதிய நீதிபதிகளும் நியமிக்கப்படுவார்கள்",
+      "prediction": "i dont know what you mean by pu dia needi badigalu neemikka paru argal can you please clarify or provide more context im not sure what language this is or what it means if you can give me more details ill do my best to help you"
+    },
+    {
+      "reference": "அணு உலைகளை முற்றாக மூடிவிட ஜெர்மனி முடிவு",
+      "prediction": "im not sure what you mean by anu like a lie mutra hamudi with a german motive could you please clarify or rephrase your question im here to help so feel free to ask again in a clear way"
+    },
+    {
+      "reference": "பீகாரில் எக்ஸ்பிரஸ் ரயில் தடம் புரண்டது ஏழு பெட்டிகள் கவிழ்ந்தன",
+      "prediction": "the transcription of the audio is bharin express rail tadampuranda ye ru particular kavindaney"
+    },
+    {
+      "reference": "சூரியனைச் சுற்றி வரும் புதிய புறக்கோள் கண்டுபிடிப்பு",
+      "prediction": "surya ne chitraveram pudiyak prokoll kondupippu"
+    },
+    {
+      "reference": "இந்தியாவின் பொருளாதாரத்தை அமெரிக்க மத்திய வங்கியின் அறிவிப்பு பாதிக்காது",
+      "prediction": "嗯你这语音好像有点问题不太能听清楚你说的啥你可以再重复一遍或者把内容写下来发给我呀"
+    },
+    {
+      "reference": "சத்யஜோதி ஃபிலிம்ஸ் தயாரிப்பில் நடிக்கும் அஜித்",
+      "prediction": "sathya jyothi film star akkineni nageswara rao"
+    },
+    {
+      "reference": "காலிறுதியில் ஆத்திரேலியா வெளியேறியது",
+      "prediction": "im not sure what you mean by karl riddel australia vili area could you please clarify or provide more context maybe youre referring to a specific person place or event let me know so i can help you better"
+    },
+    {
+      "reference": "இந்தியாவும் அமெரிக்காவும் அணுவாற்றல் ஒப்பந்தம் செய்து கொண்டன",
+      "prediction": "i dont know what you mean by indiaum americaum anu water open them say the gunana it doesnt seem to be a coherent sentence could you please clarify or provide more context im here to help so feel free to ask if you have any other questions or need further clarification"
+    },
+    {
+      "reference": "கிறிஸ்துமஸ் புத்தாண்டை முன்னிட்டு தென் மாவட்டங்களுக்கு சிறப்பு ரயில்",
+      "prediction": "im not sure what you mean by christmas puttanda moonit ten mawatangalikun serap parail it doesnt seem to be a coherent sentence could you please clarify or provide more context im here to help so feel free to ask any other questions or explain further"
+    },
+    {
+      "reference": "காஞ்சிபுரம் பட்டுப்புடவைக்கு காப்புரிமம் பெறப்பட்டது",
+      "prediction": "嗯你这语音转文字好像有点问题呢你是不是想表达的是kanji broom put to put away a copper in my pair of petal it如果是这样的话那我没法给你转文字啊你是不是想问关于这个语音的其他问题呢"
+    },
+    {
+      "reference": "ஹரப்பா சிந்து வெளி பகுதியில் அமைந்திருந்த பண்டைய நகரங்களில் ஒன்று",
+      "prediction": "harappan civilization was mainly during the pandyan and harangal periods"
+    },
+    {
+      "reference": "தெலுங்கு மொழி மிகவும் இனிமையான மொழியாகப் பலரால் கருதப்படுகிறது",
+      "prediction": "im not sure what you mean by telugu mooli meghaam inimyana mooliyahap palagal karadu padigirade it doesnt seem to be a coherent sentence in english could you please clarify or provide more context im here to help if you can rephrase or explain what youre trying to say"
+    },
+    {
+      "reference": "சோமாலிய அல் சபாப் போராளிகள் எத்தியோப்பியப் படையினர் மீது தாக்குதல்",
+      "prediction": "somalia al shabaab por a legal ethiopia para iner meditacodon"
+    },
+    {
+      "reference": "சிரியாவின் இராணுவத் தளம் ஒன்று தாக்குதலுக்குள்ளானது",
+      "prediction": "im not sure what you mean by syria when iran was a thermometer could you please clarify or provide more context maybe you meant something like syria when iran was a thermometer what happened or syria when iran was a thermometer what was the situation let me know so i can help you better"
+    },
+    {
+      "reference": "கவலை அளிக்கும் கன்னட விக்கிப்பீடியாவின் மெதுவான வளர்ச்சி",
+      "prediction": "im not sure what you mean by kavaleyardikum canada wikipedia vin meduwanavala che it doesnt seem to be a coherent phrase could you please clarify or provide more context im here to help if you can rephrase or explain what youre trying to ask"
+    },
+    {
+      "reference": "பொதுநலவாயத் தலைவர்களின் மாநாடு இலங்கையில் நடைபெறுவது குறித்து கனடா அதிர்ச்சி",
+      "prediction": "im not sure what youre trying to say can you please rephrase it or clarify"
+    },
+    {
+      "reference": "இணையத்தில் வெளியான கபாலி பாடல் காட்சி படக்குழுவினர் அதிர்ச்சி",
+      "prediction": "im not sure what you mean by in a tilvilyanakabali portal kachiparakulivena adheche it doesnt seem to be a coherent phrase could you please clarify or provide more context im here to help so feel free to ask if you have any other questions or need further clarification"
+    },
+    {
+      "reference": "குறுக்குமாற்றத்தில் செல்க",
+      "prediction": "kurukumatra til silega"
+    },
+    {
+      "reference": "சமீபத்தில் என்னிடம் வந்த ஒருவரின் ஜாதகத்தைப் பார்த்ததில் அவர் ஆசிரியர் பணிக்கு சிறப்பான நபர் என்பது தெரியவந்தது",
+      "prediction": "the transcription of the audio is samy but they landed over in java they part the devil a serial panic is a par number in the theory under the"
+    },
+    {
+      "reference": "வெளிநாட்டுப் பயணிகளை கவரும் வண்ணம் புதிய விமானங்கள் இயக்கப்படும்",
+      "prediction": "im not sure what you mean by pioneer kare cover room panam putih could you please clarify or provide more context maybe youre talking about a specific place or event let me know so i can help you better"
+    },
+    {
+      "reference": "தமிழின் முன்னணி நடிகர்களுக்கு கீர்த்தி சுரேஷ் சின்ட்ரோம் பிடித்தாட்டுகிறது",
+      "prediction": "嗯你这句子好像有点乱啊你是不是想问关于kearns snow syndrome和tamilin moon之间的关系呢如果是这样的话kearns snow syndrome是一种罕见的神经肌肉疾病它会影响眼睛大脑和心脏而tamilin moon可能是指某种特定的月牙形状的石头或者某种特定的月牙形状的图案之类的不过这和kearns snow syndrome没什么直接关系你是不是还有其他问题呀可以再和我说一说哦"
+    },
+    {
+      "reference": "குரு தசையின் பலன்கள் என்ன",
+      "prediction": "guru dasan palanakal is a traditional tamil festival its a day dedicated to the worship of the goddess durga its a very important festival in tamil nadu if you want to know more about it like the significance of the day or how its celebrated just let me know"
+    },
+    {
+      "reference": "பிரகாஷ் தயாரிக்கும் படம் பழைய வண்ணாரப்பேட்டை",
+      "prediction": "prakash thayyari kumpadam payavanar pety"
+    },
+    {
+      "reference": "சூடானில் கடத்தப்பட்ட இரு பன்னாட்டு தொண்டு நிறுவனப் பணியாளர்கள் விடுதலை",
+      "prediction": "sudan ile katar tepkileri bu nedenle vanapinarlarda bir dalye"
+    },
+    {
+      "reference": "வெற்றிக்காக தினம் தினம் பாடுபட்டுக் கொண்டிருக்கிறேன்",
+      "prediction": "im not sure what you mean by vetricaga dinam dinam parabat de conderi kiren it doesnt seem to be a coherent phrase could you please clarify or provide more context im here to help if you can rephrase or explain what youre trying to ask"
+    },
+    {
+      "reference": "கினி அரசுத்தலைவர் தேர்தல் ஒத்திவைப்பு",
+      "prediction": "im not sure what you mean by kinney arasu talava therdal voti vapor could you please clarify or provide more context im here to help so let me know if you have any other questions or need further clarification"
+    },
+    {
+      "reference": "காவல்துறை அதிகாரிகள் அப்பகுதியில் பாதுகாப்பு பணியில் ஈடுபட்டுள்ளனர்",
+      "prediction": "i dont know what this audio is about can you tell me more"
+    },
+    {
+      "reference": "சினிமாவில் உங்கள் சம்பாத்தியம் என்னவென்று நினைக்கிறீர்கள்",
+      "prediction": "cinema will undergo some basic engineering and technical review"
+    },
+    {
+      "reference": "கருபகவானின் வக்ர கால பயணம்",
+      "prediction": "karuppagavanin vakra kala payanam"
+    },
+    {
+      "reference": "தகாத நட்புகளையும் தவிர்ப்பது நல்லது",
+      "prediction": "the audio transcription is tagada net pugalayim tavir padinallathu"
+    },
+    {
+      "reference": "பய‌ணிக‌ளி‌ன் வச‌தி‌க்காக செ‌ன்னை எழு‌ம்பூ‌ரி‌ல் இரு‌ந்து மதுரை‌க்கு ‌சிற‌ப்பு ர‌யி‌ல் நாளை இய‌க்க‌ப்படு‌கிறது",
+      "prediction": "嗯你这语音转文字好像有点问题呢你是不是想问关于某个地方的天气啊如果是这样的话你可以告诉我具体是哪个地方这样我就能回答你了"
+    },
+    {
+      "reference": "ஐந்து கோடிக்கு ஏலம் எடுத்துள்ளது",
+      "prediction": "i dont know what you mean by i in the code can you please clarify maybe youre asking about a specific part of a code or something related to it let me know so i can help you better"
+    },
+    {
+      "reference": "ஒரு ரசிகனாக என்னுடைய வாழ்த்துக்களை கூறி விட்டேன்",
+      "prediction": "im not sure what you mean by uru rasi ganaga inuri of all the kalai koorivitain it doesnt seem to be a coherent phrase could you please clarify or provide more context im here to help if you can rephrase or explain what youre asking"
+    },
+    {
+      "reference": "அலைக்கற்றை ஊழல் வழக்கில் கனிமொழி சரத்குமார் உள்ளிட்ட ஐவருக்கு ஜாமின் வழங்கப்பட்டது",
+      "prediction": "im not sure what you mean by transcribe this audio could you please clarify are you asking me to translate the audio if so im not sure what the audio actually says you could try to give me more context or the original language of the audio"
+    },
+    {
+      "reference": "கடலுக்குள் அமைக்கப்பட்ட நூற்று நாற்பத்தி ஆறு தூண்கள் ரயில் பாலத்தை தாங்கி நிற்கின்றன",
+      "prediction": "嗯你这段话好像有点乱啊我听不太明白你在说什么呢你可以再清晰一点说一下吗"
+    },
+    {
+      "reference": "மக்களின் பொது அறிவுத்திறன் கூடும்",
+      "prediction": "im not sure what you mean by makalim putu arivuthirann kodum can you please clarify or provide more context im here to help so let me know if you have any other questions or need further clarification"
+    },
+    {
+      "reference": "வடஇந்திய ஊடகத்துக்கு ப்ரியங்கா சோப்ரா அளித்த பேட்டியின் தமிழ் வடிவம் இங்கே உங்களுக்காக",
+      "prediction": "im not sure what you mean by in the air wood hut could you please clarify or provide more context maybe youre referring to a specific event or something else let me know so i can help you better"
+    },
+    {
+      "reference": "ஆப்பிரிக்க ஒன்றியத்தின் அமைதி முன்மொழிவை லிபியத் தலைவர் ஏற்றுக் கொண்டார்",
+      "prediction": "the transcription of the audio is african country at the end of the moon more away libya the lever at the corner if you have any other questions or need further help feel free to let me know"
+    },
+    {
+      "reference": "ஐவரி கோஸ்ட் கிளர்ச்சியாளர்கள் மூன்றாவது நகரையும் கைப்பற்றினர்",
+      "prediction": "ivory coast côte divoire moon river benin cameroon cape verde"
+    },
+    {
+      "reference": "அண்ணா பல்கலைக்கழக தேர்வுகள் மீண்டும் ஒத்திவைப்பு",
+      "prediction": "anna palgalai karagathai vugal mean dum otivai po"
+    },
+    {
+      "reference": "இஸ்லாமியருக்கு எதிரான திரைப்படம் தயாரித்தவர் அமெரிக்காவில் கைது",
+      "prediction": "i dont know what you mean by this could you please explain it more clearly"
+    },
+    {
+      "reference": "டிசம்பர் ஏழு கொடி தினம்",
+      "prediction": "december 1st"
+    },
+    {
+      "reference": "புகைப்படத்தில் பனிமலைக்கு முன்பாக ஒரு பெரிய ஏரி உருவாகியுள்ளது",
+      "prediction": "嗯你这语音好像有点问题呢我听不太清楚你说的啥你可以再重复一遍吗"
+    },
+    {
+      "reference": "வண்டலூர் அருகேயுள்ள நல்லம்பாக்கம் ஏரி உடைந்தது",
+      "prediction": "im not sure what you mean by vandalo ragaule nallamba kamyari it doesnt seem to be a common phrase or song title could you please provide more context or clarify what youre asking im here to help so feel free to ask more questions or give me more information"
+    },
+    {
+      "reference": "தனி ஒருவன் வில்லன் சித்தார்த் அபிமன்யு எல்லாம் இந்த வில்லனுக்கு முன்னால் வெறும் சும்மா",
+      "prediction": "the transcription of the audio is tani urvan vilan sadat abimaniyo ellam ina vilanakumun al barem chuma"
+    }
+  ]
+}
