@@ -22,8 +22,8 @@ set -e
 # =============================================================================
 
 # Defaults (can be overridden by environment variables)
-MAX_SAMPLES="${MAX_SAMPLES:-None}" # None, 10, 100, 1000, etc.
-OUTPUT_DIR="${OUTPUT_DIR:-results/test}"
+MAX_SAMPLES="${MAX_SAMPLES:-10}" # None, 10, 100, 1000, etc.
+OUTPUT_DIR="${OUTPUT_DIR:-results/benchmarks}"
 CLI="python -m asr_evalkit"
 
 # Model configurations: "evaluator|model_id|batch_size|extra_args"
@@ -31,7 +31,7 @@ CLI="python -m asr_evalkit"
 # --- HuggingFace Models ---
 #    --use-fp16           : Use mixed precision for HF models.
 #    --use-flash-attention: Speed up HF inference (if supported/installed).
-# Example: ["meralion"]="meralion|MERaLiON/MERaLiON-2-10B-ASR|8|--use-fp16 --use-flash-attention"
+# Example: ["meralion"]="meralion|MERaLiON/MERaLiON-2-10B-ASR|8|--use-fp16 --revision #your_revision"
 #
 # --- vLLM Models ---
 #    No extra args needed, memory utilization managed internally.
@@ -42,19 +42,17 @@ CLI="python -m asr_evalkit"
 # Example: ["parakeet"]="parakeet|nvidia/parakeet-tdt-0.6b-v3|16|"
 #
 declare -A MODELS=(
-    # ["whisper"]="whisper|openai/whisper-large-v3-turbo|16|"
+    ["whisper"]="whisper|openai/whisper-large-v3-turbo|16|"
     # ["meralion"]="meralion|MERaLiON/MERaLiON-2-10B-ASR|1|--use-fp16"
     # ["qwen3_asr_0.6b"]="qwen3_asr|Qwen/Qwen3-ASR-0.6B|16|"
     # ["qwen3_asr_1.7b"]="qwen3_asr|Qwen/Qwen3-ASR-1.7B|16|"
-    # ["qwen3_asr_15k"]="qwen3_asr|models/polyglot-lion-15000steps|16|"
-    # ["qwen3_asr_24k"]="qwen3_asr|models/polyglot-lion-24000steps|16|"
-    # ["polyglot_lion_1.7b"]="qwen3_asr|quyanh/polyglot-lion-1.7b|16|--revision 535724b8ade1fd3bf49363d673825b861fcb60b0"
-    ["polyglot_lion_0.6b"]="qwen3_asr|quyanh/polyglot-lion-0.6b|16|--revision 9a2d42b30aa2e213d990556bae53ecab246f570a"
-    # ["parakeet"]="parakeet|nvidia/parakeet-tdt-0.6b-v3|16|"
+    # ["polyglot_lion_1.7b"]="qwen3_asr|knoveleng/polyglot-lion-1.7b|16|"
+    # ["polyglot_lion_0.6b"]="qwen3_asr|knoveleng/polyglot-lion-0.6b|16|"
+    # # ["parakeet"]="parakeet|nvidia/parakeet-tdt-0.6b-v3|16|"
     # ["qwen_omni_7b"]="qwen_omni|Qwen/Qwen2.5-Omni-7B|1|--use-fp16"
     # ["qwen_omni_3b"]="qwen_omni|Qwen/Qwen2.5-Omni-3B|1|--use-fp16"
     # ["seallm"]="seallm_audio|SeaLLMs/SeaLLMs-Audio-7B|1|--use-fp16"
-    # ["phi4"]="phi4|microsoft/Phi-4-multimodal-instruct|1|"
+    # # ["phi4"]="phi4|microsoft/Phi-4-multimodal-instruct|1|"
 )
 
 # Benchmark datasets: "name|dataset_id|config|split|audio_col|text_col"
@@ -67,34 +65,43 @@ declare -A MODELS=(
 #   to the CLI command in run_evaluation(). The dataset_id should be the path to the manifest.
 #   Example: "NeMo Data|/path/to/manifest.jsonl|||audio_filepath|text"
 #
-# DATASET_SOURCE="huggingface"
-# BENCHMARKS=(
-#     "cv_mandarin|knoveleng/zh-CN|default|test|audio|sentence"
-#     "Malaysian|knoveleng/ms|default|test|audio|transcription"
-#     "Tamil (CommonVoice)|knoveleng/ta|default|test|audio|sentence"
-#     "librispeech_english|openslr/librispeech_asr|clean|test|audio|text"
-#     "Singapore English (NSC)|knoveleng/sing|default|test|context|answer"
-# )
-DATASET_SOURCE="nemo"
+DATASET_SOURCE="huggingface"
 BENCHMARKS=(
-    # Mandarin
-    "cv_mandarin|../dataset/knoveleng__zh-CN/test/knoveleng_zh_CN_test_asr.json|||audio|text"
-    "aishell1_mandarin|../dataset/knoveleng__aishell1-mandarin/test/knoveleng_aishell1_mandarin_test_asr.json|||audio|text"
-    # "aishell3_mandarin|../dataset/knoveleng__aishell3-mandarin/test/knoveleng_aishell3_mandarin_test_asr.json|||audio|text"
-    "fleurs_mandarin|../dataset/knoveleng__fleurs-mandarin/test/knoveleng_fleurs_mandarin_test_asr.json|||audio|text"
-    # # Tamil
-    # "fleurs_tamil|../dataset/knoveleng__fleurs-tamil/test/knoveleng_fleurs_tamil_test_asr.json|||audio|text"
-    # "slr127_tamil|../dataset/knoveleng__slr127-tamil/test/knoveleng_slr127_tamil_test_asr.json|||audio|text"
-    # "slr65_tamil|../dataset/knoveleng__slr65-tamil/test/knoveleng_slr65_tamil_test_asr.json|||audio|text"
-    # "cv_tamil|../dataset/knoveleng__ta/test/knoveleng_ta_test_asr.json|||audio|text"
-    # # Malay
-    # "mesolitica_malaysian|../dataset/knoveleng__ms/test/knoveleng_ms_test_asr.json|||audio|text"
-    # "fleurs_malay|../dataset/knoveleng__fleurs-malay/test/knoveleng_fleurs_malay_test_asr.json|||audio|text"
-    # Singlish
-    "nsc_singlish|../dataset/knoveleng__sing/test/knoveleng_sing_test_asr.json|||audio|text"
-    # English
-    "librispeech_english|../dataset/knoveleng__librispeech-english/test/knoveleng_librispeech_english_test_asr.json|||audio|text"
+    "cv_mandarin|knoveleng/cv-mandarin|default|test|audio|text"
+    "aishell1_mandarin|knoveleng/aishell1-mandarin|default|test|audio|text"
+    "aishell3_mandarin|knoveleng/aishell3-mandarin|default|test|audio|text"
+    "fleurs_mandarin|knoveleng/fleurs-mandarin|default|test|audio|text"
+    "fleurs_tamil|knoveleng/fleurs-tamil|default|test|audio|text"
+    "slr127_tamil|knoveleng/slr127-tamil|default|test|audio|text"
+    "slr65_tamil|knoveleng/slr65-tamil|default|test|audio|text"
+    "cv_tamil|knoveleng/cv-tamil|default|test|audio|text"
+    "mesolitica_malay|knoveleng/mesolitica-malay|default|test|audio|text"
+    "fleurs_malay|knoveleng/fleurs-malay|default|test|audio|text"
+    "nsc_singlish|knoveleng/nsc-singlish|default|test|audio|text"
+    "librispeech_english|knoveleng/librispeech-english|default|test|audio|text" 
+    # You can also use other hf datasets: E.g "librispeech_english|openslr/librispeech_asr|clean|test|audio|text"
 )
+
+# DATASET_SOURCE="nemo"
+# BENCHMARKS=(
+#     # Mandarin
+#     "cv_mandarin|../dataset/knoveleng__cv-mandarin/test/knoveleng_cv_mandarin_test_asr.json|||audio|text"
+#     "aishell1_mandarin|../dataset/knoveleng__aishell1-mandarin/test/knoveleng_aishell1_mandarin_test_asr.json|||audio|text"
+#     "aishell3_mandarin|../dataset/knoveleng__aishell3-mandarin/test/knoveleng_aishell3_mandarin_test_asr.json|||audio|text"
+#     "fleurs_mandarin|../dataset/knoveleng__fleurs-mandarin/test/knoveleng_fleurs_mandarin_test_asr.json|||audio|text"
+#     # Tamil
+#     "fleurs_tamil|../dataset/knoveleng__fleurs-tamil/test/knoveleng_fleurs_tamil_test_asr.json|||audio|text"
+#     "slr127_tamil|../dataset/knoveleng__slr127-tamil/test/knoveleng_slr127_tamil_test_asr.json|||audio|text"
+#     "slr65_tamil|../dataset/knoveleng__slr65-tamil/test/knoveleng_slr65_tamil_test_asr.json|||audio|text"
+#     "cv_tamil|../dataset/knoveleng__cv-tamil/test/knoveleng_cv_tamil_test_asr.json|||audio|text"
+#     # Malay
+#     "mesolitica_malay|../dataset/knoveleng__mesolitica-malay/test/knoveleng_mesolitica_malay_test_asr.json|||audio|text"
+#     "fleurs_malay|../dataset/knoveleng__fleurs-malay/test/knoveleng_fleurs_malay_test_asr.json|||audio|text"
+#     # Singlish
+#     "nsc_singlish|../dataset/knoveleng__nsc-singlish/test/knoveleng_nsc_singlish_test_asr.json|||audio|text"
+#     # English
+#     "librispeech_english|../dataset/knoveleng__librispeech-english/test/knoveleng_librispeech_english_test_asr.json|||audio|text"
+# )
 
 # =============================================================================
 # Helper Functions
