@@ -22,7 +22,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 ### 2. Clone and create a virtual environment
 
 ```bash
-git clone https://github.com/asr-evalkit/asr-evalkit.git
+git clone https://github.com/knoveleng/asr-evalkit.git
 cd asr-evalkit
 
 # Create a virtual environment named 'asr'
@@ -36,15 +36,15 @@ source asr/bin/activate
 
 ```bash
 # Install the package in editable mode (reads from requirements.txt via setup.py)
-pip install -e .
+uv pip install -e .
 
 # Optional — install NeMo and dev tools
-pip install -e ".[nemo,dev]"
+uv pip install -e ".[nemo,dev]"
 ```
 
 > **Note:** For vLLM-backed models (`seallm_audio`, `qwen3_asr`), install vLLM separately:
 > ```bash
-> pip install vllm
+> uv pip install vllm
 > ```
 
 ---
@@ -169,6 +169,7 @@ asr-evalkit --list-evaluators
 
 ## Benchmark Results
 
+
 | Model                  | aishell1_mandarin (CER) | aishell3_mandarin (CER) | cv_mandarin (CER) | cv_tamil (WER) | fleurs_malay (WER) | fleurs_mandarin (CER) | fleurs_tamil (WER) | librispeech_english (WER) | mesolitica_malaysian (WER) | nsc_singlish (WER) | slr127_tamil (WER) | slr65_tamil (WER) | AVG    |
 |------------------------|-------------------------|-------------------------|-------------------|----------------|--------------------|-----------------------|--------------------|---------------------------|----------------------------|--------------------|--------------------|-------------------|--------|
 | whisper-large-v3-turbo | 9.64                    | 16.81                   | 17.91             | 74.50          | 8.88               | 10.63                 | 66.90              | 3.04                      | 28.47                      | 32.02              | 69.56              | 58.13             | 33.04  |
@@ -210,11 +211,10 @@ If you need to customise the toolkit, please refer to the detailed guides in the
 If you use ASR EvalKit in your research, please cite:
 
 ```bibtex
-@software{dang2025asrevalkit,
+@software{dang2026asrevalkit,
   author       = {Quy-Anh Dang},
   title        = {ASR EvalKit: A Modular Toolkit for Evaluating Automatic Speech Recognition Models},
-  year         = {2025},
-  url          = {https://github.com/asr-evalkit/asr-evalkit},
-  note         = {Open-source ASR evaluation framework supporting HuggingFace, NeMo, and vLLM backends},
+  year         = {2026},
+  url          = {https://github.com/knoveleng/asr-evalkit},
 }
 ```
