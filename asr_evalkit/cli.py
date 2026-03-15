@@ -394,6 +394,16 @@ def main(argv: list[str] | None = None) -> None:
 
     print("\nEvaluation complete!")
 
+    # Explicitly release the model and flush CUDA state, then hard-exit.
+    # PyTorch spawns C++-level background threads that cannot be joined from
+    # Python. If we let the interpreter finalize normally those threads race
+    # against teardown and produce:
+    #   Fatal Python error: PyGILState_Release: thread state must be current
+    # os._exit() bypasses Python finalization entirely, sidestepping the race.
+    if runner._evaluator is not None:
+        runner._evaluator.cleanup()
+    os._exit(0)
+
 
 if __name__ == "__main__":
     import multiprocessing

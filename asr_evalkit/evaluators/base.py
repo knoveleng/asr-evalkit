@@ -345,5 +345,34 @@ class BaseEvaluator(ABC):
             json.dump(save_data, f, indent=2, ensure_ascii=False)
         print(f"Results saved to: {output_path}")
 
+    def cleanup(self) -> None:
+        """Release model weights and CUDA resources.
+
+        Drops references to ``self.model`` and ``self.processor``, then
+        synchronises and empties the CUDA cache. This drains PyTorch's
+        background CUDA threads *before* the Python interpreter starts its
+        finalisation sequence, preventing the
+        ``PyGILState_Release: thread state must be current`` fatal error
+        that otherwise appears on exit.
+
+        Called automatically by the CLI via :func:`atexit` after results
+        have been saved.  Can also be called manually when using the library
+        API if you need deterministic GPU memory release.
+        """
+        import gc
+
+        self.model = None
+        self.processor = None
+
+        try:
+            import torch
+            if torch.cuda.is_available():
+                torch.cuda.synchronize()
+                torch.cuda.empty_cache()
+        except Exception:
+            pass
+
+        gc.collect()
+
     def __repr__(self) -> str:
         return f"{self.__class__.__name__}(name='{self.name}', input_mode='{self.input_mode}')"
