@@ -1,0 +1,10 @@
+qwen-asr[vllm]
+nemo_toolkit[asr]
+datasets==3.6.0
+torchcodec==0.9.0
+hf_transfer
+peft
+backoff
+tqdm
+librosa
+soundfile
