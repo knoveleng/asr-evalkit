@@ -212,3 +212,4 @@ results/
 
 # Ignore some local scripts
 scripts/summarize*
+scripts/evaluate_benchmarks.sh

@@ -11,6 +11,7 @@ from asr_evalkit.evaluators.models.seallm_audio import SeaLLMAudioEvaluator
 from asr_evalkit.evaluators.models.phi4 import Phi4Evaluator
 from asr_evalkit.evaluators.models.parakeet import ParakeetEvaluator
 from asr_evalkit.evaluators.models.canary import CanaryEvaluator
+from asr_evalkit.evaluators.models.nemotron_asr import NemotronASREvaluator
 
 __all__ = [
     "WhisperEvaluator",
@@ -21,4 +22,5 @@ __all__ = [
     "Phi4Evaluator",
     "ParakeetEvaluator",
     "CanaryEvaluator",
+    "NemotronASREvaluator",
 ]
