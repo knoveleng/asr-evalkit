@@ -22,8 +22,8 @@ set -e
 # =============================================================================
 
 # Defaults (can be overridden by environment variables)
-MAX_SAMPLES="${MAX_SAMPLES:-None}" # None, 10, 100, 1000, etc.
-OUTPUT_DIR="${OUTPUT_DIR:-results/punc}"
+MAX_SAMPLES="${MAX_SAMPLES:-10}" # None, 10, 100, 1000, etc.
+OUTPUT_DIR="${OUTPUT_DIR:-results/benchmarks}"
 CLI="python -m asr_evalkit"
 
 # Model configurations: "evaluator|model_id|batch_size|extra_args"
@@ -47,7 +47,7 @@ declare -A MODELS=(
     # ["qwen3_asr_0.6b"]="qwen3_asr|Qwen/Qwen3-ASR-0.6B|16|"
     # ["qwen3_asr_1.7b"]="qwen3_asr|Qwen/Qwen3-ASR-1.7B|16|"
     # ["polyglot_lion_1.7b"]="qwen3_asr|knoveleng/polyglot-lion-1.7b|16|"
-    # ["polyglot_lion_0.6b_20k"]="qwen3_asr|quyanh/polyglot-lion-0.6b|16|--revision 79cf1c7590747511df6c7f0ab47b4cd66705bdde"
+    # ["polyglot_lion_0.6b"]="qwen3_asr|knoveleng/polyglot-lion-0.6b|16|"
     # ["parakeet"]="parakeet|nvidia/parakeet-tdt-0.6b-v3|16|"
     # ["qwen_omni_7b"]="qwen_omni|Qwen/Qwen2.5-Omni-7B|1|--use-fp16"
     # ["qwen_omni_3b"]="qwen_omni|Qwen/Qwen2.5-Omni-3B|1|--use-fp16"
