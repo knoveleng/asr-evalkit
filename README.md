@@ -76,9 +76,21 @@ asr-evalkit \
   --dataset-config clean \
   --dataset-split test \
   --streaming \
-  --audio-column audio_filepath \
+  --audio-column audio \
   --text-column text \
   --output-file canary_results.json
+```
+
+### 3. Evaluate a NeMo Model on a Local Manifest
+```bash
+asr-evalkit \
+  --evaluator nemotron_asr \
+  --model nvidia/nemotron-3.5-asr-streaming-0.6b \
+  --dataset path/to/manifest.jsonl \
+  --dataset-source nemo \
+  --language en \
+  --max-samples 100 \
+  --output-file nemotron_results.json
 ```
 
 ---
@@ -183,6 +195,7 @@ asr-evalkit --list-evaluators
 | `whisper` | `HuggingFaceProvider` | openai/whisper-* |
 | `canary` | `NeMoProvider` | nvidia/canary-* |
 | `parakeet` | `NeMoProvider` | nvidia/parakeet-* |
+| `nemotron_asr` | `NeMoProvider` | nvidia/nemotron-*-asr-streaming-* |
 | `qwen_omni` | `HuggingFaceProvider` | Qwen/Qwen2.5-Omni-* |
 | `qwen3_asr` | `VLLMProvider` | Qwen/Qwen3-ASR-* |
 | `meralion` | `HuggingFaceProvider` | MERaLiON/MERaLiON-* |

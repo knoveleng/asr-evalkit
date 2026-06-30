@@ -155,8 +155,8 @@ def _build_parser() -> argparse.ArgumentParser:
     data_group.add_argument(
         "--audio-column",
         type=str,
-        default="audio",
-        help="Name of the audio column (default: audio).",
+        default=None,
+        help="Name of the audio column (default: audio for HF, audio_filepath for NeMo).",
     )
     data_group.add_argument(
         "--text-column",
@@ -342,19 +342,21 @@ def main(argv: list[str] | None = None) -> None:
     )
 
     if args.dataset_source == "nemo":
+        audio_column = args.audio_column or "audio_filepath"
         dataset_cfg = DatasetConfig.from_nemo(
             manifest_path=args.dataset,
-            audio_column=args.audio_column,
+            audio_column=audio_column,
             text_column=args.text_column,
             max_samples=args.max_samples,
             batch_size=args.batch_size,
         )
     else:
+        audio_column = args.audio_column or "audio"
         dataset_cfg = DatasetConfig.from_huggingface(
             path=args.dataset,
             config=args.dataset_config,
             split=args.dataset_split,
-            audio_column=args.audio_column,
+            audio_column=audio_column,
             text_column=args.text_column,
             max_samples=args.max_samples,
             streaming=args.streaming,

@@ -132,3 +132,62 @@ def _patched_init(self, model, peft_config, adapter_name="default", *args, **kwa
 
 pm.PeftModelForCausalLM.__init__ = _patched_init
 ```
+
+---
+
+## `cudaErrorIllegalAddress` with Nemotron ASR streaming models
+
+### Symptom
+
+When evaluating `nvidia/nemotron-3.5-asr-streaming-0.6b` (or similar streaming models), the **first batch transcribes fine** but the **second batch crashes** with:
+
+```
+terminate called after throwing an instance of 'c10::AcceleratorError'
+  what():  CUDA error: an illegal memory access was encountered
+```
+
+### Root Cause
+
+The Nemotron streaming model uses a **cache-aware encoder architecture** that maintains internal CUDA state across calls. If `torch.cuda.empty_cache()` is called between batches (as other evaluators do in their `finally` blocks), it invalidates GPU memory that the model's internal caches expect to persist. The next `model.transcribe()` call accesses freed memory → crash.
+
+### Fix
+
+The `nemotron_asr` evaluator does **not** call `torch.cuda.empty_cache()` between batches. GPU teardown is handled by `BaseEvaluator.cleanup()` at exit. If you still encounter OOM errors, reduce `--batch-size`.
+
+---
+
+## `KeyError: 'audio'` when using `--dataset-source nemo`
+
+### Symptom
+
+```python
+KeyError: 'audio'
+```
+
+in `nemo.py`'s `iterate_samples()` when passing a NeMo manifest via CLI.
+
+### Root Cause
+
+The CLI's `--audio-column` default was `"audio"` (HuggingFace convention), but NeMo manifests use `"audio_filepath"`.
+
+### Fix (applied in `cli.py`)
+
+The `--audio-column` flag now defaults to `None` and is source-aware: resolves to `"audio_filepath"` for `--dataset-source nemo`, and `"audio"` for HuggingFace datasets.
+
+---
+
+## `ValueError: Unknown prompt key: 'None'` with Nemotron ASR
+
+### Symptom
+
+```
+ValueError: Unknown prompt key: 'None'. Available: ['en-US', 'en', ...]
+```
+
+### Root Cause
+
+The Nemotron model's lhotse dataloader expects each sample to carry a language label (via `target_lang` manifest field), but NeMo's `transcribe()` pipeline strips custom fields during internal manifest reprocessing.
+
+### Fix (applied in `nemotron_asr.py`)
+
+The evaluator monkey-patches `_setup_transcribe_dataloader` to set `default_prompt_mode = "auto"` on the dataset, which bypasses per-sample language lookup and uses the language-agnostic prompt.
