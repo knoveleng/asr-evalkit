@@ -331,14 +331,28 @@ class BaseEvaluator(ABC):
             preds = results.get("_predictions_normalized", results.get("_predictions"))
             refs = results.get("_references_normalized", results.get("_references"))
             if preds and refs:
+                import jiwer
                 if prediction_format == "paired":
                     save_data["predictions"] = [
-                        {"reference": r, "prediction": p}
+                        {
+                            "reference": r,
+                            "prediction": p,
+                            "wer": jiwer.wer(r, p) * 100,
+                            "cer": jiwer.cer(r, p) * 100,
+                        }
                         for r, p in zip(refs, preds)
                     ]
                 else:
                     save_data["references"] = refs
                     save_data["predictions"] = preds
+                    save_data["predictions_wer"] = [
+                        jiwer.wer(r, p) * 100
+                        for r, p in zip(refs, preds)
+                    ]
+                    save_data["predictions_cer"] = [
+                        jiwer.cer(r, p) * 100
+                        for r, p in zip(refs, preds)
+                    ]
 
         os.makedirs(os.path.dirname(output_path) or ".", exist_ok=True)
         with open(output_path, "w", encoding="utf-8") as f:
