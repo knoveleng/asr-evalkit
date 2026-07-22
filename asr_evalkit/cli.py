@@ -104,9 +104,9 @@ def _build_parser() -> argparse.ArgumentParser:
     model_group.add_argument(
         "--max-model-len",
         type=int,
-        default=None,
+        default=8192,
         metavar="N",
-        help="Maximum sequence length for vLLM (default: model default).",
+        help="Maximum sequence length for vLLM (default: 8192).",
     )
     model_group.add_argument(
         "--max-new-tokens",
@@ -323,11 +323,10 @@ def main(argv: list[str] | None = None) -> None:
         provider_kwargs.update({
             "device": args.device,
             "gpu_memory_utilization": args.gpu_memory_utilization,
+            "max_model_len": args.max_model_len,
             "max_new_tokens": args.max_new_tokens,
             "dtype": args.dtype,
         })
-        if args.max_model_len is not None:
-            provider_kwargs["max_model_len"] = args.max_model_len
     else:
         print(
             f"Warning: unknown provider class '{provider_name}'. "

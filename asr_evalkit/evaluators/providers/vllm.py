@@ -55,7 +55,7 @@ class VLLMProvider(BaseProvider):
     revision: str = "main"
     device: str = "cuda"
     gpu_memory_utilization: float = 0.7
-    max_model_len: Optional[int] = None
+    max_model_len: Optional[int] = 8192
     max_new_tokens: int = 256
     dtype: str = "bfloat16"
     extra_llm_kwargs: dict = field(default_factory=dict)
