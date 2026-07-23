@@ -147,7 +147,7 @@ class NemotronASREvaluator(BaseEvaluator):
         self._patch_setup_dataloader(target_lang)
 
         with torch.no_grad():
-            outputs = self.model.transcribe(file_paths, target_lang=target_lang)
+            outputs = self.model.transcribe(file_paths, target_lang=target_lang, batch_size=len(file_paths))
 
         self.model._setup_transcribe_dataloader = self._original_setup_dl
 

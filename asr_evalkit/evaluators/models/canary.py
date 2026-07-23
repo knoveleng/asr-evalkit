@@ -66,7 +66,7 @@ class CanaryEvaluator(BaseEvaluator):
     def _transcribe_files(self, file_paths: List[str]) -> List[str]:
         transcriptions = []
         with torch.no_grad():
-            outputs = self.model.transcribe(file_paths)
+            outputs = self.model.transcribe(file_paths, batch_size=len(file_paths))
 
         for o in outputs:
             transcriptions.append(o.text if hasattr(o, "text") else str(o))
