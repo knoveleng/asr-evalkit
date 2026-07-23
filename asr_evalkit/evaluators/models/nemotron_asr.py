@@ -49,14 +49,6 @@ BCP47_TO_LOCALE = {
     "he": "he-IL",
     "th": "th-TH",
     "nn": "nn-NO",
-    "en-US": "en-US",
-    "en-GB": "en-GB",
-    "es-US": "es-US",
-    "es-ES": "es-ES",
-    "fr-FR": "fr-FR",
-    "fr-CA": "fr-CA",
-    "pt-BR": "pt-BR",
-    "pt-PT": "pt-PT",
 }
 
 LANG_TAG_PATTERN = re.compile(r"<\w+(?:-\w+)?>")
@@ -104,28 +96,46 @@ class NemotronASREvaluator(BaseEvaluator):
         print(f"Loading Nemotron ASR model: {provider.model_id}")
         self.model, _ = provider.load()
         self.device = provider.resolved_device()
+        self._original_setup_dl = self.model._setup_transcribe_dataloader
 
-        original_setup_dl = self.model._setup_transcribe_dataloader
+    def _patch_setup_dataloader(self, target_lang: str):
+        original_setup_dl = self._original_setup_dl
 
-        def patched_setup_dl(config):
-            dataloader = original_setup_dl(config)
-            dataset = dataloader.dataset if hasattr(dataloader, "dataset") else dataloader
+        if target_lang == "auto":
+            def patched(config):
+                dataloader = original_setup_dl(config)
+                dataset = dataloader.dataset if hasattr(dataloader, "dataset") else dataloader
+                self._inject_auto_mode(dataset)
+                return dataloader
+        else:
+            def patched(config):
+                dataloader = original_setup_dl(config)
+                dataset = dataloader.dataset if hasattr(dataloader, "dataset") else dataloader
+                self._inject_langid(dataset, target_lang)
+                return dataloader
 
-            for candidate in [dataset]:
-                if isinstance(candidate, torch.utils.data.ConcatDataset):
-                    for ds in candidate.datasets:
-                        self._inject_auto_mode(ds)
-                else:
-                    self._inject_auto_mode(candidate)
-
-            return dataloader
-
-        self.model._setup_transcribe_dataloader = patched_setup_dl
+        self.model._setup_transcribe_dataloader = patched
 
     @staticmethod
     def _inject_auto_mode(dataset):
         if hasattr(dataset, "default_prompt_mode"):
             dataset.default_prompt_mode = "auto"
+
+    @staticmethod
+    def _inject_langid(dataset, target_lang):
+        if hasattr(dataset, "default_prompt_mode"):
+            dataset.default_prompt_mode = "langID"
+        if not hasattr(dataset, "_gpifc_patched"):
+            original_gpifc = dataset._get_prompt_index_for_cut
+            def _gpifc_with_fallback(self, cut):
+                lang = cut.supervisions[0].language if cut.supervisions else None
+                if lang and lang.lower() != "none":
+                    return original_gpifc(cut)
+                return self.prompt_dict.get(target_lang, self.auto_index)
+            dataset._get_prompt_index_for_cut = _gpifc_with_fallback.__get__(
+                dataset, type(dataset)
+            )
+            dataset._gpifc_patched = True
 
     def transcribe_batch_files(
         self,
@@ -133,15 +143,13 @@ class NemotronASREvaluator(BaseEvaluator):
         language: Optional[str] = None,
         **kwargs,
     ) -> List[str]:
-        return self._transcribe_files(file_paths, language)
-
-    def _transcribe_files(
-        self, file_paths: List[str], language: Optional[str]
-    ) -> List[str]:
         target_lang = self._resolve_language(language)
+        self._patch_setup_dataloader(target_lang)
 
         with torch.no_grad():
-            outputs = self.model.transcribe(file_paths, target_lang=target_lang)
+            outputs = self.model.transcribe(file_paths, target_lang=target_lang, batch_size=len(file_paths))
+
+        self.model._setup_transcribe_dataloader = self._original_setup_dl
 
         transcriptions = []
         for o in outputs:
@@ -159,13 +167,9 @@ class NemotronASREvaluator(BaseEvaluator):
         key = language.lower()
         if "-" in key:
             parts = key.split("-", 1)
-            key = f"{parts[0]}-{parts[1].upper()}"
+            return f"{parts[0]}-{parts[1].upper()}"
 
         return BCP47_TO_LOCALE.get(key, "auto")
-
-    @staticmethod
-    def _strip_lang_tags(text: str) -> str:
-        return LANG_TAG_PATTERN.sub("", text).strip()
 
     def __repr__(self) -> str:
         return f"NemotronASREvaluator(name='{self.name}', input_mode='{self.input_mode}')"

@@ -62,7 +62,7 @@ class ParakeetEvaluator(BaseEvaluator):
             transcriptions = []
             import torch
             with torch.no_grad():
-                outputs = self.model.transcribe(file_paths)
+                outputs = self.model.transcribe(file_paths, batch_size=len(file_paths))
             # NeMo >= 1.21 returns (hypotheses_list, timestamps) tuple;
             # older versions return a flat list. Handle both.
             results = outputs[0] if isinstance(outputs, tuple) else outputs
